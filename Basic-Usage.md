@@ -7,7 +7,9 @@ This is a short tutorial to get started with MoveIt!
 ![ViewOptionsPluginContent](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ViewOptionsContentPlugin.png)
 
 # Creating the character
-3. Create or reparent a character inheriting from AMICharacter (NOT the BP_MoveItCharacterDemo). If reparenting, you should save a backup first
+3. Create or reparent a character inheriting from AMICharacter. If reparenting, you should save a backup first.
+
+_Do not inherit from BP_MoveItCharacterDemo, but you can duplicate it and use it if you want to see your character working with demo features._
 
 # Adding the bones and sockets
 _Look at SKL_Mannequin in the MoveIt content folder for a clear example of what is expected_
