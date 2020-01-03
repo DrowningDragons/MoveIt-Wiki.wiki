@@ -1,13 +1,38 @@
 This is a short tutorial to get started with MoveIt!
 
+# Enabling the plugin
 1. Add MoveIt to your project and enable the plugin
 2. In Content Browser "View Options" make sure "Show Plugin Content" is enabled
 ![ViewOptionsPluginContent](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ViewOptionsContentPlugin.png)
-3. Create or reparent a character inheriting from AMICharacter (NOT the BP_MoveItCharacterDemo)
-4. Add virtual bones from thigh_l -> calf_l and upperarm_l -> lowerarm_l (and same for the right side) - the names should be "VB thigh_l_calf_l" and "VB upperarm_l_lowerarm_l" respectively. Using these names will reduce headache later.
-5. If your skeleton does not have the IK setup found on mannequin (ik_foot_root, ik_hand_root, ik_foot_l, etc...) it MUST be added
+
+# Creating the character
+3. Create or reparent a character inheriting from AMICharacter (NOT the BP_MoveItCharacterDemo). If reparenting, you should save a backup first.
+
+# Adding the bones and sockets
+4. Add the following bones and sockets (stick to the names, it will save you a ton of trouble later when setting up anim graph)
+    * Virtual bone thigh_l to calf_l named "VB thigh_l_calf_l"
+    * Virtual bone thigh_r to calf_r named "VB thigh_r_calf_r"
+    * Virtual bone upperarm_l to lowerarm_l named "VB upperarm_l_lowerarm_l"
+    * Virtual bone upperarm_r to lowerarm_r named "VB upperarm_r_lowerarm_r"
+    * Socket to head named "eye_level" (place it where the eyes of your character are roughly)
+
+5. Your skeleton MUST have the IK setup found on default Mannequin:
+    * ik_foot_root
+        * ik_foot_l
+        * ik_foot_r
+    * ik_hand_root
+        * ik_hand_gun
+            * ik_hand_l
+            * ik_hand_r
+
+# Retarget
 6. Retarget AB_MoveItMannequin to your own character. Retargetting documentation and guides are [available from Epic here](https://docs.unrealengine.com/en-US/Engine/Animation/AnimationRetargeting/index.html) and a MoveIt! specific tutorial is coming soon
+
 7. This step is only required if your bone names are not identical to UE4 mannequin: Go through every node in the animation instance and assign the correct corresponding bone
-8. Assign your mesh and newly retargeted animation instance to the character 
+
+8. Assign your mesh and newly retargeted animation instance to the character created in step 3
+
+# Replace Animations
 9. Optionally replace animations with your own. MoveIt! animations were hand animated in a short period of time with the intention of being replaced.
-10. Optionally remove the strafe node if you intend to use a blendspace from a motion capture package (or otherwise).
+
+10. Optionally remove the strafe node if you intend to use a blendspace from a motion capture package (or otherwise). Tutorial coming soon.
