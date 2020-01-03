@@ -13,7 +13,7 @@
  * [View Component](COMINGSOON)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
- * [Common Issues](COMINGSOON)
+ * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
 ## Animation Graph Nodes
  * [Jumping Compression](COMINGSOON)
