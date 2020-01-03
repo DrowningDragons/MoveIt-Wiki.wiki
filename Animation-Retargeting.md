@@ -41,4 +41,6 @@ If you're still stuck on getting an accurate pose, [check the epic documentation
 
 5. Select "Change..." to specify a folder to retarget to. If you fail to do this, it will go in the root content folder (lots of files) then hit the "Retarget" button.
 
-6. You will see you now have a lot of files. Organize them as you see fit (or don't). The retargeting is now complete and you should proceed with the [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage) guide.
+6. You will see you now have a lot of files. Organize them as you see fit (or don't). Check the animations. If they look strange or warped then [check the epic documentation here](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html) or [jump into the Discord for support](https://discord.gg/rk3VRYv)
+
+7. The retargeting is now complete and you should proceed with the [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage) guide.
