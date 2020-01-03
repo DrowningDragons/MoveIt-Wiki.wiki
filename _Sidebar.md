@@ -14,6 +14,7 @@
 ## Troubleshooting
  * [FAQ](COMINGSOON)
  * [Common Issues](COMINGSOON)
+ * [Support Discord Server](https://discord.gg/rk3VRYv)
 ## Animation Graph Nodes
  * [Jumping Compression](COMINGSOON)
  * [Landing Compression](COMINGSOON)
