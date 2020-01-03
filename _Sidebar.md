@@ -4,12 +4,12 @@
   * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
 ## Guides
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
+ * [Ragdoll](COMINGSOON)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](COMINGSOON)
  * [Orient to Ground](COMINGSOON)
  * [Look Targets](COMINGSOON)
  * [Shot Bone Impacts](COMINGSOON)
- * [Ragdoll](COMINGSOON)
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
 ## Troubleshooting
