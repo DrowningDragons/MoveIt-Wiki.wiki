@@ -3,6 +3,8 @@ This is the minimum required knowledge to use MoveIt!
 
 Examples are always shown in Blueprint but are of course fully accessible with C++
 
+Nothing here is obvious to advanced users. Please read it.
+
 # Input
 AddMovementInput is forbidden in MoveIt! - it does not record inputs the way MoveIt! requires. Many movement features wont work and neither will animations.
 
