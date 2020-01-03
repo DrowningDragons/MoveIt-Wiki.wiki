@@ -15,7 +15,6 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Weapons](COMINGSOON)
  * [Orient to Ground](COMINGSOON)
  * [Look Targets](COMINGSOON)
- * [Shot Bone Impacts](COMINGSOON)
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
 ## Troubleshooting
