@@ -35,7 +35,7 @@ _Look at SKL_Mannequin in the MoveIt content folder for a clear example of what 
 # Retarget
 6. Retarget AB_MoveItMannequin to your own character. [Check the retargeting guide available here](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/COMINGSOON)
 
-_Epic's Retargetting documentation and guides are available from Epic [here (basic)](https://docs.unrealengine.com/en-US/Engine/Animation/AnimationRetargeting/index.html) and [here (retargeting manager)](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html)
+_Epic's Retargetting documentation and guides are available from Epic [here (basic)](https://docs.unrealengine.com/en-US/Engine/Animation/AnimationRetargeting/index.html) and [here (retargeting manager)](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html)_
 
 7. This step is only required if your bone names are not identical to UE4 mannequin: Go through every node in the animation instance and assign the correct corresponding bone
 
