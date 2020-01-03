@@ -3,7 +3,7 @@
   * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
   * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
 ## Guides
- * [Impact Systems](COMINGSOON)
+ * [Impact Systems & Footsteps](COMINGSOON)
  * [Weapons](COMINGSOON)
  * [Orient to Ground](COMINGSOON)
  * [Look Targets](COMINGSOON)
