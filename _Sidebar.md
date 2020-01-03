@@ -4,7 +4,7 @@
   * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
 ## Guides
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
- * [Ragdoll](COMINGSOON)
+ * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](COMINGSOON)
  * [Orient to Ground](COMINGSOON)
