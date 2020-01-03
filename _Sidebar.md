@@ -3,8 +3,8 @@
   * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
   * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
 ## Guides
- * [Animation Retargeting](COMINGSOON)
- * [Impact Systems & Footsteps](COMINGSOON)
+ * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
+ * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](COMINGSOON)
  * [Orient to Ground](COMINGSOON)
  * [Look Targets](COMINGSOON)
