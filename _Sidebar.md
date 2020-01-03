@@ -9,7 +9,6 @@
  * [Weapons](COMINGSOON)
  * [Orient to Ground](COMINGSOON)
  * [Look Targets](COMINGSOON)
- * [Shot Bone Impacts](COMINGSOON)
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
 ## Troubleshooting
