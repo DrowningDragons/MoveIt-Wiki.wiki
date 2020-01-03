@@ -17,6 +17,8 @@ _Look at SKL_Mannequin in the MoveIt content folder for a clear example of what 
     * Virtual bone upperarm_l to lowerarm_l named "VB upperarm_l_lowerarm_l"
     * Virtual bone upperarm_r to lowerarm_r named "VB upperarm_r_lowerarm_r"
     * Socket to head named "eye_level" (place it where the eyes of your character are roughly)
+    * Socket to foot_l named "footstep_l" (place it where you want footstep particles to spawn from)
+    * Socket to foot_r named "footstep_r" (place it where you want footstep particles to spawn from)
 
 5. Your skeleton MUST have the IK setup found on default Mannequin:
     * ik_foot_root
