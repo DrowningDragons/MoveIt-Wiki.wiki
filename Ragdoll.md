@@ -26,3 +26,7 @@ BP_MoveItCharacterDemo has a working input example
 ## From External Sources & Events
 
 If you are making a multiplayer game then anything that can trigger ragdoll (death, hit by car) should already be replicated and you can simply call "Start Ragdoll" or "Stop Ragdoll" from the appropriate event.
+
+_For example, a trigger volume exists in the world already, and Character Movement is replicated, so the event (hitting the trigger) that causes ragdoll is already replicated_
+
+_If you have weapon systems in a multiplayer game, or vehicles, they are already replicated, so the event (killing a player) that causes ragdoll is already replicated_
