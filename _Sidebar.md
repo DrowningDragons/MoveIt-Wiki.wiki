@@ -12,7 +12,7 @@
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
 ## Troubleshooting
- * [FAQ](COMINGSOON)
+ * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](COMINGSOON)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
 ## Animation Graph Nodes
