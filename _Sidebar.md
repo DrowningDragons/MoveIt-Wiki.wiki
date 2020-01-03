@@ -1,6 +1,6 @@
 ## Basic 
  * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
-  * [Minimum Required Knowldege](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
+  * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
   * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki.404_COMINGSOON)
