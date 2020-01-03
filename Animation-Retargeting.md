@@ -31,8 +31,14 @@ If your bone name and structure perfectly matches UE4 mannequin, you are probabl
 
 2. Make a new folder before proceeding, a lot of new assets will be made
 
-3. Go to "MoveIt Content" folder and right click on "AB_MoveItMannequin" then choose "Retarget Anim Blueprints" -> "Duplicate Anim Blueprints and Retarget". Select your skeleton.
+3. Go to "MoveIt Content" folder and right click on "AB_MoveItMannequin" then choose "Retarget Anim Blueprints" -> "Duplicate Anim Blueprints and Retarget". Select your skeleton
 
 _They should both be in matching T-Poses. If your skeleton is in an A-Pose (arms closer to side) then you can put the Mannequin into an A-Pose by opening his skeleton. Open the retarget manager. Get him into A-Pose by selecting "Modify Pose" in the bottom-right of the left-most panel. Select "MoveIt_Mannequin_APose" then click "Import"_
 
 If you're still stuck on getting an accurate pose, [check the epic documentation here](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html)
+
+4. Choose whether to use "Allow remapping to existing assets" or not which will completely replace existing files. You should backup immediately before this step if you are planning to do this. Retargeting often goes wrong! This process is strongly recommended _against_, it is quite tedious and painful by comparison
+
+5. Select "Change..." to specify a folder to retarget to. If you fail to do this, it will go in the root content folder (lots of files) then hit the "Retarget" button.
+
+6. You will see you now have a lot of files. Organize them as you see fit (or don't). The retargeting is now complete and you should proceed with the [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage) guide.
