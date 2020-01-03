@@ -1,0 +1,38 @@
+There are some conveniences in place that you get with MoveIt! when retargeting.
+
+In this guide I will retarget TwinBlast from Paragon. This is his ShadowOps skin.
+
+You should have already completed [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
+
+# Set Retargeting Options
+Open your character's skeleton and select Options->Show Retargeting Options
+
+![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RetargetingOptions.png)
+
+1. Change everything to "Skeleton" by right clicking the root bone and selecting "Recursively Set Translation Retargeting Skeleton"
+
+![RetargetSkeleton](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RetargetSkeleton.png)
+
+2. Change the root and pelvis bones individually from "Skeleton" to "Animation"
+
+3. Change all IK bones (everything under ik_foot_root and ik_hand_root) to "Animation"
+
+# Retarget Manager
+
+1. Open the retarget manager
+
+![OpenRetargetManager](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/OpenRetargetManager.png)
+
+Under "Set up Rig" click "Select Rig" dropdown and choose "SRIG_MoveIt_Mannequin".
+
+If your bone name and structure perfectly matches UE4 mannequin, you are probably already done. Go through every bone here and choose the corresponding bones on your skeleton.
+
+# Retargeting
+
+2. Make a new folder before proceeding, a lot of new assets will be made
+
+3. Go to "MoveIt Content" folder and right click on "AB_MoveItMannequin" then choose "Retarget Anim Blueprints" -> "Duplicate Anim Blueprints and Retarget". Select your skeleton.
+
+_They should both be in matching T-Poses. If your skeleton is in an A-Pose (arms closer to side) then you can put the Mannequin into an A-Pose by opening his skeleton. Open the retarget manager. Get him into A-Pose by selecting "Modify Pose" in the bottom-right of the left-most panel. Select "MoveIt_Mannequin_APose" then click "Import"_
+
+If you're still stuck on getting an accurate pose, [check the epic documentation here](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html)
