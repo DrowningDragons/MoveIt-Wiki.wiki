@@ -8,6 +8,9 @@
  * [Look Targets](COMINGSOON)
  * [Shot Bone Impacts](COMINGSOON)
  * [Ragdoll](COMINGSOON)
+ * [Sprint Stamina](COMINGSOON)
+ * [Sprint Toggle](COMINGSOON)
+ * [View Component](COMINGSOON)
 ## Troubleshooting
  * [FAQ](COMINGSOON)
  * [Common Issues](COMINGSOON)
