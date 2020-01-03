@@ -35,7 +35,7 @@ Characters can cause physical recoil when walking into each other, as well as gr
 Voices require additional setup for a believable result, and its up to you how you want to implement this. Irritation system? X amount of grunts nets a voice response? Override "Can Play Hit By Character Voice" to get started
 
 # Disabling physical animation
-Simply set the bone to "None".
+Simply set the bone name to "None".
 
 # Impact: Shot
 This is a neat little system that allows physical animation to be played per-bone as a hit reaction, essentially allowing bone twitching when getting shot. Leave the Bone Name empty (its left over from other impact systems).
