@@ -11,7 +11,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
  * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
- * [Weapons](COMINGSOON)
+ * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
  * [Orient to Ground](COMINGSOON)
  * [Look Targets](COMINGSOON)
  * [Sprint Stamina](COMINGSOON)
