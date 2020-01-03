@@ -23,6 +23,6 @@ BP_MoveItCharacterDemo has a working input example
 
 ![RagdollBPInput](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RagdollBPInput.png)
 
-## External Sources & Events
+## From External Sources & Events
 
 If you are making a multiplayer game then anything that can trigger ragdoll (death, hit by car) should already be replicated and you can simply call "Start Ragdoll" or "Stop Ragdoll" from the appropriate event.
