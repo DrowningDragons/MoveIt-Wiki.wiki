@@ -3,6 +3,7 @@ This is a short tutorial to get started with MoveIt!
 # Enabling the plugin
 1. Add MoveIt to your project and make sure the plugin is enabled
 2. In Content Browser "View Options" make sure "Show Plugin Content" is enabled
+
 ![ViewOptionsPluginContent](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ViewOptionsContentPlugin.png)
 
 # Creating the character
