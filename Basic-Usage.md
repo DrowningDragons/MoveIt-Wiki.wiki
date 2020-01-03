@@ -38,3 +38,5 @@ _Look at SKL_Mannequin in the MoveIt content folder for a clear example of what 
 9. Optionally replace animations with your own. MoveIt! animations were hand animated in a short period of time with the intention of being replaced.
 
 10. Optionally remove the strafe node if you intend to use a blendspace from a motion capture package (or otherwise). Tutorial coming soon.
+
+11. Make sure to apply the information found in [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
