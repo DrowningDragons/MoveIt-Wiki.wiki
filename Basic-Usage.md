@@ -9,7 +9,9 @@ This is a short tutorial to get started with MoveIt!
 3. Create or reparent a character inheriting from AMICharacter (NOT the BP_MoveItCharacterDemo). If reparenting, you should save a backup first.
 
 # Adding the bones and sockets
-4. Add the following bones and sockets (stick to the names, it will save you a ton of trouble later when setting up anim graph) to your character's skeleton (look at SKL_Mannequin) in the MoveIt content folder for a clear example of what is expected
+_Look at SKL_Mannequin in the MoveIt content folder for a clear example of what is expected_
+
+4. Add the following bones and sockets (stick to the names, it will save you a ton of trouble later when setting up anim graph) to your character's skeleton.
     * Virtual bone thigh_l to calf_l named "VB thigh_l_calf_l"
     * Virtual bone thigh_r to calf_r named "VB thigh_r_calf_r"
     * Virtual bone upperarm_l to lowerarm_l named "VB upperarm_l_lowerarm_l"
