@@ -3,7 +3,6 @@ Welcome to the MoveIt! wiki
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 
 # Contents
-
 ## Basic 
  * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
   * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
@@ -18,8 +17,8 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
 ## Troubleshooting
- * [FAQ](COMINGSOON)
- * [Common Issues](COMINGSOON)
+ * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
+ * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
 ## Animation Graph Nodes
  * [Jumping Compression](COMINGSOON)
