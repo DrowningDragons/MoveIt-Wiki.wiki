@@ -12,11 +12,11 @@
  * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
  * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
  * [Add Stamina to Sprinting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Add-Stamina-to-Sprinting)
- * [Adding Character Irritation to Impact System](COMINGSOON)
+ * Adding Character Irritation to Impact System
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
 ## Advanced
- * [Customizing Procedural Ducking](COMINGSOON)
- * [Customizing Landing](COMINGSOON)
+ * Customizing Procedural Ducking
+ * Customizing Landing
