@@ -2,7 +2,6 @@ Welcome to the MoveIt! wiki
 
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 
-# Contents
 # Navigation
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 ## Basic Setup
