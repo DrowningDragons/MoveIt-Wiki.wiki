@@ -11,7 +11,7 @@
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
  * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
  * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
- * [Sprint Stamina](COMINGSOON)
+ * [Add Stamina to Sprinting](COMINGSOON)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
