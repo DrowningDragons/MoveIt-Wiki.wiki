@@ -4,7 +4,7 @@ From here on out, 'Character State' refers to actions such as crouching (and sta
 
 # Initial Setup
 * From MoveIt Content, under the ViewComponent folder, duplicate BP_ViewComponent into your project
-* Open up the blueprint and change the character reference to your own character and replace the cast nodes that will have broken. You will need to modify "Begin Play", "Get Character State Cameras", and "Is Character State Active"
+* Open up the blueprint and change the character reference to your own character and replace the cast node and character references that will have broken. You will need to modify "Begin Play", "Get Character State Cameras", and "Is Character State Active"
 * Add this new ViewComponent to your character.
 
 ## Get Character State Cameras
