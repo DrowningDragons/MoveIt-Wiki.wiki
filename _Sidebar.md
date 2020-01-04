@@ -17,5 +17,5 @@
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
 ## Advanced
- * [Procedural Ducking](COMINGSOON)
-
+ * [Customizing Procedural Ducking](COMINGSOON)
+ * [Customizing Landing](COMINGSOON)
