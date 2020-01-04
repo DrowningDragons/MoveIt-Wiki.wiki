@@ -8,7 +8,7 @@
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
  * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
- * [Look Targets](COMINGSOON)
+ * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
 ## Troubleshooting
