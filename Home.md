@@ -3,6 +3,11 @@ Welcome to the MoveIt! wiki
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 
 # Contents
+Welcome to the MoveIt! wiki
+
+Here you will find documentation, guides, and troubleshooting tips for MoveIt!
+
+# Contents
 ## Basic 
  * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
   * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
