@@ -1,4 +1,4 @@
-## Home 
+# Navigation
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 ## Basic Setup
  * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
