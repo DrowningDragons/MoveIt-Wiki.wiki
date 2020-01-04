@@ -12,7 +12,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
- * [Orient to Ground](COMINGSOON)
+ * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
  * [Look Targets](COMINGSOON)
  * [Sprint Stamina](COMINGSOON)
  * [View Component](COMINGSOON)
