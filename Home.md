@@ -19,7 +19,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
  * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
  * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
- * [Sprint Stamina](COMINGSOON)
+ * [Add Stamina to Sprinting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Add-Stamina-to-Sprinting)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
@@ -32,4 +32,3 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Foot IK](COMINGSOON)
 ## Advanced
  * [Procedural Ducking](COMINGSOON)
-
