@@ -3,11 +3,6 @@ Welcome to the MoveIt! wiki
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 
 # Contents
-Welcome to the MoveIt! wiki
-
-Here you will find documentation, guides, and troubleshooting tips for MoveIt!
-
-# Contents
 ## Basic Setup
  * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
  * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
@@ -24,11 +19,5 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
-## Animation Graph Nodes
- * [Jumping Compression](COMINGSOON)
- * [Landing Compression](COMINGSOON)
- * [Foot IK (Jumping)](COMINGSOON)
- * [Foot IK (Landing)](COMINGSOON)
- * [Foot IK](COMINGSOON)
 ## Advanced
  * [Procedural Ducking](COMINGSOON)
