@@ -16,12 +16,6 @@
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
-## Animation Graph Nodes
- * [Jumping Compression](COMINGSOON)
- * [Landing Compression](COMINGSOON)
- * [Foot IK (Jumping)](COMINGSOON)
- * [Foot IK (Landing)](COMINGSOON)
- * [Foot IK](COMINGSOON)
 ## Advanced
  * [Procedural Ducking](COMINGSOON)
 
