@@ -24,3 +24,10 @@ All this work will be done in your character blueprint
 * Except, you can also sprint forever despite no stamina. Override the function "Can Sprint" and set it up as follows:
 
 ![AddingStaminaCanSprint](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/CanSprintAddingStamina.png)
+
+## Final Step
+* When "On Stop Sprinting" is called, check if Stamina is zero, if so call "Stop Sprinting" - this will release the input. 
+
+Otherwise, what will happen is: Stamina reaches 0, sprinting ends, stamina reaches 0.01, sprinting starts, and the cycle repeats indefinitely.
+
+Alternatively, make a system where stamina has to reach a certain percent before you can start again :)
