@@ -12,7 +12,7 @@
  * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
  * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
  * [Add Stamina to Sprinting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Add-Stamina-to-Sprinting)
- * Adding Character Irritation to Impact System
+ * [Adding Character Irritation to Impact System](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Character-Irritation-to-Impact-System)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
