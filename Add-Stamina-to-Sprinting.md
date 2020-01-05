@@ -30,4 +30,4 @@ All this work will be done in your character blueprint
 
 Otherwise, what will happen is: Stamina reaches 0, sprinting ends, stamina reaches 0.01, sprinting starts, and the cycle repeats indefinitely.
 
-Alternatively, make a system where stamina has to reach a certain percent before you can start again :)
+Alternatively, make a system where stamina has to reach a certain percent before you can start again :) To do this, in 'Can Sprint', you would check if it is either ( Already sprinting OR stamina >= MinSprintStartStamina )
