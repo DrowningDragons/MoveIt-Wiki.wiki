@@ -22,10 +22,5 @@ So a capsule half height of 72.0 _requires_ -74.4 RelativeLocation.Z
 
 ![RelativeLocZ](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/UE4Editor-Win64-DebugGame_2020-01-03_22-21-25.png)
 
-# CharacterMesh Object Type
-Because MoveIt! is a plugin it can not setup collision channels for you. This change is required for ragdoll and physics shot reactions to work correctly.
-
-Go `Edit->Project Settings->Collision` and under "Object Channels" add one called "CharacterMesh" with default set to "Ignore". CharacterMesh should block Pawn. Pawn should overlap CharacterMesh and block PhysicsBody. The rest are up to you.
-
 # Footsteps not working on landscape
 Select your landscape and enable "Generate Overlap Events" or footsteps can not play on Landscapes.
