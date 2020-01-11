@@ -4,7 +4,7 @@ This is a short tutorial to get started with MoveIt!
 1. Add MoveIt to your project and make sure the plugin is enabled
 2. In Content Browser "View Options" make sure "Show Plugin Content" is enabled
 
-_Note: If it is an engine plugin then use "Show Engine Content" instead - note that any modifications you make wont be restricted to this project, its best to copy the content out to your project._
+_Note: If it is an engine plugin then use "Show Engine Content" instead - note that any modifications you make wont be restricted to this project, its best to copy the content out to your project if you plan to modify default content._
 
 ![ViewOptionsPluginContent](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ViewOptionsContentPlugin.png)
 
