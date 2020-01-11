@@ -4,15 +4,7 @@
 * Get back up animation support
 
 # Setup
-Did you know you can transfer physics assets?
-
-1. To get started go to "MoveIt Contents" and duplicate /Character/Mesh/PHAT_Mannequin - Name it whatever you like
-
-2. Open it up. Under "Preview Scene Settings" select your character. The Physics Asset will reopen with your new character assigned.
-
-![PHATPreviewSceneSettings](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/PHATPreviewSceneSettings.png)
-
-3. Adjust any of the shapes if they don't fit well. Save it and you're finished!
+Make sure you have completed [this step here!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage#transfer-physics-asset)
 
 # Usage
 
