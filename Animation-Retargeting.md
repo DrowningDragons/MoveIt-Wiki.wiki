@@ -2,7 +2,7 @@ There are some conveniences in place that you get with MoveIt! when retargeting.
 
 In this guide I will retarget TwinBlast from Paragon. This is his ShadowOps skin.
 
-You should have already started or completed [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
+You should have already started or completed [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
 
 # Set Retargeting Options
 Open your character's skeleton and select Options->Show Retargeting Options
