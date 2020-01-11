@@ -2,9 +2,12 @@ This is a short tutorial to get started with MoveIt!
 
 # Enabling the plugin
 1. Add MoveIt to your project and make sure the plugin is enabled
-2. In Content Browser "View Options" make sure "Show Plugin Content" is enabled
 
-_Note: If it is an engine plugin then use "Show Engine Content" instead - note that any modifications you make wont be restricted to this project, its best to copy the content out to your project if you plan to modify default content._
+2. Show Plugin Content
+    * If using Blueprint with Plugin added to Engine: In Content Browser "View Options" make sure "Show Engine Content" is enabled
+    * In Content Browser "View Options" make sure "Show Plugin Content" is enabled
+
+_Note: If it is an engine plugin any modifications you make wont be restricted to this project, if you want to modify default assets then it might be best to copy them to your project_
 
 ![ViewOptionsPluginContent](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ViewOptionsContentPlugin.png)
 
