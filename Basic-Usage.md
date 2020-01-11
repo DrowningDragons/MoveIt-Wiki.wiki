@@ -46,19 +46,21 @@ _Epic's Retargetting documentation and guides are available from Epic [here (bas
 # Transfer Physics Asset
 Did you know you can transfer physics assets? This is a required step or the character mesh WILL detach when any impact physics or ragdoll is applied. Alternatively, if you want to keep your own physics asset, make sure the root bone has a kinematic shape that the pelvis is constrained to.
 
-1. To get started go to "MoveIt Contents" and duplicate /Character/Mesh/PHAT_Mannequin - Name it whatever you like
+9. To get started go to "MoveIt Contents" and duplicate /Character/Mesh/PHAT_Mannequin - Name it whatever you like
 
-2. Open it up. Under "Preview Scene Settings" select your character. The Physics Asset will reopen with your new character assigned.
+10. Open it up. Under "Preview Scene Settings" select your character. The Physics Asset will reopen with your new character assigned.
 
 ![PHATPreviewSceneSettings](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/PHATPreviewSceneSettings.png)
 
-3. Adjust any of the shapes if they don't fit well. Save it.
+11. Adjust any of the shapes if they don't fit well. Save it.
 
-4. Assign the physics asset to your mesh.
+12. Assign the physics asset to your mesh.
 
 # Replace Animations
-9. Optionally replace animations with your own. MoveIt! animations were hand animated in a short period of time with the intention of being replaced.
+13. Retarget the get up ragdoll animations and assign them to your character (they wont be retargetted or reassigned with the rest)
 
-10. Optionally remove the strafe node if you intend to use a blendspace from a motion capture package (or otherwise). Tutorial coming soon.
+14. Optionally replace animations with your own. MoveIt! animations were hand animated in a short period of time with the intention of being replaced.
 
-11. Make sure to apply the information found in [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
+15. Optionally remove the strafe node if you intend to use a blendspace from a motion capture package (or otherwise). Tutorial coming soon.
+
+16. Make sure to apply the information found in [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
