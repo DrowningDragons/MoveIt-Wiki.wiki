@@ -6,7 +6,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 ## Basic Setup
  * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
- * [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage)
+ * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
 ## Guides
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
@@ -16,7 +16,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
  * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
  * [Add Stamina to Sprinting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Add-Stamina-to-Sprinting)
- * Adding Character Irritation to Impact System
+ * [Adding Character Irritation to Impact System [Coming Soon]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Character-Irritation-to-Impact-System)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
