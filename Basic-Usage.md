@@ -35,7 +35,7 @@ _Look at SKL_Mannequin in the MoveIt content folder for a clear example of what 
             * ik_hand_r
 
 # Retarget
-6. Retarget AB_MoveItMannequin to your own character. [Check the retargeting guide available here](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/COMINGSOON)
+6. Retarget AB_MoveItMannequin to your own character. [Check the retargeting guide available here](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
 
 _Epic's Retargetting documentation and guides are available from Epic [here (basic)](https://docs.unrealengine.com/en-US/Engine/Animation/AnimationRetargeting/index.html) and [here (retargeting manager)](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html)_
 
