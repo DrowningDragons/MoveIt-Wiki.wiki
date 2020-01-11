@@ -2,7 +2,7 @@ There are some conveniences in place that you get with MoveIt! when retargeting.
 
 In this guide I will retarget TwinBlast from Paragon. This is his ShadowOps skin.
 
-You should have already started or completed [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
+You should have already started [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
 
 # Set Retargeting Options
 Open your character's skeleton and select Options->Show Retargeting Options
@@ -43,4 +43,4 @@ If you're still stuck on getting an accurate pose, [check the epic documentation
 
 9. You will see you now have a lot of files. Organize them as you see fit (or don't). Check the animations. If they look strange or warped then [check the epic documentation here](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html) or [jump into the Discord for support](https://discord.gg/rk3VRYv)
 
-10. The retargeting is now complete and you should proceed with the [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage) guide.
+10. The retargeting is now complete and you should proceed with the [Basic Usage](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started) guide.
