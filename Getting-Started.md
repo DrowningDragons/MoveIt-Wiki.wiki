@@ -1,4 +1,4 @@
-This is a basic tutorial to get started with MoveIt!
+This is a basic tutorial to get started with MoveIt! It requires everything you need to know to integrate the system with your custom character.
 
 # Enabling the plugin
 1. Add MoveIt to either the engine or your project and make sure the plugin is enabled
