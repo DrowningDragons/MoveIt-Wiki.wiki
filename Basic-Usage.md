@@ -50,7 +50,9 @@ Did you know you can transfer physics assets? This is a required step or the cha
 
 ![PHATPreviewSceneSettings](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/PHATPreviewSceneSettings.png)
 
-3. Adjust any of the shapes if they don't fit well. Save it and you're finished!
+3. Adjust any of the shapes if they don't fit well. Save it.
+
+4. Assign the physics asset to your mesh.
 
 # Replace Animations
 9. Optionally replace animations with your own. MoveIt! animations were hand animated in a short period of time with the intention of being replaced.
