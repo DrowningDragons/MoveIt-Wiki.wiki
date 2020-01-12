@@ -69,4 +69,4 @@ Did you know you can transfer physics assets? This is a required step or the cha
 
 15. Optionally remove the strafe node if you intend to use a blendspace from a motion capture package (or otherwise). Tutorial coming soon.
 
-16. Make sure to apply the information found in [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
+16. Make sure to apply the information found in [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
