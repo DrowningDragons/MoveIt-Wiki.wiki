@@ -1,0 +1,1 @@
+* Look Target Node has some rare angles where it snaps
