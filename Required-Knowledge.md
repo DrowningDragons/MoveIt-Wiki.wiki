@@ -1,5 +1,5 @@
 # Foreword
-This is the minimum required knowledge to use MoveIt!
+This is the required knowledge to use MoveIt!
 
 Examples are always shown in Blueprint but are of course fully accessible with C++
 
