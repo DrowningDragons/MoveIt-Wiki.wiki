@@ -5,7 +5,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 # Navigation
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 ## Basic Setup
- * [Minimum Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Minimum-Required-Knowledge)
+ * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
  * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
 ## Guides
