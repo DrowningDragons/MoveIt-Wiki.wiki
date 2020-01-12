@@ -2,7 +2,7 @@ This is a basic tutorial to get started with MoveIt! It requires everything you 
 
 # Video Tutorial
 This tutorial is available in Video Format:
- * [Getting Started Tutorial](https://youtu.be/LBI3qtpiJ14)
+ * [Getting Started Tutorial](https://youtu.be/87JhdkSbgOI)
  * [Getting Started Bonus Tutorial: Replacing Animations](COMINGSOON)
 
 # Enabling the plugin
