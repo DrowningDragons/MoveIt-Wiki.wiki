@@ -1,5 +1,10 @@
 This is a basic tutorial to get started with MoveIt! It requires everything you need to know to integrate the system with your custom character.
 
+# Video Tutorial
+This tutorial is available in Video Format:
+ * [Getting Started Tutorial](https://youtu.be/LBI3qtpiJ14)
+ * [Getting Started Bonus Tutorial: Replacing Animations](COMINGSOON)
+
 # Enabling the plugin
 1. Add MoveIt to either the engine or your project and make sure the plugin is enabled
 
