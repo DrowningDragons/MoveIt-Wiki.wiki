@@ -3,7 +3,7 @@ This is a basic tutorial to get started with MoveIt! It requires everything you 
 # Video Tutorial
 This tutorial is available in Video Format:
  * [Getting Started Tutorial](https://youtu.be/87JhdkSbgOI)
- * [Getting Started Bonus Tutorial: Replacing Animations](COMINGSOON)
+ * [Getting Started Tutorial Part 2: Replacing Animations](https://youtu.be/nVHlVBEo7Z0)
 
 # Enabling the plugin
 1. Add MoveIt to either the engine or your project and make sure the plugin is enabled
