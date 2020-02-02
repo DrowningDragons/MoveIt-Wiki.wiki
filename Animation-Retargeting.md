@@ -4,6 +4,9 @@ In this guide I will retarget TwinBlast from Paragon. This is his ShadowOps skin
 
 You should have already started [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
 
+# Video Tutorial
+This is also covered in the [video tutorial for Getting Started](https://youtu.be/87JhdkSbgOI)
+
 # Set Retargeting Options
 Open your character's skeleton and select Options->Show Retargeting Options
 
