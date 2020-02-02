@@ -1,1 +1,2 @@
-No questions have been asked!
+* What is "Cycled" movement
+  * This mimics games such as Mario Odyssey and Zelda BOTW, where the character runs in a small circle instead of simply spinning on the spot, and pivots to change direction in place
