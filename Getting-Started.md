@@ -12,6 +12,8 @@ This tutorial is available in Video Format:
 
 _Note: If it is an engine plugin any modifications you make wont be restricted to this project, if you want to modify default assets then it might be best to copy them to your project_
 
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/ViewOptionsContentPlugin.png)
+
 ![ViewOptionsPluginContent](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ViewOptionsContentPlugin.png)
 
 # Creating the character
@@ -55,6 +57,8 @@ Did you know you can transfer physics assets? This is a required step or the cha
 9. To get started go to "MoveIt Contents" and duplicate /Character/Mesh/PHAT_Mannequin - Name it whatever you like
 
 10. Open it up. Under "Preview Scene Settings" select your character. The Physics Asset will reopen with your new character assigned.
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/PHATPreviewSceneSettings.png)
 
 ![PHATPreviewSceneSettings](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/PHATPreviewSceneSettings.png)
 
