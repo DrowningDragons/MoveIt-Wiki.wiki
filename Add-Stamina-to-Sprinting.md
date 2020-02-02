@@ -16,9 +16,9 @@ All this work will be done in your character blueprint
 ## Event Tick
 * Setup your blueprint graph Event Tick like so: 
 
-[Full Image](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/AddingStaminaEventTick.png)
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/AddingStaminaEventTick.png)
 
-![AddingStaminaEventTick](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/AddingStaminaEventTick.png)
+![AddingStaminaEventTick](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/AddingStaminaEventTick.png)
 
 * Now any time you sprint your stamina will deplete, and when you're not sprinting (or below walk speed from turning) it will refill. _Of course, to visualize this you will either need to add it to your interface or at least Print String it :)_
 
