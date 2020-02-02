@@ -13,6 +13,8 @@ Entry and exit from ragdoll is not implemented out of the box as it depends on h
 ## From Player Input
 BP_MoveItCharacterDemo has a working input example
 
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/RagdollBPInput.png)
+
 ![RagdollBPInput](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RagdollBPInput.png)
 
 ## From External Sources & Events
