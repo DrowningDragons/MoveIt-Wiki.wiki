@@ -4,7 +4,7 @@
 * Get back up animation support
 
 # Setup
-Make sure you have completed [this step here!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Basic-Usage#transfer-physics-asset)
+Make sure you have completed [this step here!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started#transfer-physics-asset)
 
 # Usage
 
