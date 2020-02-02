@@ -10,9 +10,13 @@ This is also covered in the [video tutorial for Getting Started](https://youtu.b
 # Set Retargeting Options
 Open your character's skeleton and select Options->Show Retargeting Options
 
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/RetargetingOptions.png)
+
 ![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RetargetingOptions.png)
 
 1. Change everything to "Skeleton" by right clicking the root bone and selecting "Recursively Set Translation Retargeting Skeleton"
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/RetargetSkeleton.png)
 
 ![RetargetSkeleton](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RetargetSkeleton.png)
 
@@ -23,6 +27,8 @@ Open your character's skeleton and select Options->Show Retargeting Options
 # Retarget Manager
 
 4. Open the retarget manager
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/OpenRetargetManager.png)
 
 ![OpenRetargetManager](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/OpenRetargetManager.png)
 
