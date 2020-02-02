@@ -11,6 +11,9 @@ AddMovementInput is forbidden in MoveIt! - it does not record inputs the way Mov
 Instead, use AddForwardMovementInput and AddRightMovementInput - they require no special use, just use them the same way you would use AddMovementInput.
 
 This is the recommended (perhaps required) input setup for MoveIt!:
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/UE4Editor-Win64-DebugGame_2020-01-03_22-19-42.png)
+
 ![AddMovementInput](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/UE4Editor-Win64-DebugGame_2020-01-03_22-19-42.png)
 
 # Character Mesh RelativeLocation.Z
@@ -19,6 +22,8 @@ For the Foot IK to work correctly the mesh needs to be placed at a mathematicall
 The formula is `-CapsuleHalfHeight - 2.4` (this is because CMC keeps the capsule 2.4 units off the ground)
 
 So a capsule half height of 72.0 _requires_ -74.4 RelativeLocation.Z
+
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/UE4Editor-Win64-DebugGame_2020-01-03_22-21-25.png)
 
 ![RelativeLocZ](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/UE4Editor-Win64-DebugGame_2020-01-03_22-21-25.png)
 
