@@ -1,7 +1,7 @@
 ## 1.10 (coming soon)
-* New turn in place system
-* New animations
-* Turn in place animation tools (for extracting curves from root motion, etc)
+* New turn in place system (based on Fortnite's)
+  * Animation tools for extracting curves from root motion and modifying existing curves to be compatible
+* New animation sets
 
 ## 1.03
 * Removed unnecessary check that could cause issues
