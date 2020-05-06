@@ -11,6 +11,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
 ## Guides
+ * [Turn In Place](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Turn-In-Place-Setup)
  * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
