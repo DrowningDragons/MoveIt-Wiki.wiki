@@ -3,6 +3,7 @@
   * Animation tools (for extracting curves from root motion and modifying existing curves to be compatible)
 * New animations for both unarmed and rifle states
 * Bug fix: Foot IK node would shift pelvis weight back or forward (depending on pose) while Idle
+* Fixed Anim Graph ordering (better aim offset and weapon pose posing)
 
 ## 1.03
 * Removed unnecessary check that could cause issues
