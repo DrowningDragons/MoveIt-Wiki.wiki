@@ -1,6 +1,7 @@
 # Navigation
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
+* [Future Updates & Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Future-Updates-&-Community-Requests)
 ## Basic Setup
  * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
  * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
