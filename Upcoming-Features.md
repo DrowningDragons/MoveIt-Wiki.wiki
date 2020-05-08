@@ -4,4 +4,4 @@
 * Ducking tutorial
 * Character irritation tutorial
 * ViewComponent Tutorial
-* Floor Sliding Tutorial (Or feature...)
+* Floor Sliding Tutorial (or feature...)
