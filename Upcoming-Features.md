@@ -3,3 +3,4 @@
 * Custom TIP animation tutorial
 * Ducking tutorial
 * Character irritation tutorial
+* ViewComponent Tutorial
