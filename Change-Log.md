@@ -4,7 +4,7 @@
 * Changed the cameras to have nicer angles
 * Turn in place tool: Removed need for specified angle with distance based curve and fixed issue when processing multiple assets
 * Start & stop animations
-## 1.10
+## 1.10 (Coming Soon)
 * New turn in place system (based on Fortnite's)
   * Animation tools (for extracting curves from root motion and modifying existing curves to be compatible)
 * New animations for both unarmed and rifle states
