@@ -1,6 +1,6 @@
-Requests listed here have been approved.
+_Requests listed here have been approved._
 
-# Upcoming Community requests
+# Upcoming Community Requests
 
 
 # Completed Community Requests
