@@ -10,6 +10,7 @@
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
 ## Guides
  * [Turn In Place](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Turn-In-Place-Setup)
+ * [Walk, Start, Stop Animation Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Walk,-Start,-Stop-Animation-Setup)
  * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
