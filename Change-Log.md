@@ -1,4 +1,4 @@
-## 1.21
+## 1.21 (Coming Soon)
 * Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
 
 ## 1.20
