@@ -1,9 +1,12 @@
 ## 1.11 (Coming Soon)
+* Start & stop animations
 * Corrected editor module type (caused issues with standalone animations)
 * Changed the default ground friction, makes the movement much nicer
 * Changed the cameras to have nicer angles
 * Turn in place tool: Removed need for specified angle with distance based curve and fixed issue when processing multiple assets
-* Start & stop animations
+* Fixed bug with incline curves in CMC returning incorrect value
+* Removed CanEditChange in favour of EditCondition (thanks to obsoletion of 4.22)
+
 ## 1.10 (Coming Soon)
 * New turn in place system (based on Fortnite's)
   * Animation tools (for extracting curves from root motion and modifying existing curves to be compatible)
