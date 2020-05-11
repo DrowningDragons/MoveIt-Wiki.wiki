@@ -1,4 +1,7 @@
-## 1.20 (Coming Soon)
+## 1.21
+* Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
+
+## 1.20
 * Turning radius (cycled movement) implemented for orient to view
 * Changed to velocity based animations (from acceleration) - this is beta but has been enabled by default due to overwhelming benefit
 * Fixed bug with ragdoll and turn in place (may still have issues, but its improved)
@@ -6,7 +9,7 @@
 * PivotType can be set to disabled
 * Overall improvements to animation logic
 
-## 1.11 (Coming Soon)
+## 1.11
 * Start & stop animations
 * Corrected editor module type (caused issues with standalone animations)
 * Changed the default ground friction, makes the movement much nicer
@@ -15,7 +18,7 @@
 * Fixed bug with incline curves in CMC returning incorrect value
 * Removed CanEditChange in favour of EditCondition (thanks to obsoletion of 4.22) - this also fixes the warnings in 4.25 due to UProperty change to FProperty
 
-## 1.10 (Coming Soon)
+## 1.10
 * New turn in place system (based on Fortnite's)
   * Animation tools (for extracting curves from root motion and modifying existing curves to be compatible)
 * New animations for both unarmed and rifle states
