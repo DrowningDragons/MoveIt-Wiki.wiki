@@ -19,7 +19,6 @@
  * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
  * [Add Stamina to Sprinting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Add-Stamina-to-Sprinting)
  * [Cycled Movement & Pivoting (Mario & Zelda Movement)](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Cycled-Movement-&-Pivoting-(Mario-&-Zelda-Movement))
- * [Adding Character Irritation to Impact System [Coming Soon]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Character-Irritation-to-Impact-System)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
