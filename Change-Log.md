@@ -1,3 +1,11 @@
+# 1.20 (Coming Soon)
+* Turning radius (cycled movement) implemented for orient to view
+* Changed to velocity based animations (from acceleration) - this is beta but has been enabled by default due to overwhelming benefit
+* Fixed bug with ragdoll and turn in place (may still have issues, but its improved)
+* Pivot speed threshold can use percentage of max speed instead of specific value
+* PivotType can be set to disabled
+* Overall improvements to animation logic
+
 ## 1.11 (Coming Soon)
 * Start & stop animations
 * Corrected editor module type (caused issues with standalone animations)
