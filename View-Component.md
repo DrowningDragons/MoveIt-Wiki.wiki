@@ -1,3 +1,7 @@
+# Foreword
+There is an additional video tutorial [that you can do here](https://youtu.be/ZcoXSqh8gl8) which will give you a much deeper understanding.
+
+# View Component
 View Component provides transitions for character states and seamless blending between any number of cameras.
 
 From here on out, 'Character State' refers to actions such as crouching (and standing) and sprinting, etc.
