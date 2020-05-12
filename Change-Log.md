@@ -2,6 +2,7 @@
 * Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
 * Integrating turn in place and ragdoll
 * Fixed animation jitter in packaged builds when starting/stopping (gait spring tick issue)
+* Fixed bug where moving animation continues to play after walking into wall
 
 ## 1.20
 * Turning radius (cycled movement) implemented for orient to view
