@@ -7,6 +7,8 @@
 * Acceleration jitter (when using velocity for strafing?) purely in packaged build
 * Trouble running up stairs?
 
+# Fixed in Next Update
+
 # Issues
 * Look Target Node has some rare angles where it snaps
 
