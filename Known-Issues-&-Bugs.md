@@ -4,6 +4,7 @@
 * Bumping into other characters sometimes causes erroneous pose
 * When using velocity, moving animation continues to play after walking into wall
 * Procedural gait has some weird adjustment to left leg when walking into wall
+* Acceleration jitter (when using velocity for strafing?) purely in packaged build
 
 # Issues
 * Look Target Node has some rare angles where it snaps
