@@ -1,8 +1,8 @@
 # Bugs
 * Impulse from bumping into other characters does not appear to diminish
 * Bumping into other characters sometimes causes erroneous pose
-* Procedural gait has some weird adjustment to left leg when walking into wall
-* Trouble running up stairs?
+* Procedural gait does not limit outward knee placement, and some animations look plain erroneous when walking into walls (run forward, sprint forward)
+* Trouble running up stairs
 
 # Fixed in Next Update
 * When standing up from ragdoll incorrect turning occurs
