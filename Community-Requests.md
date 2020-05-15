@@ -1,7 +1,9 @@
 _Requests listed here have been approved._
 
 # Upcoming Community Requests
-Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
+* Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
+* Implement MoveIt with AI (lichs)
+* FootIK tutorial (including how to change states + esp. when moving or stopping)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
