@@ -15,6 +15,7 @@
 * Overall improvements to animation logic
 
 ## 1.11
+Update guide for pre-existing blueprints: https://youtu.be/ofAwLMgBD_0
 * Start & stop animations
 * Corrected editor module type (caused issues with standalone animations)
 * Changed the default ground friction, makes the movement much nicer
@@ -24,6 +25,7 @@
 * Removed CanEditChange in favour of EditCondition (thanks to obsoletion of 4.22) - this also fixes the warnings in 4.25 due to UProperty change to FProperty
 
 ## 1.10
+Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo
 * New turn in place system (based on Fortnite's)
   * Animation tools (for extracting curves from root motion and modifying existing curves to be compatible)
 * New animations for both unarmed and rifle states
