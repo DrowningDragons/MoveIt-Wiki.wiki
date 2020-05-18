@@ -1,7 +1,5 @@
-## 1.22 (Coming Soon)
-* Animation graph overhaul allowing layering of weapon poses
-
 ## 1.21 (Awaiting Approval)
+* Animation graph overhaul allowing layering of weapon poses
 * Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
 * Integrating turn in place and ragdoll
 * Fixed animation jitter in packaged builds when starting/stopping (gait spring tick issue)
