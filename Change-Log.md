@@ -1,4 +1,5 @@
 ## 1.21 (Awaiting Approval)
+Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
 * Animation graph overhaul allowing layering of weapon poses
 * Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
 * Integrating turn in place and ragdoll
