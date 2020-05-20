@@ -5,6 +5,7 @@ Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
 * Integrating turn in place and ragdoll
 * Fixed animation jitter in packaged builds when starting/stopping (gait spring tick issue)
 * Fixed bug where moving animation continues to play after walking into wall
+* New non-developer editor module for tools
 
 ## 1.20
 * Turning radius (cycled movement) implemented for orient to view
