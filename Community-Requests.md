@@ -4,6 +4,7 @@ _Requests listed here have been approved._
 * Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
 * Implement MoveIt with AI (lichs)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
+* FootIK lateral clipping prevention (tritonsailor)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
