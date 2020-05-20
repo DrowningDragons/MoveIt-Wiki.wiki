@@ -1,4 +1,5 @@
 # Features
+* TIP anim play rate settings when at (or near) max turn angle
 
 # Tutorials
 * Jetpack tutorial
