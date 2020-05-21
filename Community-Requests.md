@@ -5,6 +5,7 @@ _Requests listed here have been approved._
 * Implement MoveIt with AI (lichs)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * FootIK lateral clipping prevention (tritonsailor)
+* Blueprint node overview (meatpole3xpress)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
