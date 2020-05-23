@@ -6,6 +6,7 @@ _Requests listed here have been approved._
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * FootIK lateral clipping prevention (tritonsailor)
 * Blueprint node overview (meatpole3xpress)
+* Performance testing (large player count, ThirdPersonTemplate vs MoveIt vs ALS) (meatpole3xpress)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
