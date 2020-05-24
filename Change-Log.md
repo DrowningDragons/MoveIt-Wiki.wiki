@@ -1,5 +1,6 @@
 ## 1.22 (Awaiting Approval)
 * Gait node improvement (minimum gait prevents legs turning outward and provides nicer starts/stops)
+* Added nice UI to demo character, changed cameras and movement modes into mini-game mode settings
 
 ## 1.21 (Released 4.24/4.25, Awaiting Approval 4.23)
 Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
