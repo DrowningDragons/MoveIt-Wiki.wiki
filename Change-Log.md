@@ -1,3 +1,6 @@
+## 1.22
+* Gait node improvement (minimum gait prevents legs turning outward and provides nicer starts/stops)
+
 ## 1.21 (Released 4.24/4.25, pending 4.23)
 Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
 * Animation graph overhaul allowing layering of weapon poses
