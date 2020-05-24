@@ -7,6 +7,7 @@ _Requests listed here have been approved._
 * FootIK lateral clipping prevention (tritonsailor)
 * Blueprint node overview (meatpole3xpress)
 * Performance testing (large player count, ThirdPersonTemplate vs MoveIt vs ALS) (meatpole3xpress)
+* Testing with Animals (leadex)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
