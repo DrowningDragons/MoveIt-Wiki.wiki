@@ -2,10 +2,6 @@ Welcome to the MoveIt! wiki
 
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 
-Welcome to the MoveIt! wiki
-
-Here you will find documentation, guides, and troubleshooting tips for MoveIt!
-
 # Navigation
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
