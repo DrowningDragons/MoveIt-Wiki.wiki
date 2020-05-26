@@ -1,6 +1,7 @@
 # Features
 * TIP anim play rate settings when at (or near) max turn angle (allow for slower turn animations, until higher speed is required)
 * True FPS view using vision stabilization (experiment, not guaranteed feature)
+* Performance updates
 
 # Tutorials
 * Creating physics asset for non-UE4 characters
