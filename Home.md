@@ -28,8 +28,5 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Known Issues & Bugs](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Known-Issues-&-Bugs)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
-## Advanced
- * Customizing Procedural Ducking
- * Customizing Landing
 ## Integration
  * [Survival Game Kit](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Integration:-SurvivalGameKit)
