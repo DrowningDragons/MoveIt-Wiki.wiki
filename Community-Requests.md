@@ -10,6 +10,7 @@
 * When stopping before walking off a ledge, play a recovery stopping animation (tritonsailor)
   * When pivoting before walking off a ledge, play a recovery pivot animation (tritonsailor)
 * Balancing animation on ledge (tritonsailor)
+* Look into CustomMovement (bonez)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
