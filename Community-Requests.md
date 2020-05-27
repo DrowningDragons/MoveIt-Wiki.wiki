@@ -1,4 +1,4 @@
-_Requests listed here have been approved._
+_Requests listed here have been approved unless otherwise stated._
 
 # Upcoming Community Requests
 * Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
@@ -8,6 +8,7 @@ _Requests listed here have been approved._
 * Blueprint node overview (meatpole3xpress)
 * Performance testing (large player count, ThirdPersonTemplate vs MoveIt vs ALS) (meatpole3xpress)
 * Testing with Animals (leadex)
+* When falling near a ledge, act as if sliding down that ledge (or interacting with it in some way) (dean)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
