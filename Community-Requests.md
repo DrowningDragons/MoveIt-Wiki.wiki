@@ -7,9 +7,9 @@
 * Performance testing (large player count, ThirdPersonTemplate vs MoveIt vs ALS) (meatpole3xpress)
 * Testing with Animals (leadex)
 * When falling near a ledge, act as if sliding down that ledge (or interacting with it in some way) (dean)
-* When stopping before walking off a ledge, play a recovery stopping animation
-  * When pivoting before walking off a ledge, play a recovery pivot animation
-* Balancing animation on ledge
+* When stopping before walking off a ledge, play a recovery stopping animation (tritonsailor)
+  * When pivoting before walking off a ledge, play a recovery pivot animation (tritonsailor)
+* Balancing animation on ledge (tritonsailor)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
