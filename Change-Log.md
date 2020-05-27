@@ -4,6 +4,7 @@
 * Added nice UI to demo character, changed cameras and movement modes into mini-game mode settings
 * TIP Tools has button to remove all anim notifies
 * Fixed an issue where friction wasn't being correctly modified when using separate braking friction
+* Fixed an issue where sprinting braking deceleration was being incorrectly applied
 
 ## 1.21 (Released 4.24/4.25, Awaiting Approval 4.23)
 Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
