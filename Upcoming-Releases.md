@@ -3,6 +3,7 @@
 * True FPS view using vision stabilization (experiment, not guaranteed feature)
 * Performance optimizations
 * Investigation into climbing
+* Better transition into and out of sprinting
 
 # Tutorials
 * Creating physics asset for non-UE4 characters
