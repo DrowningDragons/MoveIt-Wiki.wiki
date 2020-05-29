@@ -1,4 +1,5 @@
 ## 1.22 (Awaiting Approval)
+Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Floor Sliding added as beta feature
 * Gait node improvement (minimum gait prevents legs turning outward and provides nicer starts/stops)
 * Added better options for disabling wall impact effects
