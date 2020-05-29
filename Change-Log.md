@@ -2,9 +2,14 @@
 Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Floor Sliding added as beta feature
 * Gait node improvement (minimum gait prevents legs turning outward and provides nicer starts/stops)
+* Strafe right orientation has better angles
+* Strafe right has better sprint direction detection
+* Stopping directional issues (esp. with strafe right) resolved
+* Improved procedural strafing logic
 * Added better options for disabling wall impact effects
 * Added nice UI to demo character, changed cameras and movement modes into mini-game mode settings
 * TIP Tools has button to remove all anim notifies
+* Footstep particle less noticable, less white
 * Fixed an issue where friction wasn't being correctly modified when using separate braking friction
 * Fixed an issue where sprinting braking deceleration was being incorrectly applied
 * Fixed issue with MICharacterMovement not marked as transient
