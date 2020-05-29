@@ -13,6 +13,8 @@ Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Fixed an issue where friction wasn't being correctly modified when using separate braking friction
 * Fixed an issue where sprinting braking deceleration was being incorrectly applied
 * Fixed issue with MICharacterMovement not marked as transient
+* Fixed issue where animation montages were rotated after playing
+* Fixed issue where animates montages encountered foot sliding
 
 ## 1.21 (Released 4.24/4.25, Awaiting Approval 4.23)
 Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
