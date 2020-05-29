@@ -5,6 +5,7 @@
 * Investigation into climbing
 * Better transition into and out of sprinting
 * Update guide to include animation retargets for GetWeaponAnimInfo
+* Ragdoll Tutorial
 
 # Tutorials
 * Creating physics asset for non-UE4 characters
