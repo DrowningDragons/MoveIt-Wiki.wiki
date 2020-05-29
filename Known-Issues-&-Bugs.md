@@ -3,6 +3,7 @@
 * Bumping into other characters sometimes causes erroneous pose
 * Procedural gait does not limit outward knee placement, and some animations look plain erroneous when walking into walls (run forward, sprint forward)
 * Trouble running up stairs
+* Foot orientation when stopping from 'over shoulder' movement
 
 # Fixed in Next Update
 * When standing up from ragdoll incorrect turning occurs
