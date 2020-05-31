@@ -10,6 +10,7 @@
 # Tutorials
 * Creating physics asset for non-UE4 characters
 * Anim Graph Settings
+* Weapon Setup
 * Jetpack tutorial
 * Traditional strafe tutorial
 * Ducking tutorial
