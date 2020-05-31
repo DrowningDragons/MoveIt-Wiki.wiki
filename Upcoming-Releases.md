@@ -11,8 +11,8 @@
 * Creating physics asset for non-UE4 characters
 * Anim Graph Settings
 * Weapon Setup
+* Footstep / Impact
 * Jetpack tutorial
-* Traditional strafe tutorial
 * Ducking tutorial
 * Character irritation tutorial
 * Floor Sliding Tutorial (or feature...)
