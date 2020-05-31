@@ -1,4 +1,4 @@
-## 1.23 (Coming Soon)
+## 1.23 (Coming Later)
 * Quadruped support & addition of the MoveIt Dog
 
 ## 1.22 (Awaiting Approval)
