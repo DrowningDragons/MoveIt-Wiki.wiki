@@ -15,6 +15,7 @@ Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Fixed issue with MICharacterMovement not marked as transient
 * Fixed issue where animation montages were rotated after playing
 * Fixed issue where animates montages encountered foot sliding
+* Fixed incorrect inversion of armed state for strafing nodes
 
 ## 1.21 (Released 4.24/4.25, Awaiting Approval 4.23)
 Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
