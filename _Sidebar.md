@@ -11,6 +11,7 @@
 ## Guides & Tutorials
  * [Character Movement Properties](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Movement-Properties)
  * [Turn In Place](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Turn-In-Place-Setup)
+ * [Strafing](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Strafing)
  * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
  * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
  * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
