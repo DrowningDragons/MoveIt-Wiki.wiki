@@ -1,3 +1,6 @@
+## 1.23 (Coming Soon)
+* Quadruped support & addition of the MoveIt Dog
+
 ## 1.22 (Awaiting Approval)
 Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Floor Sliding added as beta feature
