@@ -11,6 +11,7 @@ Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * TIP Tools has button to remove all anim notifies
 * TIP Tools fixed bug where it doesn't check for curve before removing
 * Footstep particle less noticable, less white
+* Dog added (model only, pending next release)
 * Fixed an issue where friction wasn't being correctly modified when using separate braking friction
 * Fixed an issue where sprinting braking deceleration was being incorrectly applied
 * Fixed issue with MICharacterMovement not marked as transient
