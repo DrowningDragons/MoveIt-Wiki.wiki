@@ -9,6 +9,7 @@
 
 # Tutorials
 * Creating physics asset for non-UE4 characters
+* Anim Graph Settings
 * Jetpack tutorial
 * Traditional strafe tutorial
 * Ducking tutorial
