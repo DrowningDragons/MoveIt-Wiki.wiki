@@ -1,4 +1,5 @@
-## 1.23 (Coming Later, ETA ~11 June + Epic Approval Period)
+## 1.23 (Coming Later)
+*ETA ~11 June + Epic Approval Period*
 * Quadruped support & addition of the MoveIt Dog
 
 ## 1.22 (Awaiting Approval)
