@@ -1,6 +1,9 @@
-## 1.23 (Coming Later)
+## 1.2x (Coming Later)
 *ETA ~11 June + Epic Approval Period*
 * Quadruped support & addition of the MoveIt Dog
+
+# 1.23 (Coming Soon)
+* Root motion resets turn in place properly
 
 ## 1.22
 Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
