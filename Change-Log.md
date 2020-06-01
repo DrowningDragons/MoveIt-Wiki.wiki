@@ -1,9 +1,6 @@
-## 1.2x (Coming Later)
-*ETA ~11 June + Epic Approval Period*
+## 1.23 (Coming Soon)
 * Quadruped support & addition of the MoveIt Dog
 * Separate move backward speed multiplier for crouching
-
-## 1.23 (Coming Soon)
 * Root motion resets turn in place properly
 
 ## 1.22
