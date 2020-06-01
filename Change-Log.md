@@ -2,7 +2,7 @@
 *ETA ~11 June + Epic Approval Period*
 * Quadruped support & addition of the MoveIt Dog
 
-# 1.23 (Coming Soon)
+## 1.23 (Coming Soon)
 * Root motion resets turn in place properly
 
 ## 1.22
