@@ -11,6 +11,7 @@
   * When pivoting before walking off a ledge, play a recovery pivot animation (tritonsailor)
 * Balancing animation on ledge (tritonsailor)
 * Look into CustomMovement (bonez)
+* Integration with ShooterGame (tritonsailor) - (after true first person)
 
 # Completed Community Requests
 * Orient To View With Cycle (dean)
