@@ -2,7 +2,7 @@
 *ETA ~11 June + Epic Approval Period*
 * Quadruped support & addition of the MoveIt Dog
 
-## 1.22 (Awaiting Approval)
+## 1.22
 Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Floor Sliding added as beta feature
 * Gait node improvement (minimum gait prevents legs turning outward and provides nicer starts/stops)
@@ -23,7 +23,7 @@ Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Fixed issue where animates montages encountered foot sliding
 * Fixed incorrect inversion of armed state for strafing nodes
 
-## 1.21 (Released 4.24/4.25, Awaiting Approval 4.23)
+## 1.21
 Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
 * Animation graph overhaul allowing layering of weapon poses
 * Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
