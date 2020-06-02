@@ -1,5 +1,6 @@
 ## 1.23 (Coming Soon)
 * Quadruped support & addition of the MoveIt Dog
+* Client-side predicted randomization! (eg. net synced randomized recoil patterns)
 * Separate move backward speed multiplier for crouching
 * Root motion resets turn in place properly
 
