@@ -1,8 +1,10 @@
 ## 1.23 (Coming Soon)
 * Quadruped support & addition of the MoveIt Dog
 * Client-side predicted randomization! (eg. net synced randomized recoil patterns)
+* Niagara support for MIPhysicalMaterial
 * Separate move backward speed multiplier for crouching
 * Root motion resets turn in place properly
+* Added game mode to FeatureMap
 
 ## 1.22
 Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
