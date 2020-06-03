@@ -1,5 +1,5 @@
 ## 1.23 (Coming Soon)
-* Quadruped support & addition of the MoveIt Dog
+* Work-In-Progress Quadruped Support (Pre-Alpha) & addition of the MoveIt Dog
 * Client-side predicted randomization! (eg. net synced randomized recoil patterns)
 * Niagara support for MIPhysicalMaterial
 * Separate move backward speed multiplier for crouching
