@@ -4,8 +4,10 @@
 2. Navigate to the UE4 directory, it should look something like this (but with the engines you have installed)
 
 ![](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/EngineDirectory.png)
+
 3. Open the engine folder you installed MoveIt to then go to Engine/Plugins/Marketplace
 4. Copy MoveIt to your project directory Plugins folder (you may need to make this folder)
+
 ![](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ProjectPluginFolder2.png)
 
 _The Plugins folder should not contain a "MoveIt" folder_
