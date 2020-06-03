@@ -4,6 +4,7 @@
 * [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Basic Setup
+ * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
  * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
  * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
