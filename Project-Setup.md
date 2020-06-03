@@ -23,7 +23,7 @@ Make sure MoveIt is enabled in your .uproject and add "MoveIt" to your Build.cs 
 
 It is recommended to extend MoveIt rather than modify MoveIt to make updating painless. MoveIt doesn't offer file diffing for source code updates (you would need to set that up yourself or use Beyond Compare).
 
-# Updating MoveIt
+# Updating MoveIt!
 
 1. Update via the Epic Games Launcher
 2. Delete MoveIt folder from your plugins directory
