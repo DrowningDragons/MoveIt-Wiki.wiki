@@ -12,8 +12,8 @@
 
 _The Plugins folder should now contain a "MoveIt" folder_
 
-5. If you are doing a blueprint only project, you should be good to go
-6. If doing a C++ project you will want to generate project files so that MoveIt shows up in Visual Studio
+If you are doing a blueprint only project, you should be good to go
+If doing a C++ project you will want to generate project files so that MoveIt shows up in Visual Studio
 
 MoveIt should automatically be enabled when you load the project - if its not there, double check it is enabled.
 
