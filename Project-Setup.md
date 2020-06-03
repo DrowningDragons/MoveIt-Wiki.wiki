@@ -27,7 +27,7 @@ It is recommended to extend MoveIt rather than modify MoveIt to make updating pa
 # Updating MoveIt!
 
 1. Update via the Epic Games Launcher
-2. Delete MoveIt folder from your plugins directory
+2. Delete MoveIt folder from your project's plugins directory
 3. Copy/paste the MoveIt folder from your Engine/Plugins/Marketplace directory
 4. If working with a source project this is a good time to delete all Binaries/Intermediate and generate project files again
 5. Either follow the corresponding video in the [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log) for updating any pre-existing animation blueprints, or re-target from scratch if you would prefer
