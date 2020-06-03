@@ -10,7 +10,7 @@
 
 ![](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ProjectPluginFolder2.png)
 
-_The Plugins folder should not contain a "MoveIt" folder_
+_The Plugins folder should now contain a "MoveIt" folder_
 
 5. If you are doing a blueprint only project, you should be good to go
 6. If doing a C++ project you will want to generate project files so that MoveIt shows up in Visual Studio
