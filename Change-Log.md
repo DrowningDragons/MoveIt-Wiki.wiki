@@ -1,6 +1,8 @@
 ## 1.23 (Coming Soon)
 * Work-In-Progress Quadruped Support (Pre-Alpha) & addition of the MoveIt Dog
 * Client-side predicted randomization! (eg. net synced randomized recoil patterns)
+* Walk Animations & Blendspace setup
+* Improved lean animation & setup
 * Niagara support for MIPhysicalMaterial
 * Separate move backward speed multiplier for crouching
 * Root motion resets turn in place properly
