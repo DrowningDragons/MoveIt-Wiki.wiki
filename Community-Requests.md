@@ -3,7 +3,6 @@
 * Implement MoveIt with AI (lichs)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * FootIK lateral clipping prevention (tritonsailor)
-* Blueprint node overview (meatpole3xpress)
 * Performance testing (large player count, ThirdPersonTemplate vs MoveIt vs ALS) (meatpole3xpress)
 * Testing with Animals (leadex)
 * When falling near a ledge, act as if sliding down that ledge (or interacting with it in some way) (dean)
