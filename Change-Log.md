@@ -1,5 +1,5 @@
 ## 1.23 (Coming Soon)
-* Work-In-Progress Quadruped Support (Pre-Alpha) & addition of the MoveIt Dog
+* Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
 * Client-side predicted randomization! (eg. net synced randomized recoil patterns)
 * Walk Animations & Blendspace setup & GetMaxAnimSpeed added to CMC so that pivot and slopes properly reflect anim speed
 * Improved leaning setup
