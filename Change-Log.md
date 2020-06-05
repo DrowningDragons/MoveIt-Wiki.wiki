@@ -1,5 +1,5 @@
 ## 2.0
-* New animation set
+* New animation set & features
 * Improved turn in place
 
 ## 1.23 (Coming Soon)
