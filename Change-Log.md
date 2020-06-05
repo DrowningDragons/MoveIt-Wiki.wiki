@@ -1,3 +1,7 @@
+## 2.0
+* New animation set
+* Improved turn in place
+
 ## 1.23 (Coming Soon)
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
 * Client-side predicted randomization! (eg. net synced randomized recoil patterns)
