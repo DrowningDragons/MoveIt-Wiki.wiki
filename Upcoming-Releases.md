@@ -1,5 +1,4 @@
 # Features
-* TIP anim play rate settings when at (or near) max turn angle (allow for slower turn animations, until higher speed is required)
 * True FPS view using vision stabilization (experiment, not guaranteed feature)
 * Performance optimizations
 * Investigation into climbing
@@ -13,7 +12,8 @@
 * Anim Graph Settings
 * Weapon Setup
 * Footstep / Impact
-* Jetpack tutorial
-* Ducking tutorial
-* Character irritation tutorial
-* Floor Sliding Tutorial (or feature...)
+* Jetpack
+* Ducking
+* Character Irritation
+* ShooterGame Integration
+* New SGK Integration tutorial
