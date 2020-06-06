@@ -1,6 +1,11 @@
 ## 2.0
 * New animation set & features
 * Improved turn in place
+  * Reworked anim graph setup and core logic for nicer / cleaner turning
+  * Unlimited custom step sizes (rather than restricted to 2)
+  * Rest frames now work properly (IsTurning becoming false)
+  * Turn animation rate based on reaching max turn angle
+  * Turn animation rate based on changing direction while playing previous (other direction) animation
 * Simplified base character
 
 ## 1.23 (Coming Soon)
