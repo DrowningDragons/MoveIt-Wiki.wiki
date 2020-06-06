@@ -1,6 +1,7 @@
 ## 2.0
 * New animation set & features
 * Improved turn in place
+* Simplified base character
 
 ## 1.23 (Coming Soon)
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
