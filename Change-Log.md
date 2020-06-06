@@ -6,6 +6,13 @@
   * Rest frames now work properly (IsTurning becoming false)
   * Turn animation rate based on reaching max turn angle
   * Turn animation rate based on changing direction while playing previous (other direction) animation
+* Overhaul of procedural strafe node
+  * No longer modifies IK
+    * Trade-off is that it always requires pelvis orientation of 1.0 (which was already required for weapons anyway)
+  * Now embedded in anim graph, anywhere you want procedural strafing generated (or setup differently)
+  * Greatly simplified strafe settings in anim instance
+  * Pivoting works much better isolated from procedural strafing
+  * Weapon poses blend more naturally
 * Simplified base character
 
 ## 1.23 (Coming Soon)
