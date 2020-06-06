@@ -13,6 +13,7 @@
   * Greatly simplified strafe settings in both anim instance and strafe node
   * Pivoting works much better isolated from procedural strafing
   * Weapon poses blend more naturally
+* Legacy Turn In Place Node Removed
 * Simplified base character
 
 ## 1.23 (Coming Soon)
