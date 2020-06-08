@@ -8,6 +8,7 @@
 
 # Tutorials
 * Creating physics asset for non-UE4 characters
+* Setting default movement system
 * Generate reduced turn animations for free
 * Anim Graph Settings
 * Weapon Setup
