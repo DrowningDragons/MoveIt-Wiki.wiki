@@ -1,4 +1,4 @@
-## 2.0
+## 2.0 (Not yet released)
 * New animation set & features
 * Improved turn in place
   * Reworked anim graph setup and core logic for nicer / cleaner turning
@@ -10,7 +10,7 @@
 * Legacy Weapon Pose Removed (In favour of new anim graph setup which has proper blending)
 * Simplified base character
 
-## 1.23 (Coming Soon)
+## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
 * Client-side predicted randomization! (eg. net synced randomized recoil patterns)
 * Walk Animations & Blendspace setup & GetMaxAnimSpeed added to CMC so that pivot and slopes properly reflect anim speed
