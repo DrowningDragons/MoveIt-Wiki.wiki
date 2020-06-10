@@ -6,6 +6,7 @@
   * Rest frames now work properly (IsTurning becoming false)
   * Turn animation rate based on reaching max turn angle
   * Turn animation rate based on changing direction while playing previous (other direction) animation
+* Crouch running added (running while hunched over)
 * Legacy Turn In Place Node Removed
 * Legacy Weapon Pose Removed (In favour of new anim graph setup which has proper blending)
 * Simplified base character
