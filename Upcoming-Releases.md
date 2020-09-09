@@ -5,6 +5,7 @@
 * Better transition into and out of sprinting
 * Update guide to include animation retargets for GetWeaponAnimInfo
 * Better defaults for jumping / landing nodes (Foot IK (Jumping) could be more pronounced)
+* Events for hitting and scuffing wall and characters
 
 # Tutorials
 * Creating physics asset for non-UE4 characters
