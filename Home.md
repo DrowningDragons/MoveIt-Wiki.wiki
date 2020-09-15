@@ -13,6 +13,7 @@ Here you will find documentation, guides, and troubleshooting tips for MoveIt!
  * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
+ * [AI Settings](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/AI-Settings)
 ## Guides & Tutorials
  * [Character Movement Properties](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Movement-Properties)
  * [Turn In Place](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Turn-In-Place-Setup)
