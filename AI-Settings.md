@@ -2,7 +2,8 @@ AI need specific settings to work correctly. Some features aren't supported, and
 
 An AI character should:
 * DISABLE `Use Controller Rotation Yaw` (Character)
-* ENABLE `Orient Rotation To Movement` (Character Movement Component) OR handle control rotation properly to set the facing direction
+* ENABLE `Orient Rotation to Movement` (Character Movement Component) OR handle control rotation properly to set the facing direction - this is most commonly done in AI by using Set Focus or Set Focal Point from AIController
+  * Don't do both, `Orient Rotation to Movement` will stop focal points from working
 
 ### Prior to MoveIt 2.0
 
