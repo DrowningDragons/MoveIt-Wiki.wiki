@@ -8,4 +8,4 @@ An AI character should:
 
 There are two AI bugs prior to MoveIt 2.0 where the AI doesn't correctly factor acceleration
 * In Character Movement Component set `bUseAccelerationForPaths = true;`
-* In MICharacter.cpp Tick function find the line with `IsBotControlled()` and change the whole line to `if ((!GetPlayerState() || IsBotControlled()) && GetLocalRole() == ROLE_Authority && GetCharacterMovement())`
+* In MICharacter.cpp Tick function find the line with `IsBotControlled()` and change the whole line to `if (!IsPlayerControlled() && GetLocalRole() == ROLE_Authority && GetCharacterMovement())`
