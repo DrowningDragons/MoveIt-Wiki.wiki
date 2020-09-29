@@ -11,6 +11,7 @@
 * Legacy Turn In Place Node Removed
 * Legacy Weapon Pose Removed (In favour of new anim graph setup which has proper blending)
 * Simplified base character
+* Many bug fixes
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
