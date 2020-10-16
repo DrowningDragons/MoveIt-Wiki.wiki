@@ -37,6 +37,7 @@
 * AimOffset properly computed for non-TIP movement systems
 * Super typedef removed from animation nodes
 * CalcVelocity missing sanity checks
+* Removed unnecessary landing compression nodes
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
