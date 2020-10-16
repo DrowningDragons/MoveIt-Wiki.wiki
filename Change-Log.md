@@ -9,12 +9,12 @@
   * Turn animation rate based on changing direction while playing previous (other direction) animation
   * FootIK correctly compensates TIP offset
 * Crouch sprinting added (running while hunched over)
-* Simplified base character
 * Proper AI support
 * Support for Linux Toolchain (when compiling from windows - should work from Linux OS too, tell me in Discord if it doesn't)
 
 ### Noteworthy
 * Animation settings forced to top of details panel _via details customization_
+* Simplified base character
 * Demo character uses toggled inputs instead of held inputs
 * Major changes to default movement properties (primarily to support new animations and improve look and feel)
 * Turn In Place Tool Improvements
