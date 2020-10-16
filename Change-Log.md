@@ -16,6 +16,7 @@
 ### Noteworthy
 * Animation settings forced to top of details panel _via details customization_
 * Demo character uses toggled inputs instead of held inputs
+* Major changes to default movement properties (primarily to support new animations and improve look and feel)
 
 ### Minor
 * Sprint backwards speed multiplier (for rare-ish cases where sprinting backwards is allowed in your game)
