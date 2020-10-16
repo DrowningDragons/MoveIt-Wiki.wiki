@@ -1,4 +1,5 @@
-## 2.0 (Not yet released)
+## 2.0 (Coming Soon)
+### Major
 * New animation set & features
 * Improved turn in place
   * Reworked anim graph setup and core logic for nicer / cleaner turning
@@ -7,11 +8,26 @@
   * Turn animation rate based on reaching max turn angle
   * Turn animation rate based on changing direction while playing previous (other direction) animation
   * FootIK correctly compensates TIP offset
-* Crouch running added (running while hunched over)
+* Crouch sprinting added (running while hunched over)
+* Simplified base character
+* Proper AI support
+* Support for Linux Toolchain (when compiling from windows - should work from Linux OS too, tell me in Discord if it doesn't)
+
+### Noteworthy
+* Animation settings forced to top of details panel _via details customization_
+* Demo character uses toggled inputs instead of held inputs
+
+### Minor
+* Sprint backwards speed multiplier (for rare-ish cases where sprinting backwards is allowed in your game)
+* Ground Friction for Sprinting
+* Animation speed now factors Z speed when on ground
 * Legacy Turn In Place Node Removed
 * Legacy Weapon Pose Removed (In favour of new anim graph setup which has proper blending)
-* Simplified base character
-* Many bug fixes
+
+### Bug Fixes
+* _MANY are not listed_
+* Can now sprint backwards (CanSprint now checks if MaxSprintDirectionInputAngle is over 0) (NOTE: no relevant animation provided)
+* Super typedef removed from animation nodes
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
