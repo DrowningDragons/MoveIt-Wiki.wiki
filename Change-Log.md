@@ -17,6 +17,11 @@
 * Animation settings forced to top of details panel _via details customization_
 * Demo character uses toggled inputs instead of held inputs
 * Major changes to default movement properties (primarily to support new animations and improve look and feel)
+* Turn In Place Tool Improvements
+  * Remove all Anim Notifies
+  * Disable Root Motion
+  * Force Root Lock
+  * Correctly marks as dirty (requiring save)
 
 ### Minor
 * Sprint backwards speed multiplier (for rare-ish cases where sprinting backwards is allowed in your game)
@@ -24,11 +29,14 @@
 * Animation speed now factors Z speed when on ground
 * Legacy Turn In Place Node Removed
 * Legacy Weapon Pose Removed (In favour of new anim graph setup which has proper blending)
+* IsTurnInPlaceEnabled now handled in C++ instead of BP (because its confusing / not obvious when extending in C++)
 
 ### Bug Fixes
 * _MANY are not listed_
 * Can now sprint backwards (CanSprint now checks if MaxSprintDirectionInputAngle is over 0) (NOTE: no relevant animation provided)
+* AimOffset properly computed for non-TIP movement systems
 * Super typedef removed from animation nodes
+* CalcVelocity missing sanity checks
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
