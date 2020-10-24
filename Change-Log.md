@@ -22,6 +22,7 @@
   * Disable Root Motion
   * Force Root Lock
   * Correctly marks as dirty (requiring save)
+  * Getters in MICharacter for mesh rotation factoring turn in place `GetMeshTurnRotation `and `GetForwardMeshTurnRotation`
 
 ### Minor
 * Sprint backwards speed multiplier (for rare-ish cases where sprinting backwards is allowed in your game)
