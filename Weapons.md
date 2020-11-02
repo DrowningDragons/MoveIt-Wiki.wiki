@@ -3,8 +3,6 @@ In your weapon BP or class, add the MIWeapon struct and set the defaults as desi
 
 In the character blueprint (or C++), override "Get Weapon Anim Info", get your current equipped weapon, and return it's MIWeapon struct.
 
-Now when you play the game, provided the Get Weapon Anim Info struct and the anim graph are correctly setup, you will be able to adjust the weapon's position relative to the character by modifying "Weapon Offset" on each weapon.
-
 # Off-Hand Placement
 The off-hand is placed using a socket on the weapon's skeleton and can be adjusted in real-time.
 
