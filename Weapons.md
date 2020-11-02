@@ -1,8 +1,6 @@
 # Per-weapon modification
 In your weapon BP or class, add the MIWeapon struct and set the defaults as desired.
 
-_The "animation stance" will determine what aim offsets and animation selections are used in the anim graph, open it up to see what its doing - You will likely want to extend this!_
-
 In the character blueprint (or C++), override "Get Weapon Anim Info", get your current equipped weapon, and return it's MIWeapon struct.
 
 Now when you play the game, provided the Get Weapon Anim Info struct and the anim graph are correctly setup, you will be able to adjust the weapon's position relative to the character by modifying "Weapon Offset" on each weapon.
