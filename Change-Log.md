@@ -40,6 +40,7 @@
 * CalcVelocity missing sanity checks
 * Removed unnecessary landing compression nodes
 * Fixed issue with scaled meshes and SpringBase node
+* Fixed missing null check in IsCurrentFloorMovable
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
