@@ -33,6 +33,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
   * Getters in MICharacter for mesh rotation factoring turn in place `GetMeshTurnRotation `and `GetForwardMeshTurnRotation`
 
 ### Minor
+* OrientToGround separated into own node
 * Sprint backwards speed multiplier (for rare-ish cases where sprinting backwards is allowed in your game)
 * Ground Friction for Sprinting
 * Animation speed now factors Z speed when on ground
