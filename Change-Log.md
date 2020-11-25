@@ -25,6 +25,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Simplified base character
 * Demo character uses toggled inputs instead of held inputs
 * Major changes to default movement properties (primarily to support new animations and improve look and feel)
+* Setting for crouching in air behaviour
 * Turn In Place Tool Improvements
   * Remove all Anim Notifies
   * Disable Root Motion
