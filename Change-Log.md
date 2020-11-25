@@ -24,6 +24,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Animation settings forced to top of details panel _via details customization_
 * Simplified base character
 * Demo character uses toggled inputs instead of held inputs
+* AimOffset should no longer have strange rotations (fixed order of operations)
 * Major changes to default movement properties (primarily to support new animations and improve look and feel)
 * Setting for crouching in air behaviour
 * Fixed bUseSeparateBrakingFriction doesn’t care if you’re in air (default CMC, just added an option for handling it better)
