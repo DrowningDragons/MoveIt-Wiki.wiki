@@ -42,6 +42,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Legacy Turn In Place Node Removed
 * Legacy Weapon Pose Removed (In favour of new anim graph setup which has proper blending)
 * IsTurnInPlaceEnabled now handled in C++ instead of BP (because its confusing / not obvious when extending in C++)
+* SurfaceImpacts can be both globally and individually toggled on/off
 
 ### Bug Fixes
 * _MANY are not listed_
