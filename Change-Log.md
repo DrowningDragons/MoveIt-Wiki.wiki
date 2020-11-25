@@ -52,6 +52,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Removed unnecessary landing compression nodes
 * Fixed issue with scaled meshes and SpringBase node
 * Fixed missing null check in IsCurrentFloorMovable
+* Fix bug with GetCurrentSyncTime sometimes having ROLE_None for GetLocalRole()
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
