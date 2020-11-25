@@ -1,4 +1,7 @@
 ## 2.0 (Coming Soon)
+TBD
+
+## 1.9 (Coming Soon)
 ### Major
 * New animation set & features
 * Improved turn in place
