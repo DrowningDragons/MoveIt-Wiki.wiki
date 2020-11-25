@@ -1,7 +1,12 @@
-## 2.0 (Coming Soon)
-TBD
+## 2.1 (Coming Later)
+_These are just notes, nothing here has been done yet or is set in stone_
+* MIGHT have vaulting/mantling
+* MIGHT have vision stabilization
+* MIGHT be able to modify friction based on angular velocity (should result in skidding)
+* MIGHT have ability to look in direction of movement (especially for AI)
+* WILL have some form of demo FPS implementation
 
-## 1.9 (Coming Soon)
+## 2.0 (Coming Soon)
 ### Major
 * New animation set & features
 * Improved turn in place
