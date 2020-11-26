@@ -16,6 +16,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
   * Rest frames now work properly (IsTurning becoming false)
   * Turn animation rate based on reaching max turn angle
   * Turn animation rate based on changing direction while playing previous (other direction) animation
+  * MaxTurnAngle 0.0 now works as intended
   * FootIK correctly compensates TIP offset
 * Crouch sprinting added (running while hunched over)
 * Proper AI support
