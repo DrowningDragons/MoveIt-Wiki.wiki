@@ -3,11 +3,11 @@
 * [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
-## Core Setup
+## Setup
  * Coming Soon
-## System Guides
+## Guides
  * Coming Soon
-## Gameplay Features
+## Gameplay
  * Coming Soon
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
