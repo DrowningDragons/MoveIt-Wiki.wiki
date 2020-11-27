@@ -15,6 +15,7 @@
  * [Known Issues & Bugs](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Known-Issues-&-Bugs)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
 # Legacy Documentation
+V1.3 and below
 ### Basic Setup
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
  * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
