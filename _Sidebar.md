@@ -14,6 +14,11 @@
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Known Issues & Bugs](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Known-Issues-&-Bugs)
  * [Support Discord Server](https://discord.gg/rk3VRYv)
+
+***
+
+***
+
 # Legacy Documentation
 #### V1.3 and below
 ### Basic Setup
@@ -36,3 +41,5 @@
  * [Cycled Movement & Pivoting (Mario & Zelda Movement)](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Cycled-Movement-&-Pivoting-(Mario-&-Zelda-Movement))
 ## Integration
  * [Survival Game Kit](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Integration:-SurvivalGameKit)
+
+***
