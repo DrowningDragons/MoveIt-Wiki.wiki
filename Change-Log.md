@@ -38,7 +38,6 @@ _These are just notes, nothing here has been done yet or is set in stone_
   * Disable Root Motion
   * Force Root Lock
   * Correctly marks as dirty (requiring save)
-  * Getters in MICharacter for mesh rotation factoring turn in place `GetMeshTurnRotation `and `GetForwardMeshTurnRotation`
 * Event delegates for hitting wall, scuffing wall, hitting character
 * Added capability to automatically trigger floor slide
 
