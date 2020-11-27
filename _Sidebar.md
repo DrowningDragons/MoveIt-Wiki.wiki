@@ -21,6 +21,9 @@
 
 # Legacy Documentation
 #### V1.3 and below
+
+***
+
 ### Basic Setup
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
  * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
