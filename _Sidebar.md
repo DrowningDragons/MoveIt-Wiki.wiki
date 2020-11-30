@@ -15,6 +15,7 @@ _Prerequisite knowledge for using MoveIt_
  * Weapon Poses & Aim Offsets
  * Trace Channels
  * View Component
+ * AI Settings
 ## Movement
 _Settings, Look & Feel_
  * Pivoting
