@@ -1,25 +1,75 @@
 # Navigation
+[Support Discord Server](https://discord.gg/rk3VRYv)
+
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Core
 _Prerequisite knowledge for using MoveIt_
- * Coming Soon
+ * Introduction
+ * Project Setup
+ * Required Knowledge
+ * Character Setup
+   * Animation Retargeting
+   * Transfer Physics Asset
+ * Weapon Poses
+ * Aim Offsets
+ * Trace Channels
+ * View Component
+## Movement
+_Settings, Look & Feel_
+ * Pivoting
+ * Turn In Place
+   * Animation Creation & Setup
+ * Start / Stop Animations
+ * Turning Circle
+ * Cycled Movement
+ * Strafing
 ## Features
 _Expanding your MoveIt knowledge_
- * Coming Soon
-## Game Types
-_Common game types with MoveIt_
- * Coming Soon
+ * Custom Physics Assets
+ * Example Weapon Setup
+ * Impacts
+   * Physical Materials
+   * Footsteps
+   * Wall
+   * Character
+   * Take Shot
+ * Root Motion Montage & Turn In Place
+ * Floor Sliding
+ * Crouch Running
+ * Orient To Floor
+ * LookAt Node
+ * Duck Node
+ * Off-Hand Weapon Grip (Hand Placement)
 ## Game Features
 _Common game features with MoveIt_
- * Coming Soon
+ * Survival
+   * Inventory
+   * Equipment
+   * Gathering
+   * Crafting
+   * Building System
+   * Monster Hunter Cooking System
+ * Melee System
+   * Frame-rate independent hit detection
+   * Input processing
+   * GAS Integration
+ * Stamina for Sprinting
+ * Annoyance AI
+## Game Types
+_Common game types with MoveIt_
+ * ShooterGame
+ * Twin Stick
+ * Mario Odyssey & Zelda BOTW
+## Community User Tutorials
+_Tutorials contributed by community members_
+ * Integration with ArcInventory by RoyAwesome
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
  * [Known Issues & Bugs](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Known-Issues-&-Bugs)
- * [Support Discord Server](https://discord.gg/rk3VRYv)
 
 ***
 
