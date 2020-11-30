@@ -4,12 +4,16 @@
 * [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Core
+_Prerequisite knowledge for using MoveIt_
  * Coming Soon
 ## Features
+_Expanding your MoveIt knowledge_
  * Coming Soon
 ## Game Types
+_Building common game types with MoveIt_
  * Coming Soon
 ## Game Features
+_Building common game features with MoveIt_
  * Coming Soon
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
