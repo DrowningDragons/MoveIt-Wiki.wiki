@@ -9,7 +9,6 @@
 _Prerequisite knowledge for using MoveIt_
  * Introduction
  * Project Setup
- * Required Knowledge
  * Character Setup
    * Animation Retargeting
    * Transfer Physics Asset
