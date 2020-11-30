@@ -10,10 +10,10 @@ _Prerequisite knowledge for using MoveIt_
 _Expanding your MoveIt knowledge_
  * Coming Soon
 ## Game Types
-_Building common game types with MoveIt_
+_Common game types with MoveIt_
  * Coming Soon
 ## Game Features
-_Building common game features with MoveIt_
+_Common game features with MoveIt_
  * Coming Soon
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
