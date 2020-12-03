@@ -43,6 +43,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Animation Resorter Tool for proper structure after retargeting
 * Event delegates for hitting wall, scuffing wall, hitting character
 * Added capability to automatically trigger floor slide
+* Duck node has settable trace channel
 
 ### Minor
 * Better categorization of properties
