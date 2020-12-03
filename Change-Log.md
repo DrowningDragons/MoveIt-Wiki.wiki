@@ -40,6 +40,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
   * Correctly marks as dirty (requiring save)
 * Added Details Customization to set default movement system
 * Modified helper widgets and functionality to only work based on net mode
+* Animation Resorter Tool for proper structure after retargeting
 * Event delegates for hitting wall, scuffing wall, hitting character
 * Added capability to automatically trigger floor slide
 
