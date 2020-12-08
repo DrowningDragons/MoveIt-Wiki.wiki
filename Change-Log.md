@@ -5,7 +5,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
 * MIGHT have ability to look in direction of movement (especially for AI)
 * MIGHT have quadruped support finalized
-* WILL have some form of demo FPS implementation
+* MIGHT have some form of demo FPS implementation
 
 ## 2.0 (Coming Soon)
 ### Major
