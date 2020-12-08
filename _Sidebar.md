@@ -1,5 +1,9 @@
 # Navigation
+***
+
 [Support Discord Server](https://discord.gg/rk3VRYv)
+
+***
 
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
 * [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
