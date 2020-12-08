@@ -28,6 +28,7 @@ _Settings, Look & Feel_
  * Turning Circle
  * Cycled Movement
  * Strafing
+ * Walking
  * Animation Instance Settings
 ## Features
 _Expanding your MoveIt knowledge_
