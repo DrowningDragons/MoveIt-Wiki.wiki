@@ -7,7 +7,6 @@
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Core
 _Prerequisite knowledge for using MoveIt_
- * Introduction
  * Project Setup
  * Character Setup
    * Animation Retargeting
