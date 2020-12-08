@@ -57,6 +57,7 @@ _Common game features with MoveIt_
    * GAS Integration
  * Stamina for Sprinting
  * Annoyance AI
+ * Jetpack Movement
 ## Game Types
 _Common game types with MoveIt_
  * ShooterGame
