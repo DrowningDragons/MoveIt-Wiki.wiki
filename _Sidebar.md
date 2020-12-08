@@ -24,6 +24,7 @@ _Settings, Look & Feel_
  * Turning Circle
  * Cycled Movement
  * Strafing
+ * Animation Instance Settings
 ## Features
 _Expanding your MoveIt knowledge_
  * Custom Physics Assets
