@@ -15,6 +15,7 @@ _Prerequisite knowledge for using MoveIt_
  * Character Setup
    * Animation Retargeting
    * Transfer Physics Asset
+   * Creating virtual IK Setup
  * Weapon Poses & Aim Offsets
  * Trace Channels
  * View Component
