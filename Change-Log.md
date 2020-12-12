@@ -30,6 +30,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Physical animations improved immensely
 * Added "Coyote Time" (where it will still allow jumping for an incredibly small amount of time after walking off a ledge, helps platforming feel far more responsive, stops players feeling cheated "I pressed jump in time!", and prevents the scenario where a character walks off a tiny notch in a bumpy terrain as jump is pressed)
 * Added "Bunny Time" (where it allows you to still jump if you pressed jump slightly before landing, making jumping feel much more responsive)
+* ViewComponent no longer needs to be setup for each character (default behaviour provided), only requires custom blueprints for non-MoveIt projects or blueprint only projects
 * Major changes to default movement properties (primarily to support new animations and improve look and feel)
 * Setting for crouching in air behaviour
 * Fixed bUseSeparateBrakingFriction doesn’t care if you’re in air (default CMC, just added an option for handling it better)
