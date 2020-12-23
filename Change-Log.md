@@ -44,6 +44,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Animation Resorter Tool for proper structure after retargeting
 * Event delegates for hitting wall, scuffing wall, hitting character
 * Added capability to automatically trigger floor slide
+* Many Ragdoll settings exposed
 * Duck node has settable trace channel
 
 ### Minor
@@ -66,6 +67,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Fixed issue with scaled meshes and SpringBase node
 * Fixed missing null check in IsCurrentFloorMovable
 * Fix bug with GetCurrentSyncTime sometimes having ROLE_None for GetLocalRole()
+* Fixed bug with tear off ragdoll
 
 ## 1.23
 * Work-In-Progress Quadruped Support (Pre-Alpha Prototype) & addition of the MoveIt Dog
