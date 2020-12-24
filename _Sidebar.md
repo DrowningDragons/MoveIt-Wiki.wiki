@@ -72,7 +72,7 @@ _Common game features with MoveIt_
  * Jetpack Movement
 ## Community User Tutorials
 _Tutorials contributed by community members_
- * Integration with ArcInventory by RoyAwesome
+ * [Integration with ArcInventory by RoyAwesome](https://punyhumangames.github.io/ArcPluginsDocumentation/arcinventory/integrations/moveit/)
 ## Troubleshooting
  * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
  * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
