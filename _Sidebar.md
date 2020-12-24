@@ -25,7 +25,7 @@ _Settings, Look & Feel_
  * Pivoting
  * Turn In Place
    * Animation Creation & Setup
- * Start / Stop Animations
+ * Matching Animation to Movement (Start / Stop)
  * Turning Circle
  * Cycled Movement
  * Strafing
