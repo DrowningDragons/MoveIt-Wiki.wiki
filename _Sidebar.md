@@ -49,6 +49,11 @@ _Expanding your MoveIt knowledge_
  * LookAt Node
  * Duck Node
  * Off-Hand Weapon Grip (Hand Placement)
+## Game Types
+_Common game types with MoveIt_
+ * ShooterGame
+ * Twin Stick
+ * Mario Odyssey & Zelda BOTW
 ## Game Features
 _Common game features with MoveIt_
  * Survival
@@ -65,11 +70,6 @@ _Common game features with MoveIt_
  * Stamina for Sprinting
  * Annoyance AI
  * Jetpack Movement
-## Game Types
-_Common game types with MoveIt_
- * ShooterGame
- * Twin Stick
- * Mario Odyssey & Zelda BOTW
 ## Community User Tutorials
 _Tutorials contributed by community members_
  * Integration with ArcInventory by RoyAwesome
