@@ -41,6 +41,7 @@ _Expanding your MoveIt knowledge_
    * Wall
    * Character
    * Take Shot
+ * Performance (LOD & FX)
  * Root Motion Montage & Turn In Place
  * Floor Sliding
  * Crouch Running
