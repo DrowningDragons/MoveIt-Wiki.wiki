@@ -10,7 +10,9 @@
 * [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Core
-_Prerequisite knowledge for using MoveIt (Skip any at your own peril)_
+_Prerequisite knowledge for using MoveIt_
+
+_Skip any at your own peril!_
 
 [[ Video Playlist ]](COMINGSOON)
 
