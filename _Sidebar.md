@@ -11,7 +11,7 @@
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Core
 _Prerequisite knowledge for using MoveIt_
- * Project Setup
+ * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
  * Character Setup
    * Animation Retargeting
    * Transfer Physics Asset
@@ -83,12 +83,12 @@ _Tutorials contributed by community members_
 ***
 
 # Legacy Documentation
-#### V1.3 and below
+#### V1
 
 ***
 
 ### Basic Setup
- * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
+ * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup-V1)
  * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
  * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
