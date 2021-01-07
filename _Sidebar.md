@@ -28,7 +28,7 @@ _Skip any at your own peril!_
      * [Optional] Virtual IK Setup
    * Transfer Physics Asset
  * Weapon Poses & Aim Offsets
- * Trace Channels
+ * [Trace Channels](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Trace-Channels)
  * View Component
  * AI Settings
 ## Movement
