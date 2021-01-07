@@ -15,9 +15,9 @@ Instead, use `AddForwardMovementInput` and `AddRightMovementInput` - they requir
 
 This is the recommended input setup for MoveIt:
 
-[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/UE4Editor-Win64-DebugGame_2020-01-03_22-19-42.png)
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/CharacterSetup_V2_Inputs.png)
 
-![AddMovementInput](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/UE4Editor-Win64-DebugGame_2020-01-03_22-19-42.png)
+![AddMovementInput](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/CharacterSetup_V2_Inputs.png)
 
 # Footsteps not working on Landscapes
 Select your landscape and enable `Generate Overlap Events` or footsteps can not be detected by Landscapes.
