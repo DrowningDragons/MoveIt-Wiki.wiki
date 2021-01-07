@@ -15,7 +15,7 @@ _Prerequisite knowledge for using MoveIt_
 [[ Video Playlist ]](COMINGSOON)
 
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](COMINGSOON)
- * Character Setup
+ * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
    * Animation Retargeting
    * Transfer Physics Asset
    * Creating Virtual IK Setup
