@@ -1,6 +1,6 @@
 # Foreword
 
-**Nothing here is obvious to advanced users. Please read it.**
+## **Nothing here is obvious to advanced users. Please read it.**
 
 This is the required knowledge to use MoveIt!
 
