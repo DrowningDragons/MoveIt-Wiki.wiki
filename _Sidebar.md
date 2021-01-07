@@ -22,16 +22,13 @@ _Skip any at your own peril!_
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
    * Animation Retargeting
+   * Retargeting Incompatible Characters
    * Transfer Physics Asset
    * Creating Virtual IK Setup
  * Weapon Poses & Aim Offsets
  * Trace Channels
  * View Component
  * AI Settings
-
-#### Optional
- * Retargeting Incompatible Characters
-
 ## Movement
 _Settings, Look & Feel_
  * Pivoting
