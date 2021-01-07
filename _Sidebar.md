@@ -3,7 +3,7 @@
 
 [Support Discord Server](https://discord.gg/rk3VRYv)
 
-[Default MoveIt Input File](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File) [[ D 
+[Default MoveIt Input File](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File)  [[ D 
  ]](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/DefaultInput.ini)
 
 ***
@@ -20,7 +20,8 @@ _Skip any at your own peril!_
 [[ Video Playlist ]](https://youtube.com/playlist?list=PLGViK3O2D2jodtL1Ilq070bCpDBrffnRo)
 
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
- * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
+ * [Character Requirements](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Requirements)  [[ V ]](COMINGSOON)
+ * [Character Setup](X)  [[ V ]](COMINGSOON)
    * Animation Retargeting
      * [Optional] Irregular Pose
      * [Optional] Non-Standardized
