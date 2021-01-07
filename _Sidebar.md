@@ -41,6 +41,7 @@ _Settings, Look & Feel_
  * Cycled Movement
  * Strafing
  * Walking
+ * Foot IK
  * Animation Instance Settings
 ## Features
 _Expanding your MoveIt knowledge_
