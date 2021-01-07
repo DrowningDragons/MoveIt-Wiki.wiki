@@ -11,7 +11,10 @@
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
 ## Core
 _Prerequisite knowledge for using MoveIt_
- * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
+
+[[ Video Playlist ]](COMINGSOON)
+
+ * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](COMINGSOON)
  * Character Setup
    * Animation Retargeting
    * Transfer Physics Asset
