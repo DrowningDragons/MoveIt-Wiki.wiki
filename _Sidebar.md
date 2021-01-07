@@ -22,11 +22,11 @@ _Skip any at your own peril!_
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
  * [Character Requirements](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Requirements)  [[ V ]](COMINGSOON)
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
-   * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](COMINGSOON)
-     * [Optional] Irregular Pose
-     * [Optional] Non-Standardized
-     * [Optional] Virtual IK Setup
-   * Transfer Physics Asset
+ * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](COMINGSOON)
+   * [Optional] Irregular Pose
+   * [Optional] Non-Standardized
+   * [Optional] Virtual IK Setup
+ * Transfer Physics Asset
  * Weapon Poses & Aim Offsets
  * [Trace Channels](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Trace-Channels)
  * View Component
