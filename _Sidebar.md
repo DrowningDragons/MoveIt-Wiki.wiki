@@ -22,8 +22,8 @@ _Skip any at your own peril!_
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
    * Animation Retargeting
-     * Incompatible Characters (Irregular Pose)
-     * Incompatible Characters (Not UE4 Standard)
+     * [Optional] Incompatible Characters (Irregular Pose)
+     * [Optional] Incompatible Characters (Not UE4 Standard)
    * Transfer Physics Asset
    * Creating Virtual IK Setup
  * Weapon Poses & Aim Offsets
