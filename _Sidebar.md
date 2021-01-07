@@ -37,6 +37,7 @@ _Settings, Look & Feel_
 ## Features
 _Expanding your MoveIt knowledge_
  * Custom Physics Assets
+ * Switching to Kubold's Animations
  * Example Weapon Setup
  * Impacts
    * Physical Materials
