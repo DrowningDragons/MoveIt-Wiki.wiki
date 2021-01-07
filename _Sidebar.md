@@ -3,7 +3,8 @@
 
 [Support Discord Server](https://discord.gg/rk3VRYv)
 
-[DefaultInput.ini File](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/DefaultInput.ini)
+[Default MoveIt Input File](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File) [[ D 
+ ]](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/DefaultInput.ini)
 
 ***
 
