@@ -25,8 +25,8 @@ _Skip any at your own peril!_
    * Animation Retargeting
      * [Optional] Irregular Pose
      * [Optional] Non-Standardized
+     * [Optional] Virtual IK Setup
    * Transfer Physics Asset
-   * Creating Virtual IK Setup
  * Weapon Poses & Aim Offsets
  * Trace Channels
  * View Component
