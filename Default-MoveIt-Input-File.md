@@ -1,4 +1,4 @@
-**Note that this is only designed for mouse and keyboard input but its a starting point for anything you want to add.**
+**Note that this is primarily setup for mouse and keyboard input but its a starting point for anything you want to add.**
 
 [Get It Here! (Right Click, Save As)](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/DefaultInput.ini)
 
