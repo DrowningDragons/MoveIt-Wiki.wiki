@@ -22,6 +22,7 @@ _Skip any at your own peril!_
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](COMINGSOON)
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
    * Animation Retargeting
+     * [Optional] Retargeting Incompatible Characters
    * Transfer Physics Asset
    * Creating Virtual IK Setup
  * Weapon Poses & Aim Offsets
