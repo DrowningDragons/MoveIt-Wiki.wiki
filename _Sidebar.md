@@ -23,7 +23,7 @@ _Skip any at your own peril!_
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
    * Animation Retargeting
      * [Optional] Irregular Pose
-     * [Optional] Non-UE4 Standard
+     * [Optional] Non-Standardized
    * Transfer Physics Asset
    * Creating Virtual IK Setup
  * Weapon Poses & Aim Offsets
