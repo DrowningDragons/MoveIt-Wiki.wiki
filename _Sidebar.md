@@ -21,7 +21,7 @@ _Skip any at your own peril!_
 
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
  * [Character Requirements](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Requirements)  [[ V ]](COMINGSOON)
- * [Character Setup](X)  [[ V ]](COMINGSOON)
+ * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
    * Animation Retargeting
      * [Optional] Irregular Pose
      * [Optional] Non-Standardized
