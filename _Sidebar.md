@@ -104,7 +104,7 @@ _Tutorials contributed by community members_
  * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
  * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
  * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
- * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
+ * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting-V1)
  * [AI Settings](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/AI-Settings)
 ### Guides & Tutorials
  * [Character Movement Properties](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Movement-Properties)
