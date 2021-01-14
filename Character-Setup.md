@@ -33,4 +33,4 @@ _Look at `SKL_MoveIt` in the MoveIt content folder ( `Models/Character/Mesh` ) f
         * `ik_hand_l`
         * `ik_hand_r`
 
-**If this setup doesn't exist you can either add it in a 3D application or you can follow the guide here to add it using virtual bones** - NOTE: LINK MISSING, REMIND ME IF IT ISN'T FILLED IN (USING DISCORD) BUT ONLY IF "ADD VIRTUAL IK" EXISTS
+**If this setup doesn't exist you can either add it in a 3D application or you can follow the guide here to add it using virtual bones** - NOTE: LINK MISSING, REMIND ME IF IT ISN'T FILLED IN (USING DISCORD) BUT ONLY IF "VIRTUAL IK SETUP" EXISTS
