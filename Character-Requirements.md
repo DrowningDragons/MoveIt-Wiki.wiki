@@ -13,6 +13,8 @@ It does not record inputs the way MoveIt! requires. Many movement features wont 
 
 Instead, use `AddForwardMovementInput` and `AddRightMovementInput` - they require no special use, just use them the same way you would use `AddMovementInput`.
 
+If you are adding flying or swimming to your game you may still wish to use `AddMovementInput` for the Z axis.
+
 This is the recommended input setup for MoveIt:
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/CharacterSetup_V2_Inputs.png)
