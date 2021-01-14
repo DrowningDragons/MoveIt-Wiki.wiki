@@ -23,6 +23,7 @@ _Skip any at your own peril!_
  * [Character Requirements](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Requirements)  [[ V ]](COMINGSOON)
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](COMINGSOON)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](COMINGSOON)
+   * [Optional] Non-UE4 Character
    * [Optional] Irregular Pose
    * [Optional] Non-Standardized
    * [Optional] Virtual IK Setup
