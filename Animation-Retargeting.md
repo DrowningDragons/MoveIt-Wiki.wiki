@@ -10,9 +10,9 @@ _If your character's legs are strangely wide apart you likely missed this step_
 1. Change the root and pelvis bones individually from `Skeleton` to `Animation`
 1. Change all IK bones (everything under ik_foot_root and ik_hand_root) to `Animation`
 
-[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/RetargetingOptions.png)
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/ShowRetargetOptionsV2.png)
 
-![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/RetargetingOptions.png)
+![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ShowRetargetOptionsV2.png)
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/RetargetSkeleton.png)
 
