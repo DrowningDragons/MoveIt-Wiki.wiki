@@ -1,6 +1,5 @@
 # Pending Community Requests
 * Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
-* Implement MoveIt with AI (lichs)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * FootIK lateral clipping prevention (tritonsailor)
 * Testing with Animals (leadex)
@@ -12,6 +11,7 @@
 * Integration with ShooterGame (tritonsailor) - (after true first person)
 
 # Completed Community Requests
+* Implement MoveIt with AI (lichs)
 * Orient To View With Cycle (dean)
 * Video guide for character movement properties (dandezign)
 * Tutorial for adding start / stop animations (Lichs)
