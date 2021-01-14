@@ -28,6 +28,7 @@ _Skip any of this at your own peril!_
    * [Optional] Non-Standardized
    * [Optional] Virtual IK Setup
  * Transfer Physics Asset
+ * Finishing Character Setup
  * Weapon Poses & Aim Offsets
  * [Trace Channels](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Trace-Channels)
  * View Component
