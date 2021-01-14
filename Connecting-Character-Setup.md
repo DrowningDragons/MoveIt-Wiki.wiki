@@ -1,5 +1,3 @@
-Tutorial not complete.
-
 # Assign Ragdoll to Mesh
 1. Open your Character's Mesh
 1. Under `Asset Details` scroll down to the category `Physics`
@@ -40,6 +38,7 @@ Tutorial not complete.
 # Set Default Movement Mode
 1. If you scroll to the top you will notice 3 options `Orient to View`, `Orient to Movement`, and `Orient To Movement with Cycle`
 1. These have the same effect as `Set Movement System` except its performed in the editor so there is no need for you to set it at runtime
+1. If you are unfamiliar with these settings the best thing to do is try them in turn and see how your character handles differently
 1. Use these options to set the default behaviour
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/MoveSettingsV2.png)
