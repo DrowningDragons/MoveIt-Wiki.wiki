@@ -1,4 +1,6 @@
-NOTES FOR SELF:
+Tutorial not complete.
+
+NOTES:
 
 * Set default movement mode
 * Assign physics asset
