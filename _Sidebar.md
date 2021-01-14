@@ -15,7 +15,7 @@
 ## Core
 _Prerequisite knowledge for using MoveIt_
 
-_Skip any of this at your own peril!_
+_Skip any non-optional at your own peril!_
 
 [[ Video Playlist ]](https://youtube.com/playlist?list=PLGViK3O2D2jodtL1Ilq070bCpDBrffnRo)
 
@@ -29,7 +29,7 @@ _Skip any of this at your own peril!_
    * [Optional] Virtual IK Setup
  * Transfer Physics Asset
  * [Connecting Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Setup)
-   * Example Character Setup
+   * [Optional] Example Character Setup
  * Weapon Poses & Aim Offsets
  * [Trace Channels](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Trace-Channels)
  * View Component
