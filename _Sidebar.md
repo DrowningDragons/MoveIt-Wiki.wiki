@@ -22,8 +22,8 @@ _Skip any non-optional at your own peril!_
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
  * [Character Requirements](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Requirements)  [[ V ]](https://youtu.be/_Ui4rispPMU)
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](https://youtu.be/52pj6fX3uQs)
- * [Animation Retargeting Prep](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting-Prep)  [[ V ]](COMINGSOON)
- * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V  ]](COMINGSOON)
+ * [Animation Retargeting Prep](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting-Prep)
+ * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
    * [Optional] Non-UE4 Character
    * [Optional] Irregular Pose
    * [Optional] Non-Standardized
