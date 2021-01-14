@@ -7,7 +7,7 @@
   * This is the C++ base character that you can inherit from if you truly want a from-scratch setup - recommended only for advanced MoveIt users!
 
 # Missing Inputs
-[If you are missing inputs try this link](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File)
+[If you are missing inputs use this link](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File)
 
 # Add Bones and Sockets
 _Look at `SKL_MoveIt` in the MoveIt content folder ( `Models/Character/Mesh` ) for a clear example of what is expected_
