@@ -6,6 +6,9 @@
 * **MICharacter**
   * This is the C++ base character that you can inherit from if you truly want a from-scratch setup - recommended only for advanced MoveIt users!
 
+# Duplicate Base Character
+Duplicate the character, put it somewhere in your project and rename it appropriately
+
 # Missing Inputs
 [If you are missing inputs use this link](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File)
 
