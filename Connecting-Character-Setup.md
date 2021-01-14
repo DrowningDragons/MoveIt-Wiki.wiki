@@ -1,9 +1,11 @@
 Tutorial not complete.
 
-NOTES:
+# Assign Ragdoll to Mesh
 
-* Set default movement mode
-* Assign physics asset
-* Assign mesh
-* Assign anim BP
-* Assign ragdoll getup animations
+# Assign Mesh to Character
+
+# Assign Animation Blueprint to Mesh
+
+# Assign Ragdoll Animations
+
+# Set Default Movement Mode
