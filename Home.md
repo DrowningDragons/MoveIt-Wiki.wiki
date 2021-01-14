@@ -2,33 +2,4 @@
 
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
 
-**This wiki has not been updated for 2.0 but old tutorials still apply for 2.0! The new ones will just be better. The navigation bar shows what you can expect from 2.0 tutorials**
-
-# Navigation
-* [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
-* [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
-* [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
-* [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
-## Basic Setup
- * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup)
- * [Required Knowledge](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Required-Knowledge)
- * [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started)
- * [View Component Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
- * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
- * [AI Settings](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/AI-Settings)
-## Guides & Tutorials
- * [Character Movement Properties](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Movement-Properties)
- * [Turn In Place](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Turn-In-Place-Setup)
- * [Strafing](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Strafing)
- * [Ragdoll](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Ragdoll)
- * [Impact Systems & Footsteps](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Impact-Systems-&-Footsteps)
- * [Weapons](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapons)
- * [Orient to Ground](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Orient-to-Ground)
- * [Look Targets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Look-Targets)
- * [Add Stamina to Sprinting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Add-Stamina-to-Sprinting)
- * [Cycled Movement & Pivoting (Mario & Zelda Movement)](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Cycled-Movement-&-Pivoting-(Mario-&-Zelda-Movement))
-## Troubleshooting
- * [FAQ](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/FAQ)
- * [Common Issues](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Common-Issues)
- * [Known Issues & Bugs](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Known-Issues-&-Bugs)
- * [Support Discord Server](https://discord.gg/rk3VRYv)
+**This wiki has not been fully updated for V2.0 but old tutorials still apply for V2.0! The new ones will just be better. Most of the written tutorials are finished and should be used instead of the V1 tutorials, however if you can't find what you're looking for then feel free to look at the V1 tutorials instead.**
