@@ -15,7 +15,7 @@
 ## Core
 _Prerequisite knowledge for using MoveIt_
 
-_Skip any at your own peril!_
+_Skip any of this at your own peril!_
 
 [[ Video Playlist ]](https://youtube.com/playlist?list=PLGViK3O2D2jodtL1Ilq070bCpDBrffnRo)
 
