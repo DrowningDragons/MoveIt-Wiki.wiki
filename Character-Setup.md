@@ -1,9 +1,9 @@
 # Choose Base Character
-* BP_MoveIt_Character
+* **BP_MoveIt_Character**
   * A very minimal character designed to be your starting point! Usually the best choice
-* BP_MoveIt_ExampleCharacter
+* **BP_MoveIt_ExampleCharacter**
   * This character is setup to show off what MoveIt can do! However, it is only setup for single player and not usually a good starting point
-* MICharacter
+* **MICharacter**
   * This is the C++ base character that you can inherit from if you truly want a from-scratch setup - recommended only for advanced MoveIt users!
 
 # Missing Inputs
