@@ -37,10 +37,26 @@ If you're still stuck on getting an accurate pose, [check the epic documentation
 
 1. Go to `MoveIt Content` folder and right click on `AB_MoveIt` then choose `Retarget Anim Blueprints` -> `Duplicate Anim Blueprints and Retarget`
 1. Select your skeleton which should now be in the correct pose
-1. Select `Change...` to specify a folder to retarget to. If you fail to do this, it will go in the root content folder (LOTS of files)
-1. Set any options for renaming the animation files if you wish
+1. Select `Change...` to specify a folder to retarget to. If you fail to do this, it will dump many many files into the root content folder
+1. Set any options for renaming the animation files if you wish - because I'm retargeting to Paragon's Wraith I will rename `MoveIt` with `Wraith` (you don't need to do this)
 1. Click the `Retarget` button
 
-8. You will see you now have a lot of files. Organize them as you see fit (or don't). Check the animations. If they look strange or warped then [check the epic documentation here](https://docs.unrealengine.com/en-US/Engine/Animation/Persona/BasePoseManager/index.html) or [jump into the Discord for support](https://discord.gg/rk3VRYv)
+# Validate Animations
+Open up a few animations and ensure they look right, if not your pose may be incorrect. You can ask on [Discord](https://discord.gg/rk3VRYv) for more help in this situation. If you know what the problem is, then delete all the retargeted assets, fix the problem, and retarget again.
 
-9. The retargeting is now complete and you should proceed with the [Getting Started](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Getting-Started) guide.
+# Organizing Animations
+You will have noticed that a massive amount of animations, blendspaces, and the animation blueprint got dumped into your folder despite MoveIt having clean folder structure.
+
+There is a tool available that will re-organize your animations into a clean folder structure for you.
+
+1. Go to the `MoveIt Content` folder
+1. Right click on `MoveIt_RetargetSorter` and select `Run Editor Utility Widget`
+1. Enter any renaming you did when using UE4's `Duplicate Anim Blueprints and Retarget`
+1. Select the source path of animations, in most cases it will be `/Animations/Human`
+1. Go to the folder where all of your retargeted animations are and press `Ctrl+A` to select all of them
+1. Press `Auto Sort Retargeted Anims`
+1. Now they match MoveIt's folder structure!
+
+# Finished!
+
+The retargeting is now complete.
