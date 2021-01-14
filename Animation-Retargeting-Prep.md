@@ -1,7 +1,3 @@
-Page incomplete.
-
-NOTE TO SELF: use custom tool to sort anims
-
 # Set Retargeting Options
 _If your character's legs are strangely wide apart you likely missed this step_
 
