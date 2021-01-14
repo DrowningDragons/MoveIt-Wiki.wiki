@@ -1,6 +1,8 @@
-Welcome to the MoveIt! wiki
+# Welcome to the MoveIt! wiki
 
 Here you will find documentation, guides, and troubleshooting tips for MoveIt!
+
+**This wiki has not been updated for 2.0 but old tutorials still apply for 2.0! The new ones will just be better. The navigation bar shows what you can expect from 2.0 tutorials**
 
 # Navigation
 * [Home](https://github.com/DrowningDragons/MoveIt-Wiki/wiki)
