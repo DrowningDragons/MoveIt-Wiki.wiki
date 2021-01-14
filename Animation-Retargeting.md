@@ -1,6 +1,6 @@
 Page incomplete.
 
-NOTE TO SELF: ASSIGN RAGDOLL GETUP ANIMS, use custom tool to sort anims
+NOTE TO SELF: use custom tool to sort anims
 
 # Set Retargeting Options
 _If your character's legs are strangely wide apart you likely missed this step_
