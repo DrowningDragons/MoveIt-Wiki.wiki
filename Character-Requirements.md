@@ -19,9 +19,6 @@ This is the recommended input setup for MoveIt:
 
 ![AddMovementInput](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/CharacterSetup_V2_Inputs.png)
 
-# Footsteps not working on Landscapes
-Select your landscape and enable `Generate Overlap Events` or footsteps can not be detected by Landscapes.
-
 # Character Mesh RelativeLocation.Z
 For the Foot IK to work correctly the mesh needs to be placed at a mathematically correct Z relative location. The construction script in BP_MoveItCharacterDemo has this setup for you, just hook it up and hit compile and look at your screen messages (or output log).
 
