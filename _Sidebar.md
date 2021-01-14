@@ -29,7 +29,7 @@ _Skip any non-optional at your own peril!_
    * [Optional] Virtual IK Setup
  * Transfer Physics Asset
  * [Connecting Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Setup)
-   * [Optional] Example Character Setup
+   * [Optional] Example Character
  * Weapon Poses & Aim Offsets
  * [Trace Channels](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Trace-Channels)
  * View Component
