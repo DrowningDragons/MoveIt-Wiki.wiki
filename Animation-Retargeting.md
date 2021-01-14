@@ -1,7 +1,3 @@
-Page incomplete.
-
-NOTE TO SELF: use custom tool to sort anims
-
 # Retargeting
 
 1. Make a new folder before proceeding, a lot of new assets will be made
