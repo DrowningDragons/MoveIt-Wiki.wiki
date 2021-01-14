@@ -1,8 +1,13 @@
-[ This file is just a plan and doesn't really exist ]
-* Choosing Between Example and Base MoveIt Character (note: mention SP & MP option differences)
-* Default Movement Mode Customization
+# Choose Base Character
+* BP_MoveIt_Character
+  * A very minimal character designed to be your starting point! Usually the best choice
+* BP_MoveIt_ExampleCharacter
+  * This character is setup to show off what MoveIt can do! However, it is only setup for single player and not usually a good starting point
+* MICharacter
+  * This is the C++ base character that you can inherit from if you truly want a from-scratch setup - recommended only for advanced MoveIt users!
 
-# Make a character
+# Missing Inputs
+[If you are missing inputs try this link](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File)
 
 # Add Bones and Sockets
 _Look at `SKL_MoveIt` in the MoveIt content folder ( `Models/Character/Mesh` ) for a clear example of what is expected_
