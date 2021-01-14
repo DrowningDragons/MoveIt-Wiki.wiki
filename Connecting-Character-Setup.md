@@ -4,3 +4,4 @@ NOTES FOR SELF:
 * Assign physics asset
 * Assign mesh
 * Assign anim BP
+* Assign ragdoll getup animations
