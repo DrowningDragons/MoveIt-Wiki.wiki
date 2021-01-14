@@ -18,5 +18,8 @@ _Alternatively, if you want to keep your own physics asset, make sure the root b
 # Adjust Result
 If any shapes don't fit well, adjust them
 
+# Validate
+Press simulate in the physics editor and ensure the character crumples in a sensible manner
+
 # Bad Physics Asset Result
 If your skeleton differs significantly from UE4 standard then you will likely get a very poor result. A tutorial is coming on how to create physics assets from scratch, but for now it might be best to mimic PHAT_MoveIt as close as possible while building the physics asset from scratch for your custom skeleton.
