@@ -12,7 +12,7 @@
 * [Change Log](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Change-Log)
 * [Community Requests](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Community-Requests)
 * [Upcoming Releases](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Upcoming-Releases)
-## Core
+## Core Knowledge & Usage
 _Prerequisite knowledge for using MoveIt_
 
 _Skip any non-optional at your own peril!_
