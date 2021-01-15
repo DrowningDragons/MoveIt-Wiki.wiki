@@ -2,5 +2,5 @@
 
 * Collision Profile(s)? Esp. for ducking, ragdoll, etc
 
-# Footsteps not working on landscape
+# Enable Footsteps on Landscapes
 Select your landscape and enable "Generate Overlap Events" or footsteps can not play on Landscapes.
