@@ -33,7 +33,7 @@ _Skip any non-optional at your own peril!_
    * [Optional] Example Character
  * [Weapon Poses & Aim Offsets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapon-Poses-&-Aim-Offsets)
  * [Collisions & Physical Materials](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Collisions-&-Physical-Materials)
- * View Component
+ * [View Component](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
  * AI Settings
 ## Movement
 _Settings, Look & Feel_
