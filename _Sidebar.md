@@ -31,7 +31,7 @@ _Skip any non-optional at your own peril!_
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)
  * [Connecting Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Setup)
    * [Optional] Example Character
- * Weapon Poses & Aim Offsets
+ * [Weapon Poses & Aim Offsets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapon-Poses-Aim-Offsets)
  * [Trace Channels](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Trace-Channels)
  * View Component
  * AI Settings
