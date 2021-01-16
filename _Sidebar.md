@@ -4,7 +4,7 @@
 [Support Discord Server](https://discord.gg/rk3VRYv)
 
 [Default MoveIt Input File](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Default-MoveIt-Input-File)  [[ D 
- ]](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/DefaultInput.ini)
+ ]](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/DefaultInput.ini)
 
 ***
 
