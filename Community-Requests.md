@@ -1,6 +1,6 @@
 # Pending Community Requests
 * Enum for MI movement state
-Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
+* Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * FootIK lateral clipping prevention (tritonsailor)
 * Testing with Animals (leadex)
