@@ -7,7 +7,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 
-## 2.0 (Coming Soon)
+## 2.01
+* Tentative fix for FAccelerationFrameCache causing a crash
+* Turning radius defaulted to 0 as it was confusing some users
+
+## 2.0
 ### Major
 * New animation set & features
 * Improved turn in place
