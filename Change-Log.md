@@ -8,6 +8,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have some form of demo FPS implementation
 
 ## 2.01
+* Fixed timing of bTurnRight determined by anim graph
 * Tentative fix for FAccelerationFrameCache causing a crash
 * Removed unused cache
 * Turning radius defaulted to 0 as it was confusing some users
