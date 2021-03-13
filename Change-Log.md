@@ -9,6 +9,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.01
 * Tentative fix for FAccelerationFrameCache causing a crash
+* Removed unused cache
 * Turning radius defaulted to 0 as it was confusing some users
 
 ## 2.0
