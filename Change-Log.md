@@ -8,6 +8,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have some form of demo FPS implementation
 
 ## 2.02
+* Added to MICharacter GetPhysicalMaterialOverride which takes absolute priority on physical material used, perfect for applying special footsteps when using abilities, etc
 * Fixed issue with Epic breaking my turn in place on listen servers! OnRegister was changing NetSmoothingMode
 * Corrected ListenServerNetworkSimulatedSmoothRotationTime (TIP should look smoother)
 * Added initial replication for characters becoming relevant for the RootYawOffset to help the initial turn in place line up
