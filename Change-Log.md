@@ -7,6 +7,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 
+## 2.02
+* Fixed issue with Epic breaking my turn in place! OnRegister was changing NetSmoothingMode
+* Corrected ListenServerNetworkSimulatedSmoothRotationTime
+* Added initial replication for characters becoming relevant for the RootYawOffset to help the initial turn in place line up
+
 ## 2.01
 * Fixed timing of bTurnRight determined by anim graph
 * Tentative fix for FAccelerationFrameCache causing a crash
