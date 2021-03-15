@@ -7,6 +7,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 
+## 2.03
+* Fixed a bug where ragdoll used incorrect property for normal sync (i.e not aggressive/initial sync)
+* Moved character cached replicated properties to header
+* Added enum GetMIMovementState
+
 ## 2.02
 * Added to MICharacter GetPhysicalMaterialOverride which takes absolute priority on physical material used, perfect for applying special footsteps when using abilities, etc
 * Fixed issue with Epic breaking my turn in place on listen servers! OnRegister was changing NetSmoothingMode
