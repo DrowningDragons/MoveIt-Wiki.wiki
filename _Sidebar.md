@@ -81,7 +81,7 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Setup character for MoveIt
 * Base Systems
   * Basic character customization with basic serialization
-  * Proper loading and spawning of character into first level (this could be the only level, doesn't matter)
+  * Spawning character into level and loading customizations
   * Setting up a proper testing environment for multiplayer systems
 * Character Setup
   * Retargeting character(s)
