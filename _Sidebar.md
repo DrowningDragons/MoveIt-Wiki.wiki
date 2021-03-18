@@ -71,6 +71,37 @@ _Common game types with MoveIt_
  * ShooterGame
  * Twin Stick
  * Mario Odyssey & Zelda BOTW
+## Building a Game with MoveIt
+* Project Setup
+  * Download some perma free content, maybe a bit of free for month stuff (but only for things you can do without)
+  * Setup the content so we have a nice test level
+  * Setup character for MoveIt
+* Base Systems
+  * Character customization level with serialization (with huge disclaimer that it's up to you to serialize based on your game requirements, whether its a database or local files or cloud etc)
+  * Proper loading and spawning of character into first level (this could be the only level, doesn't matter)
+  * Setting up a proper testing environment for multiplayer systems
+* Character Setup
+  * Retargeting character(s)
+  * Setting up to move around like in Mario (be patient, it will have a mordhau-ish system eventually)
+* GAS (Gameplay Abilities System)
+  * Setting up GAS initially
+  * Creating health, stamina, etc attributes with GAS
+  * Attacking
+    * Creating basic melee attack
+    * Making melee attack with GAS framerate independent
+    * Creating attack delays
+    * Creating attack combos
+    * Taking damage
+    * Stun effect
+    * Attack & damage cosmetics
+  * Movement related abilities
+  * Inventory system
+    * Gathering system
+    * Crafting system
+    * Monster Hunter Cooking System
+  * Possibly a building system like SGK offers
+* Basic AI setup
+  * Annoyance system for AI
 ## Game Features
 _Common game features with MoveIt_
  * Survival
