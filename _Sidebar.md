@@ -86,6 +86,7 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Setting up a proper testing environment for multiplayer systems
 * Character Setup
   * Retargeting character(s)
+  * Player Controller & Camera Manager
   * Mario-Like Unarmed Movement & Camera
 * GAS (Gameplay Abilities System)
   * Setting up GAS initially
