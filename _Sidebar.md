@@ -86,6 +86,7 @@ _Common game types with MoveIt_
 * GAS (Gameplay Abilities System)
   * Setting up GAS initially
   * Creating health, stamina, etc attributes with GAS
+    * UI Setup
   * Attacking
     * Creating basic melee attack
     * Making melee attack with GAS framerate independent
