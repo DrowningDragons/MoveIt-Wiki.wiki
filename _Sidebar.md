@@ -75,6 +75,7 @@ _Common game types with MoveIt_
 **Game Name: Courier** (Working Title)
 
 _Here we build a full playable multiplayer game with GAS for prediction and MoveIt for locomotion_
+* Introduction (This is only available upon completion of entire series, it shows what you will make) - note to self, this will be done in C++
 * Project Setup
   * Download some free content
   * Setup the free content
