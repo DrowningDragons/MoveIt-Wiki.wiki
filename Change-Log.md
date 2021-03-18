@@ -7,6 +7,13 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 
+## 2.04
+* Added custom MISpringArmComponent - check BP_MoveIt_ExampleCharacter AdventureBoom for usage (also in the event graph!)
+  * Orbit functionality (turns camera when moving sideways like Mario Odyssey)
+  * Static Jump (stops camera moving when jumping)
+  * Zoom (smooth camera zoom via input)
+    * Pitch to Zoom Curve to allow zooming based on vertical angle
+
 ## 2.03
 * Fixed a bug where ragdoll used incorrect property for normal sync (i.e not aggressive/initial sync)
 * Moved character cached replicated properties to header
