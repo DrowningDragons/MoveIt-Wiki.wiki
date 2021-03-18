@@ -72,9 +72,12 @@ _Common game types with MoveIt_
  * Twin Stick
  * Mario Odyssey & Zelda BOTW
 ## Building a Game with MoveIt
+**Game Name: Courier** (Working Title)
+
+_Here we build a full playable multiplayer game with GAS for prediction and MoveIt for locomotion_
 * Project Setup
   * Download some free content
-  * Setup the content so we have a nice test level
+  * Setup the free content
   * Setup character for MoveIt
 * Base Systems
   * Basic character customization with basic serialization
