@@ -89,7 +89,8 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
 * Character Setup
   * Retargeting character(s)
   * Player Controller & Camera Manager
-  * Mario-Like Unarmed Movement & Camera
+  * Unarmed Movement
+  * Unarmed Camera
   * Adding cosmetics to movement
   * Using Replica for voice acting
 * GAS (Gameplay Abilities System)
