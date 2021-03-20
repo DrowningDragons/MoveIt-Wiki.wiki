@@ -93,12 +93,14 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Unarmed Camera
   * Adding cosmetics to movement
   * Using Replica for voice acting
-* GAS (Gameplay Abilities System)
+* GAS Core (Gameplay Abilities System)
   * Setting up GAS initially
   * Creating attributes
     * UI Setup
   * Equipment
   * Weapon Switching
+* Using Paragon Assets for Armed Animations
+* GAS Weapons
   * Attacking
     * Creating basic melee attack
     * Framerate independent melee
@@ -107,17 +109,21 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
     * Taking damage
     * Stun effect
     * Cosmetics
-  * Movement abilities (dodging)
+* GAS Movement Abilities
+  * Dodging
+* GAS Inventory
   * Inventory
     * Gathering
     * Crafting
     * Monster Hunter Cooking
   * [Possible] Building System (Like SGK)
-* Basic AI setup
+* AI setup
   * Annoyance system for AI
     * Reaction
     * Retaliation
   * Look Where You're Going
+  * AI Behaviours
+  * AI Attack Player
 ## Game Features
 _Common game features with MoveIt_
  * Survival
