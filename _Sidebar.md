@@ -97,6 +97,8 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Setting up GAS initially
   * Creating attributes
     * UI Setup
+  * Equipment
+  * Weapon Switching
   * Attacking
     * Creating basic melee attack
     * Framerate independent melee
