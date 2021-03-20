@@ -82,6 +82,7 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Setup character for MoveIt
     * [Optional] Adding virtual Foot IK
 * Base Systems
+  * Creating Base Classes
   * Basic character customization with basic serialization
   * Spawning character into level and loading customizations
   * Setting up a proper testing environment for multiplayer systems
