@@ -27,7 +27,7 @@ _Skip any non-optional at your own peril!_
    * [Optional] Non-UE4 Character
    * [Optional] Irregular Pose
    * [Optional] Non-Standardized
-   * [Optional] Virtual IK Setup
+   * [Optional] Virtual Foot IK Setup
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)
  * [Connecting Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Setup)
    * [Optional] Example Character
