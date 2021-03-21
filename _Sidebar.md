@@ -24,6 +24,7 @@ _Skip any non-optional at your own peril!_
  * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](https://youtu.be/52pj6fX3uQs)
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
+   * [Optional] Adding missing IK bones
    * [Optional] Non-UE4 Character
    * [Optional] Irregular Pose
    * [Optional] Non-Standardized
