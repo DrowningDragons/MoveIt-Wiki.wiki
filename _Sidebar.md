@@ -89,7 +89,6 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Spawning character into level and loading customizations
   * Setting up a proper testing environment for multiplayer systems
 * Character Setup
-  * Retargeting character(s)
   * Player Controller & Camera Manager
   * Unarmed Movement
   * Unarmed Camera
