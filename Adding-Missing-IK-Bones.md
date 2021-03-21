@@ -2,4 +2,8 @@ The best way to learn this tool is to watch the video!
 
 Otherwise, simply open the editor tool called `MoveIt_IKBone_Tool` as it has instructions included. It's very basic, really, and wont let you do anything you shouldn't ;)
 
-Be warned that this tool adds all your IK bones with the correct hierarchy but at 0,0,0 for each bone. As MoveIt updates the IK bones to match the FK bones manually this is fine for MoveIt. If you need them accurately setup before any IK processing (during the initial state machine) that's on you!
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/CharacterSetup_V2_BoneIKTool.png)
+
+![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/CharacterSetup_V2_BoneIKTool.png)
+
+_Be warned that this tool adds all your IK bones with the correct hierarchy but at 0,0,0 for each bone. As MoveIt updates the IK bones to match the FK bones manually this is fine for MoveIt. If you need them accurately setup before any IK processing (during the initial state machine) that's on you!_
