@@ -1,4 +1,4 @@
-The best way to learn this tool is to watch the video!
+The best way to learn this tool is to [watch the video!](https://youtu.be/RgDa2feT-QE)!
 
 Otherwise, simply open the editor tool called `MoveIt_IKBone_Tool` as it has instructions included. It's very basic, really, and wont let you do anything you shouldn't ;)
 
