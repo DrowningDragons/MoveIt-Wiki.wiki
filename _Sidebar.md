@@ -84,7 +84,8 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
     * [Optional] Adding missing IK bones
 * Base Systems
   * Creating Base Classes
-  * Basic character customization with basic serialization
+  * Basic Character Serialization
+  * Basic Character Customization
   * Spawning character into level and loading customizations
   * Setting up a proper testing environment for multiplayer systems
 * Character Setup
