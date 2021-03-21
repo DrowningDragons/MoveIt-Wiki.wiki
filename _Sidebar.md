@@ -87,6 +87,7 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
   * Basic Character Serialization
   * Basic Character Customization
   * Spawning character into level and loading customizations
+  * Replication for customizations
   * Setting up a proper testing environment for multiplayer systems
 * Character Setup
   * Player Controller & Camera Manager
