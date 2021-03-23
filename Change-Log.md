@@ -1,6 +1,7 @@
 ## 2.1 (Coming Later)
 _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have vaulting/mantling
+* MIGHT have improvements to animation/locomotion smoothness
 * MIGHT have vision stabilization
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
 * MIGHT have ability to look in direction of movement (especially for AI)
