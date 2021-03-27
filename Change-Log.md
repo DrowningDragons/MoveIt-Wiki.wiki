@@ -8,6 +8,14 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 
+## 2.1
+* 4.25 Support Dropped
+* Cleared 4.26 deprecation warnings for `FAnimationRuntime::AccumulateAdditivePose`
+
+## 2.045
+* 4.24 Support Dropped
+* Cleared 4.25 deprecation warnings for `UProperty`->`FProperty`
+
 ## 2.042
 * IK Bone Tool has warning added to restart editor to avoid crash
 
