@@ -8,6 +8,9 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 
+## 2.042
+* IK Bone Tool has warning added to restart editor to avoid crash
+
 ## 2.041
 * Added tool to automatically add IK bones to mesh(es)
 * Added functionality to force close windows when extracting turn in place curves (as this can cause issues)
