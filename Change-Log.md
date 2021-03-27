@@ -1,4 +1,4 @@
-## 2.1 (Coming Later)
+## (Coming Later)
 _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have vaulting/mantling
 * MIGHT have improvements to animation/locomotion smoothness
