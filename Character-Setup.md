@@ -36,4 +36,4 @@ _Look at `SKL_MoveIt` in the MoveIt content folder ( `Models/Character/Mesh` ) f
         * `ik_hand_l`
         * `ik_hand_r`
 
-**If this setup doesn't exist you can either add it in a 3D application or you can follow the guide titled "Adding Missing IK Bones" to use the included tool and automatically add them all for you!**
+**If this setup doesn't exist you can either add it in a 3D application or you can follow [this guide to use the included tool and automatically add them all for you!](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Missing-IK-Bones)**
