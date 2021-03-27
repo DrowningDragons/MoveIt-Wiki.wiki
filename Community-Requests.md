@@ -1,5 +1,4 @@
 # Pending Community Requests
-* Enum for MI movement state
 * Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * FootIK lateral clipping prevention (tritonsailor)
@@ -13,6 +12,7 @@
 * Tutorial for bringing ALS animations to MoveIt (Ephraim)
 
 # Completed Community Requests
+* Enum for MI movement state
 * Implement MoveIt with AI (lichs)
 * Orient To View With Cycle (dean)
 * Video guide for character movement properties (dandezign)
