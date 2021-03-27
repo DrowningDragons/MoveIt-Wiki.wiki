@@ -10,6 +10,7 @@
 * Balancing animation on ledge (tritonsailor)
 * Look into CustomMovement (bonez)
 * Integration with ShooterGame (tritonsailor) - (after true first person)
+* Tutorial for bringing ALS animations to MoveIt (Ephraim)
 
 # Completed Community Requests
 * Implement MoveIt with AI (lichs)
