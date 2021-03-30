@@ -71,7 +71,7 @@ _Expanding your MoveIt knowledge_
 _Common game types with MoveIt_
  * ShooterGame
  * Twin Stick
- * Mario Odyssey & Zelda BOTW
+ * [Mario Odyssey & Zelda BOTW](https://youtu.be/pcu4ikU3wu8)
 ## Building a Game with MoveIt!
 **Game Name: Courier** (Working Title)
 
