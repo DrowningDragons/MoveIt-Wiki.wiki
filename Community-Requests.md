@@ -1,7 +1,6 @@
 # Pending Community Requests
 * Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
-* FootIK lateral clipping prevention (tritonsailor)
 * Testing with Animals (leadex)
 * When falling near a ledge, act as if sliding down that ledge (or interacting with it in some way) (dean)
 * When stopping before walking off a ledge, play a recovery stopping animation (tritonsailor)
@@ -12,6 +11,7 @@
 * Tutorial for bringing ALS animations to MoveIt (Ephraim)
 
 # Completed Community Requests
+* FootIK lateral clipping prevention (tritonsailor)
 * Enum for MI movement state
 * Implement MoveIt with AI (lichs)
 * Orient To View With Cycle (dean)
