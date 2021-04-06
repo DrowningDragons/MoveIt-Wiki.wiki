@@ -14,7 +14,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Orient to ground now bone based instead of world based (works for any root orientation)
 * MoveIt now supports non-UE4 characters properly
 * Changed Foot IK to use a box instead of line trace to prevent foot clipping
-* Added debug drawing options for anim graph nodes for easier setup
+* Added debug drawing options for anim graph nodes for easier setup (so far only foot IK)
 * Improved jumping animations
 
 ## 2.1
