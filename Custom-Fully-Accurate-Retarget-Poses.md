@@ -10,7 +10,11 @@ You will need to send me the character's skeleton as an FBX and you will get bac
 
 Make sure you import animations, and that the correct skeleton is selected.
 
-### Step Two: Create a Pose File
+### Step Two: Create a Pose Asset from the animation
+
+1. Right click on the animation
+1. Extend `Create`
+1. Select `Create PoseAsset`
 
 [Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/MathematicalRetargetPose_V2_CreateContext.png)
 
