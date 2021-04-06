@@ -8,8 +8,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 * MIGHT have a blinking system
-* MIGHT have immersive metroid HUD framework
-* MIGHT have a weapon spring lag solver (look at Overwatch when you turn or move)
+* MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398)
+* MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas)
 
 ## 2.2
 * Orient to ground now bone based instead of world based (works for any root orientation)
