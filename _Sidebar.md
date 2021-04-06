@@ -25,7 +25,7 @@ _Skip any non-optional at your own peril!_
    * [Optional] [Adding Missing IK Bones](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Missing-IK-Bones) 
  [[ V ]](https://youtu.be/RgDa2feT-QE)
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)  [[ V ]](https://youtu.be/03mHlqEteJM)
- * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
+ * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](https://youtu.be/DXEWMsMsn2c)
    * [Optional] Non-UE4 Character
    * [Optional] Strange Animations After Retarget
    * [Optional] [Custom Fully Accurate Retarget Poses](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
