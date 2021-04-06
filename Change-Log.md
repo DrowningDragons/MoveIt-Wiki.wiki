@@ -15,6 +15,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MoveIt now supports non-UE4 characters properly
 * Changed Foot IK to use a box instead of line trace to prevent foot clipping
 * Added debug drawing options for anim graph nodes for easier setup
+* Improved jumping animations
 
 ## 2.1
 * 4.25 Support Dropped
