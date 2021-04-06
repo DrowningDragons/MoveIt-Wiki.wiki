@@ -1,6 +1,6 @@
 These are mathematically generated using 3D animation software. **This takes some time, so it isn't free.**
 
-If you want one (or more) then jump in the Discord and DM me with a picture showing your character(s) skeleton.
+If you want one (or more) then jump in the Discord and DM me with a picture showing your character's skeleton(s).
 
 You will need to send me the character's skeleton as an FBX and you will get back an FBX containing an animation file that can then be used as a retarget pose.
 
