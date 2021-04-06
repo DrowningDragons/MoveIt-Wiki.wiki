@@ -8,6 +8,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 * MIGHT have a blinking system
+* MIGHT have a weapon spring lag solver (look at Overwatch when you turn or move)
 
 ## 2.1
 * 4.25 Support Dropped
