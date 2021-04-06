@@ -21,7 +21,7 @@ _Skip any non-optional at your own peril!_
 
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
  * [Character Requirements](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Requirements)  [[ V ]](https://youtu.be/_Ui4rispPMU)
- * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](https://youtu.be/52pj6fX3uQs)
+ * [Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Character-Setup)  [[ V ]](https://youtu.be/NKR4Aomt5y8)
    * Optional: [Adding Missing IK Bones](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Missing-IK-Bones) 
  [[ V ]](https://youtu.be/RgDa2feT-QE)
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)  [[ V ]](https://youtu.be/03mHlqEteJM)
