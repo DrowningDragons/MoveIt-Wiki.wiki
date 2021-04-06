@@ -1,4 +1,4 @@
-# Outdated
+# Outdated - New Tutorial Coming Soon
 
 # How the Weapon Pose System Works
 When you change weapon MoveIt detects this and caches existing poses and then blends seamlessly to the new weapon's pose so that you don't have snapping like the more basic systems. It also layers the weapon's pose over the existing animation set. If you want to understand the system better, or remove the weapon layering in favour of dedicated weapon locomotion animsets, then this is the responsible part of the animation graph:
