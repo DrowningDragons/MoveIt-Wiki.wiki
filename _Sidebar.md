@@ -27,6 +27,7 @@ _Skip any non-optional at your own peril!_
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)  [[ V ]](https://youtu.be/03mHlqEteJM)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)
    * [Optional] Non-UE4 Character
+   * [Optional] [Custom Fully Accurate Retarget Poses](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
    * [Optional] Strange Animations After Retarget
    * [Optional] Non-Standardized
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)
