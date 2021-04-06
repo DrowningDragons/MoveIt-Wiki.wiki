@@ -22,9 +22,9 @@ Make sure you import animations, and that the correct skeleton is selected.
 
 ### Step Three: Accept
 
-It is recommended to type the name of the pose, eg. `BindPose` into the box labeled "[OPTIONAL] Pose Names (one name for each line)
-
-Hit Accept. Name the resulting asset.
+1. It is recommended to type the name of the pose, eg. `BindPose` into the box labeled "[OPTIONAL] Pose Names (one name for each line)
+1. Hit Accept
+1. Name the resulting asset
 
 ### Step Four: Change Retarget Pose
 
