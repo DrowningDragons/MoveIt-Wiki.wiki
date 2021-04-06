@@ -10,18 +10,18 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a blinking system
 * MIGHT have a weapon spring lag solver (look at Overwatch when you turn or move)
 
-## 2.2
+## 2.2 (Coming Soon)
 * Orient to ground now bone based instead of world based (works for any root orientation)
 * MoveIt now supports non-UE4 characters properly
 * Changed Foot IK to use a box instead of line trace to prevent foot clipping
 * Added debug drawing options for anim graph nodes for easier setup (so far only foot IK)
 * Improved jumping animations
 
-## 2.1
+## 2.1 (Stuck in weird Epic Limbo)
 * 4.25 Support Dropped
 * Cleared 4.26 deprecation warnings for `FAnimationRuntime::AccumulateAdditivePose`
 
-## 2.045
+## 2.045 (Stuck in weird Epic Limbo)
 * 4.24 Support Dropped
 * Cleared 4.25 deprecation warnings for `UProperty`->`FProperty`
 
