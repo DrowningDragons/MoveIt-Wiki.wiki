@@ -27,7 +27,7 @@ _Skip any non-optional at your own peril!_
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)  [[ V ]](https://youtu.be/03mHlqEteJM)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](https://youtu.be/DXEWMsMsn2c)
    * [Optional] Non-UE4 Character
-   * [Optional] Missing Retarget Pose
+   * [Optional] Custom Retarget Pose
    * [Optional] [Custom Fully Accurate Retarget Poses](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
  * [Foot IK Box](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Box)
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)
