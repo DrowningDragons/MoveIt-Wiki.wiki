@@ -44,6 +44,7 @@ _Settings, Look & Feel_
  * Matching Animation to Movement (Start / Stop)
  * Turning Circle
  * Cycled Movement
+ * Coyote Time & Bunny Time
  * Strafing
  * Walking
  * Foot IK
