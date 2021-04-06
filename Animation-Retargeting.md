@@ -25,7 +25,9 @@ Many characters, especially from Paragon use an A-Pose by default. Use these ste
 
 ## Switch to custom Pose
 
-If your character is inherently different it will require a unique pose to closely match the animations. This will later be covered by a tutorial that doesn't exist yet.
+If your character is inherently different it will require a unique pose to closely match the animations.
+
+This will later be covered by a tutorial that doesn't exist yet.
 
 Alternatively I have the means to [generate mathematically accurate retarget poses for most characters.](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
 
