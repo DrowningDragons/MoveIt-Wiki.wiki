@@ -29,6 +29,7 @@ _Skip any non-optional at your own peril!_
    * [Optional] Non-UE4 Character
    * [Optional] Strange Animations After Retarget
    * [Optional] [Custom Fully Accurate Retarget Poses](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
+ * [Foot IK Box](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Box)
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)
  * [Connecting Character Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Setup)
    * [Optional] Example Character
