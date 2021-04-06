@@ -25,7 +25,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * 4.24 Support Dropped
 * Cleared 4.25 deprecation warnings for `UProperty`->`FProperty`
 
-## 2.042
+## 2.042 (Stuck in weird Epic Limbo)
 * IK Bone Tool has warning added to restart editor to avoid crash
 
 ## 2.041
