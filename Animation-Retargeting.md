@@ -23,15 +23,15 @@ Many characters, especially from Paragon use an A-Pose by default. Use these ste
 1. At the bottom-left of the screen press `Modify Pose`
 1. Press `Reset`
 
-## Switch to custom Pose
+## Incorrect Retarget Pose
 
 If your character is inherently different it will require a unique pose to closely match the animations.
 
-This will later be covered by a tutorial that doesn't exist yet.
+You have two main options for achieving this:
+* Watch this tutorial [does not yet exist] to approximate the retarget pose until you are happy enough with the results
+* Ask me to [generate mathematically accurate retarget poses for most characters.](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
 
-Alternatively I have the means to [generate mathematically accurate retarget poses for most characters.](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
-
-Before continuing, you should have an accurate retarget pose.
+## _Before continuing, you must have an adequate retarget pose._
 
 # Retarget
 
