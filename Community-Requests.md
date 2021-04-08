@@ -9,6 +9,7 @@
 * Look into CustomMovement (bonez)
 * Integration with ShooterGame (tritonsailor) - (after true first person)
 * Tutorial for bringing ALS animations to MoveIt (Ephraim)
+* Testing and potential compatibility with NinjaCharacter Plugin (AntoineOMEGA)
 
 # Completed Community Requests
 * FootIK lateral clipping prevention (tritonsailor)
