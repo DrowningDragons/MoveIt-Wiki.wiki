@@ -14,6 +14,9 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas)
 
+## 2.201
+* Removed box trace for foot IK temporarily, needs redoing
+
 ## 2.2
 * Orient to ground now bone based instead of world based (works for any root orientation)
 * MoveIt now supports non-UE4 characters properly
