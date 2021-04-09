@@ -29,7 +29,7 @@ _Skip any non-optional at your own peril!_
    * Optional: Non-UE4 Character
    * Optional: Custom Retarget Pose
    * Optional: [Custom Fully Accurate Retarget Poses](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
- * [Foot IK Box](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Box)  [[ V ]](https://youtu.be/hFi4r0LxfTM)
+ * ~~[Foot IK Box](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Box)  [[ V ]](https://youtu.be/hFi4r0LxfTM)~~
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)  [[ V ]](https://youtu.be/OO9v4tH52ZE)
  * [Connecting Character Up](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Up)  [[ V ]](https://youtu.be/aEJBWJ1hZT8)
  * [View Component](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
