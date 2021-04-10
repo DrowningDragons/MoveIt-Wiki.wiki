@@ -68,6 +68,7 @@ _Expanding your MoveIt knowledge_
  * LookAt Node
  * Duck Node
  * Off-Hand Weapon Grip (Hand Placement)
+ * ViewComponent for Non-MoveIt Characters
 ## Game Types
 _Common game types with MoveIt_
  * ShooterGame
