@@ -32,7 +32,7 @@ _Skip any non-optional at your own peril!_
  * ~~[Foot IK Box](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Box)  [[ V ]](https://youtu.be/hFi4r0LxfTM)~~
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)  [[ V ]](https://youtu.be/OO9v4tH52ZE)
  * [Connecting Character Up](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Up)  [[ V ]](https://youtu.be/aEJBWJ1hZT8)
- * [View Component](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)
+ * [View Component](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)  [[ V ]](https://youtu.be/o1Juikr2V-c)
  * [Spring Arm](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Spring-Arm)
  * [Weapon Poses & Aim Offsets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapon-Poses-&-Aim-Offsets)
  * [Collisions & Physical Materials](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Collisions-&-Physical-Materials)
