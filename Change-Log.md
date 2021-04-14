@@ -19,6 +19,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
   * bCameraMoveDuringJump now works correctly
     * Debug option now disables correctly
   * Zoom options work as expected
+* Added ability to enable/disable aim offset externally (MIAnimInstance->bAllowAimOffset)
 
 ## 2.202
 * Added Blueprint function for IsSprinting to MIAnimInstance to add control over animation state
