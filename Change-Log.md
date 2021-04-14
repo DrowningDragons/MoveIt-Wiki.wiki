@@ -14,6 +14,12 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas)
 
+## 2.203
+* Fixed MISpringArmComponent
+  * bCameraMoveDuringJump now works correctly
+    * Debug option now disables correctly
+  * Zoom options work as expected
+
 ## 2.202
 * Added Blueprint function for IsSprinting to MIAnimInstance to add control over animation state
 
