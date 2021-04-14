@@ -1,13 +1,3 @@
-# This is an example page, tutorial does not yet exist.
+# This is a video only tutorial
 
-# Notes
-
-## Orbit
-
-Disabling etc on camera change
-
-## Static Jump
-
-## Zoom
-
-Different modes etc
+[Click here for video](https://youtu.be/lH8iBnAPzxY)
