@@ -4,26 +4,26 @@
 
 ***
 
-***
+# Video requires chapters
 
-# Footstep & Bone Impacts
+# Overview of what is covered
+## Timestamps available in comments
 
-## Enable Footsteps on Landscapes
-Select your landscape and enable "Generate Overlap Events" or footsteps can not play on Landscapes.
+# First thing to get out of the way is that landscapes require generate overlap events to play footsteps, off by default due to performance cost, footsteps covered in detail later
 
-_Since footsteps are procedural the system uses traces, that option is off by default and it prevents it detecting traces. It does come with a performance cost (hence why it's off by default)._
+# Go through MIPhysicalMaterial
+## Briefly explain lookup type, explain that by default every character uses what is assigned to material but these options provide per-character overrides that will be covered last in the tutorial
+## Cover each setting and how it works and how to use it
 
-# Collision Profiles
-## Ragdoll
+# Collision profile setup
 ## Ducking
-## Etc? Footsteps?
+## Ragdoll
+## FootIK
 
-# Hit Characters
-
-# Hit Walls
-
-# Scuff Walls
-
-# MI Physical Materials
+# Core system setup in detail
+## Footsteps
+## Hit Wall
+## Scuff Wall
+## Hit Character
 
 # Per character assets
