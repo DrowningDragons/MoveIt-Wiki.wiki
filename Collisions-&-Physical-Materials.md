@@ -26,3 +26,4 @@ _Since footsteps are procedural the system uses traces, that option is off by de
 
 # MI Physical Materials
 
+# Per character assets
