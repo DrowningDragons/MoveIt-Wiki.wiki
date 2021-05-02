@@ -2,7 +2,7 @@
 _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have vaulting/mantling
 * MIGHT have improvements to animation/locomotion smoothness
-* MIGHT have vision stabilization
+* MIGHT have vision stabilization (Likely separate plugin)
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
 * MIGHT have ability to look in direction of movement (especially for AI)
 * MIGHT have quadruped support finalized
@@ -11,8 +11,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT play recovery stop animation when stopping near ledge
 * MIGHT playing recovery pivot animation when pivoting near ledge
 * MIGHT have anim state for falling near ledge (sliding on it)
-* MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398)
-* MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas)
+* MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
+* MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.203
 * Fixed MISpringArmComponent
