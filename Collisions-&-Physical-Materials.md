@@ -25,5 +25,6 @@
 ## Hit Wall
 ## Scuff Wall
 ## Hit Character
+## Take Shot
 
 # Per character assets
