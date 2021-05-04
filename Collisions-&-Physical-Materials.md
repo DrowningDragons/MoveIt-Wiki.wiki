@@ -27,4 +27,4 @@
 ## Hit Character
 ## Take Shot
 
-# Per character assets
+# Per character & Runtime assets
