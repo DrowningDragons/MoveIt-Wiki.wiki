@@ -14,7 +14,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
-## 2.205
+## 2.21
 * Added FallbackMode to physical material (so when using character-specific lookups they are optional for each character)
 * AdvancedDisplay not functioning correctly for all properties in 4.26 so modifier removed from some character properties related to physical impacts
 * Fixed many comments for physical animation
