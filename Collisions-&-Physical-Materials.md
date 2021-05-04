@@ -1,5 +1,5 @@
 # Video Only Tutorial
-[ Click Here For Video ]
+[[ Click Here For Video ]](https://youtu.be/Qp2az5UjpWQ)
 ## Use MoveIt 2.21 or higher
 This version fixes a few issues with the system
 ## Watch video from start to end before using Chapters
