@@ -35,7 +35,7 @@ _Skip any non-optional at your own peril!_
  * [View Component](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/View-Component)  [[ V ]](https://youtu.be/o1Juikr2V-c)
  * [Spring Arm](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Spring-Arm)  [[ V ]](https://youtu.be/lH8iBnAPzxY)
  * [Weapon Poses & Aim Offsets](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Weapon-Poses-&-Aim-Offsets)
- * [Collisions & Physical Materials](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Collisions-&-Physical-Materials)
+ * [Collisions & Physical Materials](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Collisions-&-Physical-Materials)  [[ V ]](https://youtu.be/Qp2az5UjpWQ)
 ## Movement
 _Settings, Look & Feel_
  * Pivoting
