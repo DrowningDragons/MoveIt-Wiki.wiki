@@ -15,8 +15,6 @@
 ## Core Knowledge & Usage
 _Prerequisite knowledge for using MoveIt_
 
-_Skip any non-optional at your own peril!_
-
 [[ Video Playlist ]](https://youtube.com/playlist?list=PLGViK3O2D2jodtL1Ilq070bCpDBrffnRo)
 
  * [Project Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Project-Setup) [[ V ]](https://youtu.be/xuFySVjifAg)
