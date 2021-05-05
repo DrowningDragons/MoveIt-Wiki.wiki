@@ -121,6 +121,7 @@ _Here we build a full playable multiplayer game with GAS for prediction and Move
 ## Game Features
 _Common game features with MoveIt_
  * Survival
+   * GAS Integration
    * Inventory
    * Equipment
    * Gathering
