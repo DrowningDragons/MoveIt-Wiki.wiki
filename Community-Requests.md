@@ -10,9 +10,9 @@
 * Integration with ShooterGame (tritonsailor) - (after true first person)
 * Tutorial for bringing ALS animations to MoveIt (Ephraim)
 * Testing and potential compatibility with NinjaCharacter Plugin (AntoineOMEGA)
-* Ability to have character specific results from physical materials (Redemption)
 
 # Completed Community Requests
+* Ability to have character specific results from physical materials (Redemption)
 * FootIK lateral clipping prevention (tritonsailor)
 * Enum for MI movement state
 * Implement MoveIt with AI (lichs)
