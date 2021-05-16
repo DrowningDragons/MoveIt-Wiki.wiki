@@ -4,6 +4,11 @@ Also covers retarget settings (especially the differing spine joints).
 
 You will need to be on MoveIt version 2.212 or higher.
 
+# IK Bones
+You have probably already followed the tutorial for adding IK bones, but you need to make sure to [read the troubleshooting section](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Adding-Missing-IK-Bones#troubleshooting) because they wont add properly on the parts you need them to.
+
+The typical setup should look like this image. The body mesh is assigned to the character mesh (hands and feet) and this is the asset that everything else follows, so this is the asset you must apply the troubleshooting steps to.
+
 # Retarget Pose
 
 1. Close the editor
