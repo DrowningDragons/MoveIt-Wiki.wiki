@@ -23,9 +23,7 @@ _Look at `SKL_MoveIt` in the MoveIt content folder ( `Models/Character/Mesh` ) f
 * Virtual bone `upperarm_r` to `lowerarm_r` named `VB upperarm_r_lowerarm_r`
 * Virtual bone `thigh_l` to `calf_l` named `VB thigh_l_calf_l`
 * Virtual bone `thigh_r` to `calf_r` named `VB thigh_r_calf_r`
-* ~~Socket to `foot_l` named `foot_ik_center_l` placed at the bottom-most portion of the center of the foot (this is the center of the box defined for no-clip IK)~~
 * Socket to `foot_l` named `footstep_l` near ball of the foot (place it where you want footstep particles to spawn from)
-* ~~Socket to `foot_r` named `foot_ik_center_r` placed at the bottom-most portion of the center of the foot (this is the center of the box defined for no-clip IK)~~
 * Socket to `foot_r` named `footstep_r` near ball of the foot (place it where you want footstep particles to spawn from)
 * Socket to `head` named `eye_level` (place it where the eyes of your character are roughly)
 
