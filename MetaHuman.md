@@ -10,7 +10,7 @@ You have probably already followed the tutorial for adding IK bones, but you nee
 The typical setup should look like this image. The body mesh is assigned to the character mesh (hands and feet) and this is the asset that everything else follows, so this is the asset you must apply the troubleshooting steps to.
 
 # Animation Graph
-After you retarget you will likely want to change the spine bone references in graph nodes to the ones listed below under `Retarget Manager`
+After you retarget you will likely want to change the spine bone references in graph nodes to the ones listed below under [Retarget Manager](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/MetaHuman#retarget-manager)
 
 # Retarget Pose
 
