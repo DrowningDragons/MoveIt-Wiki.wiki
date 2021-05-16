@@ -23,6 +23,7 @@ _Prerequisite knowledge for using MoveIt_
  [[ V ]](https://youtu.be/RgDa2feT-QE)
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)  [[ V ]](https://youtu.be/03mHlqEteJM)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](https://youtu.be/DXEWMsMsn2c)
+   * Optional: [MetaHuman](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/MetaHuman)
    * Optional: Non-UE4 Character
    * Optional: Custom Retarget Pose
    * Optional: [Custom Fully Accurate Retarget Poses](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Fully-Accurate-Retarget-Poses)
