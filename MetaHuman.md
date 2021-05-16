@@ -8,17 +8,17 @@ You will need to be on MoveIt version 2.212 or higher.
 
 1. Close the editor
 2. In file explorer (NOT the editor), navigate to [Project]/Plugins/MoveIt/Content/Animations/Human/Retargetting/
-3. Copy the file to your root Content folder MoveIt_MetaHuman_RetargetPose.uasset (be careful not to do the animation by mistake)
-4. Rename or move SKL_MoveIt_MetaHuman.uasset something/somewhere else (so UE4 can't find it)
+3. Copy the file `MoveIt_MetaHuman_RetargetPose.uasset` to your root Content folder (be careful not to do the animation by mistake)
+4. Rename or move `SKL_MoveIt_MetaHuman.uasset` something/somewhere else (so UE4 can't find it)
 5. Open the editor
-6. Open MoveIt_MetaHuman_RetargetPose and it will say the skeleton is missing and ask if you want to assign one, select Yes
-7. Select your MetaHuman skeleton ( metahuman_base_skel )
-8. Open metahuman_base_skel and go to the retarget manager
-9. Select "Modify Pose" and choose MoveIt_MetaHuman_RetargetPose then hit "Import"
+6. Open `MoveIt_MetaHuman_RetargetPose` and it will say the skeleton is missing and ask if you want to assign one, select Yes
+7. Select your MetaHuman skeleton ( `metahuman_base_skel` )
+8. Open `metahuman_base_skel` and go to the retarget manager
+9. Select "Modify Pose" and choose `MoveIt_MetaHuman_RetargetPose` then hit "Import"
 
 # Retarget Manager
 
-When assigning SRIG_MoveIt use the matching bone names that it provides for you, except:
+When assigning `SRIG_MoveIt` use the matching bone names that it provides for you, except:
 
 * spine_01 = spine_02
 * spine_02 = spine_04
