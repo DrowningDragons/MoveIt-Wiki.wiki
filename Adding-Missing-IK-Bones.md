@@ -13,18 +13,18 @@ _Be warned that this tool adds all your IK bones with the correct hierarchy but 
 
 If your mesh skeleton tree looks like this then it worked fine
 
-[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/IKBonesCorrectlyAdded.png.png)
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/IKBonesCorrectlyAdded.png)
 
-![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/IKBonesCorrectlyAdded.png.png)
+![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/IKBonesCorrectlyAdded.png)
 
 But if they look like this then it means they exist on the skeleton but not the mesh itself, and therefore will not work for that mesh. **This is especially common with MetaHuman assets**
 
-[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/IKBonesIncorrectlyAdded.png.png)
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/IKBonesIncorrectlyAdded.png)
 
-![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/IKBonesIncorrectlyAdded.png.png)
+![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/IKBonesIncorrectlyAdded.png)
 
 To resolve it, first open the mesh Asset Details and remove the custom `LODSettings`, allow it to regenerate, then add the IK bones again. Afterwards, you can re-add the `LODSettings` you removed and everything will work fine.
 
-[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/MetaHumanFixIKBones.png.png)
+[Full Image](https://raw.githubusercontent.com/DrowningDragons/MoveIt-Wiki/master/MetaHumanFixIKBones.png)
 
-![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/MetaHumanFixIKBones.png.png)
+![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/MetaHumanFixIKBones.png)
