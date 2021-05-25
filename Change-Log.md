@@ -16,6 +16,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.213
 * Virtual C++ events for `OnStartSprinting` and `OnStopSprinting`
+* Fixed missing include in `MICharacter`
 
 ## 2.212
 * Added MetaHuman retarget pose
