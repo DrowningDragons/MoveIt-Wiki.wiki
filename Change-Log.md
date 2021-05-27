@@ -17,7 +17,6 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.3
 * Support for UE5
 * MIBoneTools disabled deprecation warnings that occur with UE5
-* Fixed FootIK to prevent "swimming feet" in UE5
 
 ## 2.213
 * Virtual C++ events for `OnStartSprinting` and `OnStopSprinting`
