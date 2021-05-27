@@ -14,7 +14,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
-## 2.3
+## 2.214
 * Support for UE5
 * MIBoneTools disabled deprecation warnings that occur with UE5
 
