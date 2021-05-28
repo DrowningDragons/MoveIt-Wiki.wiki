@@ -15,8 +15,10 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.3
+_Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo_
 * Support for UE5
 * MIBoneTools disabled deprecation warnings that occur with UE5
+* Added UE5 Early Access FullBodyIK solver to UE4.26, a significant task
 * Changed FootIK to use FullBodyIK solver and Control Rig (it's faster, and actually works with UE5)
 
 ## 2.213
@@ -172,7 +174,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Added game mode to FeatureMap
 
 ## 1.22
-Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
+_Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU_
 * Floor Sliding added as beta feature
 * Gait node improvement (minimum gait prevents legs turning outward and provides nicer starts/stops)
 * Strafe right orientation has better angles
@@ -193,7 +195,7 @@ Update guide for pre-existing blueprints: https://youtu.be/OqqvICQekWU
 * Fixed incorrect inversion of armed state for strafing nodes
 
 ## 1.21
-Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
+_Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA_
 * Animation graph overhaul allowing layering of weapon poses
 * Separation of strafe input type based on strafe orientation (allows strafe right to use acceleration instead of the new default velocity)
 * Integrating turn in place and ragdoll
@@ -211,7 +213,7 @@ Update guide for pre-existing blueprints: https://youtu.be/Esko5jprecA
 * Overall improvements to animation logic
 
 ## 1.11
-Update guide for pre-existing blueprints: https://youtu.be/ofAwLMgBD_0
+_Update guide for pre-existing blueprints: https://youtu.be/ofAwLMgBD_0_
 * Start & stop animations
 * Corrected editor module type (caused issues with standalone animations)
 * Changed the default ground friction, makes the movement much nicer
@@ -221,7 +223,7 @@ Update guide for pre-existing blueprints: https://youtu.be/ofAwLMgBD_0
 * Removed CanEditChange in favour of EditCondition (thanks to obsoletion of 4.22) - this also fixes the warnings in 4.25 due to UProperty change to FProperty
 
 ## 1.10
-Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo
+_Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo_
 * New turn in place system (based on Fortnite's)
   * Animation tools (for extracting curves from root motion and modifying existing curves to be compatible)
 * New animations for both unarmed and rifle states
