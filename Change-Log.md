@@ -20,6 +20,8 @@ _Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo_
 * MIBoneTools disabled deprecation warnings that occur with UE5
 * Added UE5 Early Access FullBodyIK solver to UE4.26, a significant task
 * Changed FootIK to use FullBodyIK solver and Control Rig (it's faster, and actually works with UE5)
+* Fixed a missing include
+* Removed unnecessary build.cs includes
 
 ## 2.213
 * Virtual C++ events for `OnStartSprinting` and `OnStopSprinting`
