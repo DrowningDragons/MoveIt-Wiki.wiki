@@ -16,7 +16,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.3
 _Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo_
-* Support for UE5
+* Support for UE5 Early Access
 * MIBoneTools disabled deprecation warnings that occur with UE5
 * Added UE5 Early Access FullBodyIK solver to UE4.26, a significant task
 * Changed FootIK to use FullBodyIK solver and Control Rig (it's faster, and actually works with UE5)
