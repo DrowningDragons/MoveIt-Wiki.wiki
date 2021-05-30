@@ -60,6 +60,7 @@ _Expanding your MoveIt knowledge_
  * LookAt Node
  * Duck Node
  * ViewComponent for Non-MoveIt Characters
+ * [Sequencer](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Sequencer)
 ## Game Types
 _Common game types with MoveIt_
  * ShooterGame
