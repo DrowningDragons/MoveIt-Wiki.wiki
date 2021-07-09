@@ -15,7 +15,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.303
-* RetargetSorter now correctly marks as dirty to require save (to prevent blendspaces losing references)
+* RetargetSorter now correctly saves (to prevent blendspaces losing references)
 * RetargetSorter now fixes up references itself so you don't have to
 * RetargetSorter has UX update (helpful text and improved activation conditions and default source folder location filled in)
 * Added export macro to FPhysicsBlend
