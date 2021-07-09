@@ -20,6 +20,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * RetargetSorter has UX update (helpful text and improved activation conditions and default source folder location filled in)
 * Added export macro to FPhysicsBlend
 * Changed log category for full body IK solver to prevent UE5 conflict
+* Initialized missing anim node properties properly
+* Fixed issue with CR_MoveIt preventing packaging
 
 ## 2.302
 * Fixed missing include
