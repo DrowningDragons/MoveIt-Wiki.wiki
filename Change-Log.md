@@ -19,6 +19,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
   * All functions referencing `IsSprintingAtSpeed` are modified as required
   * Now returns true if there is any movement instead of exceeding walk speed (can start sprinting with any movement)
 * `MaxAccelerationSprinting` is reduced greatly as it can now sprint from no speed
+* Gait Node default blend out time changed to 0.6 from 0.2 to allow it to be partially used when starting from idle -> sprint
 
 ## 2.303
 * RetargetSorter now correctly saves (to prevent blendspaces losing references)
