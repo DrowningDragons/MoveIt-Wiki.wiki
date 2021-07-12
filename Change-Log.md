@@ -15,10 +15,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.304
+* Sprint overhauled to allow sprinting from idle
 * `IsSprintingAtSpeed` moved to `MICharacter` instead of `MICharacterMovementComponent` and renamed to `IsSprinting` to allow BP override
   * All functions referencing `IsSprintingAtSpeed` are modified as required
   * Now returns true if there is any movement instead of exceeding walk speed (can start sprinting with any movement)
-* `MaxAccelerationSprinting` is reduced greatly as it can now sprint from no speed
+* `MaxAccelerationSprinting` is reduced greatly as it can now sprint from idle
 * Gait Node default blend out time changed to 0.6 from 0.2 to allow it to be partially used when starting from idle -> sprint
 
 ## 2.303
