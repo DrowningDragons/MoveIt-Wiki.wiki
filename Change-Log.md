@@ -15,7 +15,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.31
-_For pre-existing animation BPs it is recommended to change the gait node blend out time from 0.2 to 0.6_
+_For pre-existing animation BPs it is recommended to change the gait node blend out time to 0.6 from 0.2_
 * Sprint overhauled to allow sprinting from idle
 * `IsSprintingAtSpeed` moved to `MICharacter` instead of `MICharacterMovementComponent` and renamed to `IsSprinting` to allow BP override
   * All functions referencing `IsSprintingAtSpeed` are modified as required
