@@ -16,6 +16,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.31
 _For pre-existing animation BPs it is recommended to change the gait node blend out time to 0.6 from 0.2_
+
+_To revert back to previous system simply go to `AMICharacter::IsSprinting` and read comments for further instruction_
 * Sprint overhauled to allow sprinting from idle
 * `IsSprintingAtSpeed` moved to `MICharacter` instead of `MICharacterMovementComponent` and renamed to `IsSprinting` to allow BP override
   * All functions referencing `IsSprintingAtSpeed` are modified as required
