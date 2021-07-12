@@ -15,7 +15,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.311
-* Added `GetMaxAnimSpeed` to `MICharacterMovementComponent` which simply called `GetMaxSpeed()` but you can override in C++ to change Anim Speed on a per-project basis
+* Added `GetMaxGaitSpeed` to `MICharacterMovementComponent` which simply calls `GetMaxSpeed()` but you can override in C++ to change GaitSpeed on a per-project basis (see `MIAnimInstance`)
 
 ## 2.31
 _For pre-existing animation BPs it is recommended to change the gait node blend out time to 0.6 from 0.2_
