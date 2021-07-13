@@ -16,6 +16,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.311
 * Added `GetMaxGaitSpeed` to `MICharacterMovementComponent` which simply calls `GetMaxSpeed()` but you can override in C++ to change GaitSpeed on a per-project basis (see `MIAnimInstance`)
+* Fixed bug where aim offsets weren't computing properly without `OrientToView`
 
 ## 2.31
 _For pre-existing animation BPs it is recommended to change the gait node blend out time to 0.6 from 0.2_
