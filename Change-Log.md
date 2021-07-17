@@ -16,11 +16,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.312
 _All pre-existing animation blueprints should change the Idle `LeftStateEvent` to "StartTurn" and remove "StartTurn" from the transitions stemming from `TurnConduit` (don't forget Crouch)_
-* Fixed bug with TurnInPlace where StartTurn was not being called in the first instance
 * Added template for Twin Stick movement
 * Added template for Point and Click movement
 * Added setting to always continue rotating to last non-zero input direction
 * Added new Turn in Place animations - 15° / 30° / 45°
+* Fixed bug with TurnInPlace where StartTurn was not being called in the first instance
 
 ## 2.311
 * Added `GetMaxGaitSpeed` to `MICharacterMovementComponent` which simply calls `GetMaxSpeed()` but you can override in C++ to change GaitSpeed on a per-project basis (see `MIAnimInstance`)
