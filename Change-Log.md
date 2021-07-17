@@ -14,6 +14,12 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
+## 2.312
+* Added template for Twin Stick movement
+* Added template for Point and Click movement
+* Added setting to always continue rotating to last non-zero input direction
+* Added new Turn in Place animations - 1° / 15° / 30° (the 1° is for micro-steps for accurate rotation and has no actual animation)
+
 ## 2.311
 * Added `GetMaxGaitSpeed` to `MICharacterMovementComponent` which simply calls `GetMaxSpeed()` but you can override in C++ to change GaitSpeed on a per-project basis (see `MIAnimInstance`)
 * Fixed bug where aim offsets weren't computing properly without `OrientToView`
