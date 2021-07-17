@@ -20,6 +20,7 @@ _All pre-existing animation blueprints should change the Idle `LeftStateEvent` t
 * Added template for Point and Click movement
 * Added setting to always continue rotating to last non-zero input direction
 * Added new Turn in Place animations - 15° / 30° / 45°
+* Added optional IdleRotationRate to use instead of RotationRate when not moving
 * Fixed bug with TurnInPlace where StartTurn was not being called in the first instance
 
 ## 2.311
