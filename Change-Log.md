@@ -15,7 +15,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.312
-_All pre-existing animation blueprints should change the Idle `LeftStateEvent` to `StartTurn` and remove `StartTurn` from the transitions stemming from `TurnConduit` (don't forget Crouch)
+_All pre-existing animation blueprints should change the Idle `LeftStateEvent` to `StartTurn` and remove `StartTurn` from the transitions stemming from `TurnConduit` (don't forget Crouch)_
 * Fixed bug with TurnInPlace where StartTurn was not being called in the first instance
 * Added template for Twin Stick movement
 * Added template for Point and Click movement
