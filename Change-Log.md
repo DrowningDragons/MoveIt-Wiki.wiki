@@ -18,7 +18,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Added template for Twin Stick movement
 * Added template for Point and Click movement
 * Added setting to always continue rotating to last non-zero input direction
-* Added new Turn in Place animations - 1° / 15° / 30° (the 1° is for micro-steps for accurate rotation and has no actual animation)
+* Added new Turn in Place animations - 1° / 15° / 30° / 45° (the 1° is for micro-steps for accurate rotation and has no actual animation)
 
 ## 2.311
 * Added `GetMaxGaitSpeed` to `MICharacterMovementComponent` which simply calls `GetMaxSpeed()` but you can override in C++ to change GaitSpeed on a per-project basis (see `MIAnimInstance`)
