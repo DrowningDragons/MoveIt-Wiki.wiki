@@ -14,6 +14,8 @@ This template has the minimum required functionality and you will likely want to
 ## SetCustomGameModeInput
 `SetInputModeGameOnly` can have an issue where it doesn't properly register click events. This node is equivalent however it uses the setting which is unavailable to Blueprint `GIM.SetConsumeCaptureMouseDown(false);`
 
+This still doesn't fix the capture issues with mouse axis input events which is why you'll need to click and drag to turn when using a mouse.
+
 ## ReceiveMouseTurnInput
 Call this from your input event for rotating the character via mouse
 
