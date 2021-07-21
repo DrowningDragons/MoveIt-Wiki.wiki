@@ -65,6 +65,7 @@ _Expanding your MoveIt knowledge_
 _Common game types with MoveIt_
  * ShooterGame
  * [Twin Stick](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Twin-Stick)
+ * Point & Click
  * [Mario Odyssey & Zelda BOTW](https://youtu.be/pcu4ikU3wu8)
 ## Building a Game with MoveIt!
 **Game Name: Courier** (Working Title)
