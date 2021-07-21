@@ -10,12 +10,7 @@ You should duplicate this blueprint into your own project as a starting point if
 
 This template has the minimum required functionality and you will likely want to expand on it.
 
-# Helper Functions
-## SetCustomGameModeInput
-`SetInputModeGameOnly` can have an issue where it doesn't properly register click events. This node is equivalent however it uses the setting which is unavailable to Blueprint `GIM.SetConsumeCaptureMouseDown(false);`
-
-This still doesn't fix the capture issues with mouse axis input events when `PlayerController->bShowMouseCursor == true` which is why you'll need to click and drag to turn when using a mouse.
-
+# Functions
 ## ReceiveMouseTurnInput
 Call this from your input event for rotating the character via mouse
 
@@ -27,6 +22,10 @@ Typically you should have a custom player controller that has your mouse setting
 
 ## On Receive Controller
 As above but for non-player controlled characters
+## SetCustomGameModeInput
+`SetInputModeGameOnly` can have an issue where it doesn't properly register click events. This node is equivalent however it uses the setting which is unavailable to Blueprint `GIM.SetConsumeCaptureMouseDown(false);`
+
+This still doesn't fix the capture issues with mouse axis input events when `PlayerController->bShowMouseCursor == true` which is why you'll need to click and drag to turn when using a mouse.
 
 # Override Functions
 _Can override in either C++ or BP. C++ recommended for performance because these are called on input tick._
