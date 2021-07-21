@@ -39,7 +39,7 @@ This still doesn't fix the capture issues with mouse axis input events when `Pla
 
 # Events
 ## On Receive Player Controller
-Typically you should have a custom player controller that has your mouse settings, this exists primarily for the demo but can be utilized however you wish. Runs on both server and local client (simulated clients are not aware of each other's player controller).
+Typically you should have a custom player controller that has your mouse settings, this exists primarily for the demo but can be utilized however you wish. Runs on both server and local client.
 
 ## On Receive Controller
 As above but for non-player controlled characters
