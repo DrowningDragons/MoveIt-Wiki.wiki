@@ -30,8 +30,11 @@ As above but for non-player controlled characters
 
 # Override Functions
 _Can override in either C++ or BP. C++ recommended for performance because these are called on input tick._
-## GetFacingRotation
-This is what ultimately determines where the character looks. Some games may want a more intricate manner of determining the rotation such as using a line trace - currently the character just looks where the cursor is on the screen
+## Get Mouse Facing Rotation
+This is what ultimately determines where the character looks when using the mouse. Some games may want a more intricate manner of determining the rotation such as using a line trace - currently the character just looks where the cursor is on the screen
+
+## Get Gamepad Facing Rotation
+As above but for gamepad
 
 ## Update Control Rotation
 This simply calls `PlayerController->SetControlRotation(NewRotation);` and it exists in case you want to add interpolation and so forth. You may notice the character snaps with a sudden change in direction (as mentioned above this is a bare minimum setup). The reason interpolation isn't simply provided is to not assume how you'd want to interpolate, such as when attacking, or moving, or idle, etc.
