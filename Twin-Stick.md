@@ -25,14 +25,14 @@ This is what ultimately determines where the character looks when using the mous
 As above but for gamepad
 
 # Call Functions
-## ReceiveMouseTurnInput
+## Receive Mouse Turn Input
 Call this from your input event for rotating the character via mouse
 
-## ReceiveGamepadTurnInput
+## Receive Gamepad Turn Input
 Call this from your input event for rotating the character via gamepad
 
 # Helper Functions
-## SetCustomGameModeInput
+## Set Custom Game Mode Input
 `SetInputModeGameOnly` can have an issue where it doesn't properly register click events. This node is equivalent however it uses the setting which is unavailable to Blueprint `GIM.SetConsumeCaptureMouseDown(false);`
 
 This still doesn't fix the capture issues with mouse axis input events when `PlayerController->bShowMouseCursor == true` which is why you'll need to click and drag to turn when using a mouse.
