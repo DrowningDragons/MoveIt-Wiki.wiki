@@ -4,7 +4,7 @@ In the MoveIt Content Templates folder you will find an animation blueprint and 
 
 _If the relevant blueprint or folders are missing please ensure you are on MoveIt version 2.312 or higher._
 
-This blueprint provides instructions in the comments. To succeed with this template, you should read these carefully.
+**This blueprint provides instructions in the comments. To succeed with this template, you should read these carefully.**
 
 You should duplicate this blueprint into your own project as a starting point if it's a new project. For existing projects that want to utilize the functionality, note that this blueprint inherits from a custom character class `MICharacter_TwinStick` which has specific functionality.
 
