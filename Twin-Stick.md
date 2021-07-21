@@ -14,7 +14,7 @@ This template has the minimum required functionality and you will likely want to
 _Can override in either C++ or BP. C++ recommended for performance because these are called on input tick._
 
 ## Update Control Rotation
-This simply calls `PlayerController->SetControlRotation(NewRotation);` and it should be used to add interpolation and so forth.
+This simply calls `PlayerController->SetControlRotation(NewRotation);` and it should be extended to add interpolation and so forth.
 
 You may notice the character snaps with a sudden change in direction. The reason interpolation isn't simply provided is to not assume how you'd want to interpolate, such as when attacking, or moving, or idle, etc.
 
