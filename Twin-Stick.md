@@ -30,7 +30,7 @@ As above but for non-player controlled characters
 
 # Override Functions
 _Can override in either C++ or BP. C++ recommended for performance because these are called on input tick._
-## Get Facing Rotation
+## GetFacingRotation
 This is what ultimately determines where the character looks. Some games may want a more intricate manner of determining the rotation such as using a line trace - currently the character just looks where the cursor is on the screen
 
 ## Update Control Rotation
