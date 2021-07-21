@@ -6,7 +6,7 @@ _If the relevant blueprint or folders are missing please ensure you are on MoveI
 
 **This blueprint provides instructions in the comments. To succeed with this template, you should read these carefully.**
 
-You should duplicate this blueprint into your own project as a starting point if it's a new project. For existing projects that want to utilize the functionality, note that this blueprint inherits from a custom character class `MICharacter_TwinStick` which has specific functionality.
+You should duplicate this blueprint into your own project as a starting point if it's a new project. For existing projects that want to utilize the functionality, inherit from the custom character class `MICharacter_TwinStick` but check the existing blueprint to see how to utilize it properly.
 
 This template has the minimum required functionality and you will likely want to expand on it.
 
