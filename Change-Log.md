@@ -16,6 +16,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.314
 * Footsteps (surface impacts) now work correctly in 5.0EA circumventing engine bug that returned 0 velocity for bones
+* 4.27 support added (has deprecation warnings because neither 4.26 nor 5.0EA has the new functions)
 
 ## 2.313
 * `OnStartFloorSlide` and `OnStopFloorSlide`, `OnStartCrouchRun` and `OnStopCrouchRun` made virtual
