@@ -14,6 +14,9 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
+## 2.315
+* Changed MoveItFullBodyIK LoadingPhase to EarliestPossible to fix a bug with ControlRig
+
 ## 2.314
 * Footsteps (surface impacts) now work correctly in 5.0EA circumventing engine bug that returned 0 velocity for bones
 * 4.27 support added (has deprecation warnings because neither 4.26 nor 5.0EA has the new functions)
