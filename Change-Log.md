@@ -14,6 +14,22 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
+## 2.32
+* Changes to ImpactSystem (Footsteps)
+  * Added BitMask for impacts to include/exclude states (default, ragdoll, floor sliding)
+    * Added FloorSliding specific impacts
+  * Added callback `FMIOnSurfaceImpact` for impacts based on local role
+    * Accessible via `UMIAnimInstance` as `UPROPERTY(BlueprintAssignable, Category = Impact) FMIOnSurfaceImpact OnSurfaceImpact;`
+      * Warning: Callback settings must support calling this _and_ it must be bound for it to be called!
+    * Global settings & per-impact
+    * Callback includes:
+      * FName BoneName
+      * UPhysicalMaterial* PhysMat
+      * FVector Location
+      * FRotator Rotation
+      * float FootSpeed
+    
+
 ## 2.315
 * Changed MoveItFullBodyIK LoadingPhase to EarliestPossible to fix a bug with ControlRig
 
