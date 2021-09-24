@@ -18,7 +18,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Changes to ImpactSystem (Footsteps)
   * Added BitMask for impacts to include/exclude states (default, ragdoll, floor sliding)
     * FloorSliding now uses hands also
-  * Added callback `FMIOnSurfaceImpact` for impacts based on local role
+  * Added Event Callback `FMIOnSurfaceImpact` for impacts based on local role
     * Accessible via `UMIAnimInstance` as `UPROPERTY(BlueprintAssignable, Category = Impact) FMIOnSurfaceImpact OnSurfaceImpact;`
       * Warning: Callback settings must support calling this _and_ it must be bound for it to be called!
     * Global settings & per-impact
