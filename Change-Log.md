@@ -20,7 +20,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
     * FloorSliding now uses hands also
   * Added Event Callback `FMIOnSurfaceImpact` for impacts based on local role
     * Accessible via `UMIAnimInstance` as `UPROPERTY(BlueprintAssignable, Category = Impact) FMIOnSurfaceImpact OnSurfaceImpact;`
-      * Warning: Callback settings must support calling this _and_ it must be bound for it to be called!
+      * Note: Callback settings must support calling this _and_ it must be bound for it to be called!
     * Global settings & per-impact
     * Callback includes:
       * `FName BoneName`
