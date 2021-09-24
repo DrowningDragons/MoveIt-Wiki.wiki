@@ -23,11 +23,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
       * Warning: Callback settings must support calling this _and_ it must be bound for it to be called!
     * Global settings & per-impact
     * Callback includes:
-      * FName BoneName
-      * UPhysicalMaterial* PhysMat
-      * FVector Location
-      * FRotator Rotation
-      * float BoneSpeed
+      * `FName BoneName`
+      * `UPhysicalMaterial* PhysMat`
+      * `FVector Location`
+      * `FRotator Rotation`
+      * `float BoneSpeed`
     
 
 ## 2.315
