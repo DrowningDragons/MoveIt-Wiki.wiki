@@ -28,7 +28,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
       * `FVector Location`
       * `FRotator Rotation`
       * `float BoneSpeed`
-    
+  * Fixed a bug where it would return out of loop instead of using continue
+* Changed MoveItFullBodyIK LoadingPhase to PostConfigInit to fix a bug with ControlRig (EarliestPossible caused other issues)
 
 ## 2.315
 * Changed MoveItFullBodyIK LoadingPhase to EarliestPossible to fix a bug with ControlRig
