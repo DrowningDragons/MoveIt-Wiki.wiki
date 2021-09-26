@@ -35,6 +35,9 @@ _Prerequisite knowledge for using MoveIt_
  * [Collisions & Physical Materials](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Collisions-&-Physical-Materials)  [[ V ]](https://youtu.be/Qp2az5UjpWQ)
 ## Movement
 _Settings, Look & Feel_
+
+[[ Video Playlist ]](https://www.youtube.com/playlist?list=PLGViK3O2D2joz3_VYLk2Gm8_ZDZ6FB3YG)
+
  * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
    * Animation Creation & Setup
  * [Pivoting](https://youtu.be/8ylkxTAL8As)
