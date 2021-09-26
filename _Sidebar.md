@@ -43,7 +43,7 @@ _Settings, Look & Feel_
  * Cycled Movement
  * Coyote Time & Bunny Time
  * Strafing
- * Walk / Jog / Run State
+ * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
  * Foot IK
  * Animation Instance Settings
  * Animation State Machine Overview
