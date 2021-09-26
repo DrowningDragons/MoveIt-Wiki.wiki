@@ -39,7 +39,7 @@ _Settings, Look & Feel_
    * Animation Creation & Setup
  * [Pivoting](https://youtu.be/8ylkxTAL8As)
  * [Cycled Movement](https://youtu.be/37VgfDFOnSs)
- * Coyote Time & Bunny Time
+ * [Coyote Time & Bunny Time](https://youtu.be/8YSF4kVBeKk)
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
  * Turning Circle
  * Strafing
