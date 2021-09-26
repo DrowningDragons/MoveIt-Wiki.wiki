@@ -37,7 +37,7 @@ _Prerequisite knowledge for using MoveIt_
 _Settings, Look & Feel_
  * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
    * Animation Creation & Setup
- * Pivoting
+ * [Pivoting](https://youtu.be/8ylkxTAL8As)
  * Cycled Movement
  * Coyote Time & Bunny Time
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
