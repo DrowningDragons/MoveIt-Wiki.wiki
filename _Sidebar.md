@@ -38,7 +38,7 @@ _Settings, Look & Feel_
  * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
    * Animation Creation & Setup
  * [Pivoting](https://youtu.be/8ylkxTAL8As)
- * Cycled Movement
+ * [Cycled Movement](https://youtu.be/37VgfDFOnSs)
  * Coyote Time & Bunny Time
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
  * Turning Circle
