@@ -36,7 +36,7 @@ _Prerequisite knowledge for using MoveIt_
 ## Movement
 _Settings, Look & Feel_
  * Pivoting
- * [Turn In Place](https://youtu.be/cX1LOfQPAYU)
+ * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
    * Animation Creation & Setup
  * Matching Animation to Movement (Start / Stop)
  * Turning Circle
