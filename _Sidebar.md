@@ -44,7 +44,7 @@ _Settings, Look & Feel_
  * [Cycled Movement](https://youtu.be/37VgfDFOnSs)
  * [Coyote Time & Bunny Time](https://youtu.be/8YSF4kVBeKk)
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
- * Turning Circle
+ * [Turning Circle](https://youtu.be/xzeI-7ZcBUc)
  * Strafing
  * Matching Animation to Movement (Start / Stop)
  * Foot IK
