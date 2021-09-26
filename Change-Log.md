@@ -1,6 +1,6 @@
 ## (Future Updates)
 _These are just notes, nothing here has been done yet or is set in stone_
-* MIGHT have vaulting/mantling
+* MIGHT have vaulting/mantling (Likely separate plugin)
 * MIGHT have improvements to animation/locomotion smoothness
 * MIGHT have vision stabilization (Likely separate plugin)
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
