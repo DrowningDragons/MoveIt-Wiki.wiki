@@ -38,10 +38,10 @@ _Settings, Look & Feel_
  * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
    * Animation Creation & Setup
  * Pivoting
- * Turning Circle
  * Cycled Movement
  * Coyote Time & Bunny Time
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
+ * Turning Circle
  * Strafing
  * Matching Animation to Movement (Start / Stop)
  * Foot IK
