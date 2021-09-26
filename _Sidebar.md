@@ -35,15 +35,15 @@ _Prerequisite knowledge for using MoveIt_
  * [Collisions & Physical Materials](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Collisions-&-Physical-Materials)  [[ V ]](https://youtu.be/Qp2az5UjpWQ)
 ## Movement
 _Settings, Look & Feel_
- * Pivoting
  * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
    * Animation Creation & Setup
- * Matching Animation to Movement (Start / Stop)
+ * Pivoting
  * Turning Circle
  * Cycled Movement
  * Coyote Time & Bunny Time
- * Strafing
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
+ * Strafing
+ * Matching Animation to Movement (Start / Stop)
  * Foot IK
  * Animation Instance Settings
  * Animation State Machine Overview
