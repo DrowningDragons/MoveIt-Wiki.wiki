@@ -14,6 +14,10 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
+## 2.321
+* Added unused animations to anim instance so they will still be retargeted
+* Disabled loop on unused pivot animations so users wont get caught off-guard
+
 ## 2.32
 * Changes to ImpactSystem (Footsteps)
   * Added BitMask for impacts to include/exclude states (default, ragdoll, floor sliding)
