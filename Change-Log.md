@@ -15,7 +15,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
 ## 2.322
-* Use socket offset for spring arm instead of transform so collisions trigger properly
+* ViewComponent uses socket offset for spring arm instead of transform so collisions trigger properly
 
 ## 2.321
 * Added unused animations to anim instance so they will still be retargeted
