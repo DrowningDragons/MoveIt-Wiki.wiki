@@ -25,7 +25,7 @@ _Prerequisite knowledge for using MoveIt_
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](https://youtu.be/DXEWMsMsn2c)
    * Optional: [MetaHuman](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/MetaHuman)
    * Optional: Non-UE4 Character
-   * Optional: Custom Retarget Pose
+   * Optional: [Custom Retarget Pose](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Retarget-Pose)  [[ V ]](https://youtu.be/x)
  * [Foot IK Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Setup)  [[ V ]](https://youtu.be/_3aT-8by2pE)
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)  [[ V ]](https://youtu.be/OO9v4tH52ZE)
  * [Connecting Character Up](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Up)  [[ V ]](https://youtu.be/aEJBWJ1hZT8)
