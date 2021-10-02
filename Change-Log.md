@@ -14,6 +14,9 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
+## 2.324
+* Fixing neck and finger poses in some animations
+
 ## 2.323
 * MoveIt_RetargetSorter was broken by 4.27. Custom solution implemented to fix this.
 * Data cache performance improved by modifying variable layout (memory alignment) to reduce cache misses
