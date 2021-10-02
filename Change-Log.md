@@ -16,6 +16,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.324
 * Fixing neck and finger poses in some animations
+* Added camera manager with option to clamp yaw during root motion montage to prevent it breaching turn in place limit
 
 ## 2.323
 * MoveIt_RetargetSorter was broken by 4.27. Custom solution implemented to fix this.
