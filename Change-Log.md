@@ -18,7 +18,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Fixing neck and finger poses in some animations
 
 ## 2.324 (Pending Epic Approval)
-* Added improved root motion support
+* Added improved root motion support _(for use with GAS or single player games)_
   * `bUseControlRotationDuringRootMotion` added to disable Control Rotation during root motion (so character wont rotate during root motion)
   * `StopRootMotionOrientTime` provides an interpolation back to the control rotation after root motion (you can set this based on the montage when you tell it to play)
   * Added optional `MIPlayerCameraManager` with ability to clamp yaw during root motion montage to prevent it breaching turn in place limit
