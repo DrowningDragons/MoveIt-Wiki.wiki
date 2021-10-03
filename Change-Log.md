@@ -21,9 +21,9 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Added improved root motion support _(for use with GAS or single player games)_
   * `bDisableControlRotationDuringRootMotion` added to disable Control Rotation during root motion (so character wont rotate during root motion)
   * `StopRootMotionOrientTime` provides an interpolation back to the control rotation after root motion (you can set this based on the montage when you tell it to play)
-  * Added optional `MIPlayerCameraManager` with ability to clamp yaw during root motion montage to prevent it breaching turn in place limit
-  * Added optional `MIPlayerController` which exposes `SetPawn` to Blueprint, this can be used to init the `MIPlayerCameraManager` (`OnCharacterUpdated`)
-  * Added function to MICharacter called OnAnimInstanceChanged which should be used to reset MIPlayerCameraManager (`OnCharacterUpdated`)
+  * `MIPlayerCameraManager` added for optional use with ability to clamp yaw during root motion montage to prevent it breaching turn in place limit
+  * `MIPlayerController` for optional use which exposes `SetPawn` to Blueprint, this can be used to init the `MIPlayerCameraManager` (`OnCharacterUpdated`)
+  * Added function to `MICharacter` `OnAnimInstanceChanged` which should be used to reset `MIPlayerCameraManager` (`OnCharacterUpdated`)
 
 ## 2.323
 * MoveIt_RetargetSorter was broken by 4.27. Custom solution implemented to fix this.
