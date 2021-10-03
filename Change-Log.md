@@ -5,7 +5,6 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have vision stabilization (Likely separate plugin)
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
 * MIGHT have ability to look in direction of movement (especially for AI)
-* MIGHT have quadruped support finalized
 * MIGHT have some form of demo FPS implementation
 * MIGHT have a blinking system
 * MIGHT play recovery stop animation when stopping near ledge
