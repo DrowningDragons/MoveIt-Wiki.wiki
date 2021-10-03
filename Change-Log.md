@@ -14,6 +14,9 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT have immersive [metroid HUD framework](https://youtu.be/aGzakJ_g8A0?t=398) (Likely separate plugin)
 * MIGHT have a [weapon spring lag solver](https://youtu.be/T4OEBuwQaas) (Likely separate plugin)
 
+## 2.326 (Maybe)
+* Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
+
 ## 2.325 (Work In Progress)
 * Fixing neck and finger poses in some animations
 
