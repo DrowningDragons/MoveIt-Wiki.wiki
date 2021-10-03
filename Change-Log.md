@@ -19,7 +19,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.326 (Maybe)
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
 
-## 2.325 (Work In Progress)
+## 2.325 (Pending Epic Approval)
 * Fixing neck, head, clavicle poses in all animations - this ensures retargeting works flawlessly so long as your character is setup correctly
 * Ensured every single animation available is now retargeted by adding unused animations to anim graph
 
