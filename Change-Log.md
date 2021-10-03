@@ -16,7 +16,12 @@ _These are just notes, nothing here has been done yet or is set in stone_
 
 ## 2.324
 * Fixing neck and finger poses in some animations
-* Added camera manager with option to clamp yaw during root motion montage to prevent it breaching turn in place limit
+* Added improved root motion support
+  * `bUseControlRotationDuringRootMotion` added to disable Control Rotation during root motion (so character wont rotate during root motion)
+  * `StopRootMotionOrientTime` provides an interpolation back to the control rotation after root motion (you can set this based on the montage when you tell it to play)
+  * Added optional `MIPlayerCameraManager` with ability to clamp yaw during root motion montage to prevent it breaching turn in place limit
+  * Added optional `MIPlayerController` which exposes `SetPawn` to Blueprint, this can be used to init the `MIPlayerCameraManager` (`OnCharacterUpdated`)
+  * Added function to MICharacter called OnAnimInstanceChanged which should be used to reset MIPlayerCameraManager (`OnCharacterUpdated`)
 
 ## 2.323
 * MoveIt_RetargetSorter was broken by 4.27. Custom solution implemented to fix this.
