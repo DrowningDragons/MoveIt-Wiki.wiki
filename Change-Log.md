@@ -23,7 +23,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * Fixing neck, head, clavicle poses in all animations - this ensures retargeting works flawlessly so long as your character is setup correctly
 * Ensured every single animation available is now retargeted by adding unused animations to anim graph
 
-## 2.324 (Pending Epic Approval)
+## 2.324
 * Added improved root motion support _(for use with GAS or single player games)_
   * `bDisableControlRotationDuringRootMotion` added to disable Control Rotation during root motion (so character wont rotate during root motion)
   * `StopRootMotionOrientTime` provides an interpolation back to the control rotation after root motion (you can set this based on the montage when you tell it to play)
