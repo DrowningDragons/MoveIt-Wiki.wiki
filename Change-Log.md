@@ -12,10 +12,13 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.4 (Maybe)
 * Support for quadruped finished, or scrapped
 
-## 2.326 (Maybe)
+## 2.327 (Maybe)
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
 
-## 2.325 (Pending Epic Approval)
+## 2.326 
+* Added missing null check that some editor tools require in MICMC
+
+## 2.325
 * Fixing neck, head, clavicle poses in all animations - this ensures retargeting works flawlessly so long as your character is setup correctly
 * Ensured every single animation available is now retargeted by adding unused animations to anim graph
 
