@@ -12,8 +12,11 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.4 (Maybe)
 * Support for quadruped finished, or scrapped
 
-## 2.327 (Maybe)
+## 2.328 (Maybe)
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
+
+## 3.327 (Pending Epic Approval)
+* Fixed UE4 bug causing missing references in blendspaces
 
 ## 2.326 
 * Added missing null check that some editor tools require in MICMC
