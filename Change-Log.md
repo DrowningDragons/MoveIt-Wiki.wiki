@@ -6,8 +6,14 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.4 (Maybe)
 * Support for quadruped finished, or scrapped
 
-## 2.328 (Maybe)
+## 2.329 (Maybe)
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
+
+## 2.328
+* BlueprintNativeEvents for runtime disabling:
+  * CanHitWall
+  * CanScuffWall
+  * CanHitCharacter
 
 ## 3.327 (Pending Epic Approval)
 * Fixed UE4 bug causing missing references in blendspaces
