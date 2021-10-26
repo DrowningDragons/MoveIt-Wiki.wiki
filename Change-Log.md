@@ -3,10 +3,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
 * MIGHT have ability to look in direction of movement (especially for AI)
 
-## 2.4 (Maybe)
+## 2.4 (Work in Progress)
 * Support for quadruped finished, or scrapped
-
-## 2.329 (Maybe)
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
 
 ## 2.328
