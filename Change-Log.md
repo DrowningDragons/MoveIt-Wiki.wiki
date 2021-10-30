@@ -6,6 +6,8 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.4 (Work in Progress)
 * Support for quadruped finished, or scrapped
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
+* Improved animation blending
+* Tool to accurately determine acceleration over time for start/stop animations (and averaged acceleration/deceleration that can then be used to cause animations to line up with movement)
 
 ## 2.328
 * BlueprintNativeEvents for runtime disabling:
