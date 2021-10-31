@@ -6,7 +6,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 2.4.0.0 (Work in Progress)
 _Versioning format changed to be more flexible and readable_
 
-_Anim graph and animations have had multiple changes to improve aesthetic and needs to be re-retargeted to get them_
+_Anim graph and animations have had multiple changes to improve aesthetic and needs to be re-retargeted to get them (too many to list)_
 
 ### Major
 * Support for quadruped finished, or scrapped
