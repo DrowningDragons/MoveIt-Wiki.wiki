@@ -9,9 +9,10 @@ _Versioning format changed to be more flexible and readable_
 ### Major
 * Support for quadruped finished, or scrapped
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
-* Tool to accurately determine acceleration over time for start/stop animations (and averaged acceleration/deceleration that can then be used to cause animations to line up with movement) to reduce foot sliding
+* Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
+  * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 ### Minor
-* Improved animation blending
+* Improved animation blending for start/stop
 * Tidied up MoveItEditorTools module
 
 ## 2.328
