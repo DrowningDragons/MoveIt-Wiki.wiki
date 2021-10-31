@@ -13,6 +13,8 @@ _Versioning format changed to be more flexible and readable_
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 ### Minor
 * Improved animation blending for start/stop
+* AxisInput property for anim graph (0-1 controller input range used for start animation)
+* Option to use move backwards multiplier for acceleration (now enabled by default)
 * Tidied up MoveItEditorTools module
 
 ## 2.328
