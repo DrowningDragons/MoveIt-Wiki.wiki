@@ -15,6 +15,8 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 ### Possible
 * Distance matching
+  * MoveIt! Start (anim graph node)
+  * MoveIt! Stop (anim graph node)
 ### Minor
 * Improved animation blending for start/stop
 * Added better titles for strafe / gait nodes to reflect what they're built on
