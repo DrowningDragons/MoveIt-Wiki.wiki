@@ -14,7 +14,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 ### Possible
-* Distance matching
+* Distance matching (multi-threaded)
   * `MoveIt! Start` (anim graph node)
   * `MoveIt! Stop` (anim graph node)
 ### Minor
