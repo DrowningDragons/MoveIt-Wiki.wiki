@@ -17,6 +17,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Distance matching
 ### Minor
 * Improved animation blending for start/stop
+* Added better titles for strafe / gait nodes to reflect what they're built on
 * AxisInput property for anim graph (0-1 controller input range used for start animation)
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Tidied up MoveItEditorTools module
