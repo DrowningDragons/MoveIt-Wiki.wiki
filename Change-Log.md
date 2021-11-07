@@ -13,7 +13,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
-### Possible
+### Possible (if I can solve it the way I want)
 * Distance matching (multi-threaded)
   * `MoveIt! Start` (anim graph node)
   * `MoveIt! Stop` (anim graph node)
