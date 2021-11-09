@@ -13,7 +13,6 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
-* Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
 
 ### Possible (if I can solve it the way I want)
 * Distance matching (multi-threaded)
@@ -22,6 +21,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Moderate
 * Option to use move backwards multiplier for acceleration (now enabled by default)
+* Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
 
 ### Minor
 * Improved animation blending for start/stop
