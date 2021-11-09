@@ -10,7 +10,7 @@ The console variable uses 0 for disabled and 1 for enabled
 
 # Enable it temporarily
 
-You can type the command `mi.EnableZUp 0` (has tab completion)
+You can type the command `mi.EnableZUp 0` (has tab completion) _before playing the game_
 
 # Enable it permanently
 
