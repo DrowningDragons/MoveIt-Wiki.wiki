@@ -13,16 +13,22 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
+* Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
+
 ### Possible (if I can solve it the way I want)
 * Distance matching (multi-threaded)
   * `MoveIt! Start` (anim graph node)
   * `MoveIt! Stop` (anim graph node)
+
+### Moderate
+* Option to use move backwards multiplier for acceleration (now enabled by default)
+
 ### Minor
 * Improved animation blending for start/stop
 * Added better titles for strafe / gait nodes to reflect what they're built on
 * AxisInput property for anim graph (0-1 controller input range used for start animation)
-* Option to use move backwards multiplier for acceleration (now enabled by default)
 * Tidied up MoveItEditorTools module
+* Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
 
 ## 2.328
 * BlueprintNativeEvents for runtime disabling:
