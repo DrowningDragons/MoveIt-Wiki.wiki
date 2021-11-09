@@ -10,11 +10,13 @@ The console variable uses 0 for disabled and 1 for enabled
 
 # Enable it temporarily
 
-This is only for testing purposes. You can type the command `mi.EnableZUp 0` (has tab completion) _before playing the game_
+_This is only for testing purposes_
+
+You can type the command `mi.EnableZUp 0` (has tab completion) _before playing the game_
 
 # Enable it permanently
 
-For non-testing purposes, you should do this.
+_For non-testing purposes, you should do this_
 
 In your project go to your `Config` folder and add this to the `DefaultEngine.ini` file:
 
