@@ -4,11 +4,13 @@
 
 This behaviour is modified via console variables so that it is system-wide
 
-By default it is disabled because this logic has a higher performance cost
+By default Z-Up behaviour is enabled because this logic has a higher computation cost
+
+The console variable uses 0 for disabled and 1 for enabled
 
 # Enable it temporarily
 
-You can type the command `mi.DisableZUp 1` (has tab completion)
+You can type the command `mi.EnableZUp 0` (has tab completion)
 
 # Enable it permanently
 
@@ -16,7 +18,11 @@ In your project go to your `Config` folder and add this to the `DefaultEngine.in
 
 ```
 [SystemSettings]
-mi.DisableZUp = 1
+mi.EnableZUp = 0
 ```
 
-_If [SystemSettings] already exists just put `mi.DisableZUp = 1` under it_
+_If [SystemSettings] already exists just put `mi.EnableZUp = 0` under it_
+
+# Changing during runtime
+
+You cannot - this is cached for performance reasons
