@@ -53,6 +53,7 @@ _Settings, Look & Feel_
  * Animation State Machine Overview
 ## Features
 _Expanding your MoveIt knowledge_
+ * [Enable Non-Z-Up (NinjaCharacter)](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-ZUp)
  * Custom Physics Assets
  * Switching to ALS Animations
  * Performance (LOD & FX)
