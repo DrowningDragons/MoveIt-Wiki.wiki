@@ -22,6 +22,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 ### Moderate
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
+* Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground
 
 ### Minor
 * Improved animation blending for start/stop
