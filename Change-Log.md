@@ -29,6 +29,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Added better titles for strafe / gait nodes to reflect what they're built on
 * AxisInput property for anim graph (0-1 controller input range used for start animation)
 * Tidied up MoveItEditorTools module
+* Updated Niagara Spawning to use pooling where appropriate
 * Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
 
 ## 2.328
