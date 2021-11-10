@@ -10,7 +10,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Major
 * Support for quadruped finished, or scrapped
-* Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter)
+* Support for plugins that offer arbitrary gravity/orientation (eg. NinjaCharacter) [EXPERIMENTAL]
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 
