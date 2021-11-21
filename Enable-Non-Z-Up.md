@@ -20,4 +20,4 @@ Wont work - it's cached for performance
 
 # Limitations
 
-Doesn't work with turn in place
+Cycled Movement doesn't work correctly (due to issue with NinjaCharacter)
