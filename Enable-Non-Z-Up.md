@@ -10,6 +10,14 @@ Add `MICharacterInterface` to character
 
 Override interface per-character
 
+# Rotation Rate
+
+MoveIt uses `RotationRate` of 540 but NinjaCharacter uses 360. You will glitch if all these values aren't the same. Set all CharacterMovementComponent `RotationRate` (Pitch, Roll, Yaw) to 540 for desirable results.
+
 # Runtime changes
 
 Wont work - it's cached for performance
+
+# Limitations
+
+Doesn't work with turn in place
