@@ -16,7 +16,7 @@ MoveIt uses `RotationRate` of 540 but NinjaCharacter uses 360. You will glitch i
 
 # Runtime changes
 
-Wont work - it's cached for performance
+Modifying UseZUp at runtime wont work - it's cached for performance
 
 # Limitations
 
