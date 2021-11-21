@@ -11,7 +11,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 ### Major
 * Quadrupeds
 * [EXPERIMENTAL] NinjaCharacter partially supported
-  * Does not work with turn in place
+  * Does not work with cycled movement
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 
