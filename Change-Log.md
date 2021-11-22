@@ -31,6 +31,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Cleaned up all animation nodes to reduce casting and re-used code
 * StartInputSpeed property for anim graph (0-1 controller input range used for start animation)
 * Fixed considerable inaccuracies with AirLean node
+* Fixed bug with ViewComponent when exiting floor slide (thanks to RoyAwesome)
 * Tidied up MoveItEditorTools module
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Updated Niagara Spawning to use pooling where appropriate
