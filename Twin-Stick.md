@@ -1,6 +1,6 @@
 # Getting Started
 
-In the MoveIt Content Templates folder you will find an animation blueprint and a character blueprint (`BP_MoveIt_Character_TwinStick`)
+In the MoveIt Content Templates folder you will find an animation blueprint and a character blueprint (`BP_MoveIt_Character_TwinStick`). The animation blueprint is only an example and will be out-dated, you should use AB_MoveIt and modify it similarly.
 
 _If the relevant blueprint or folders are missing please ensure you are on MoveIt version 2.312 or higher._
 
