@@ -33,6 +33,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * StartInputSpeed property for anim graph (0-1 controller input range used for start animation)
 * Fixed bug with ViewComponent when exiting floor slide (thanks to RoyAwesome)
 * Tidied up MoveItEditorTools module
+* Tidied up headers and removed unused includes
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Updated Niagara Spawning to use pooling where appropriate
 * Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
