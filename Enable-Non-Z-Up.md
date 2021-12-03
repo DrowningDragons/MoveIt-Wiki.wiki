@@ -24,7 +24,7 @@ Modifying UseZUp at runtime wont work - it's cached for performance
 
 # Limitations
 
-Support is rudimentary, you should expect things to not work quite as well, and you should expect issues that you bring up to *not* always be fixed
+_Support is rudimentary, you should expect things to not work quite as well, and you should expect issues that you bring up to *not* always be fixed_
 
 * Cycled Movement doesn't work correctly (due to issue with NinjaCharacter)
 * Foot IK doesn't work as well as I would like
