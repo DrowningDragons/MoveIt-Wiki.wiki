@@ -2,6 +2,11 @@
 ## Feature coming in 2.4.0.0
 ## Draft documentation (my notes)
 
+# Warning
+This support is eternally experimental, subject to change (as I have no control over NinjaCharacter) or be dropped.
+
+And it is limited in how much of MoveIt is supported when in use.
+
 # MICharacterInterface
 
 This interface is optional and only used if you want to change default behaviour
@@ -30,4 +35,6 @@ _Support is rudimentary, you should expect things to not work quite as well, and
 * Foot IK doesn't work as well as I would like
   * Pelvis Z offset is aggressive and requires changing settings
   * Does not support foot rotation
+* Aim Offset not supported
+* Look Target not supported
 * Orient to Ground is obviously disabled (since you're orienting the entire character)
