@@ -29,6 +29,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * Tidied up node and added debugging options
 * Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
 * Fixed considerable inaccuracies with AirLean node
+* Removed SRIG_MoveIt (use Humanoid Rig now)
 
 ### Minor
 * Improved animation blending for start/stop
