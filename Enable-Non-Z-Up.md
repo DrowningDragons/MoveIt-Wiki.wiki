@@ -28,4 +28,6 @@ _Support is rudimentary, you should expect things to not work quite as well, and
 
 * Cycled Movement doesn't work correctly (due to issue with NinjaCharacter)
 * Foot IK doesn't work as well as I would like
+  * Pelvis Z offset is aggressive and requires changing settings
+  * Does not support foot rotation
 * Orient to Ground is obviously disabled (since you're orienting the entire character)
