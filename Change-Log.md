@@ -10,8 +10,9 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Major
 * Quadrupeds
-* NinjaCharacter support [EXPERIMENTAL]
+* NinjaCharacter limited support [EXPERIMENTAL]
   * Does not work with cycled movement
+  * Foot IK not working well
 * Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
   * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
 
