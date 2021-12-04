@@ -39,6 +39,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Tidied up headers and removed unused includes
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Updated Niagara Spawning to use pooling where appropriate
+* Stopping Blendspaces changed to 1D
 * Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
 
 ## 2.328
