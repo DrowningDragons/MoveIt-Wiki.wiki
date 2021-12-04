@@ -10,7 +10,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Major
 * Quadrupeds
-* NinjaCharacter Limited Support [EXPERIMENTAL] [More information here](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-Z-Up)
+* NinjaCharacter Limited Support [EXPERIMENTAL] [[More Info]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-Z-Up)
   * Does not work with cycled movement
   * Foot IK not working well
   * AimOffset not supported
