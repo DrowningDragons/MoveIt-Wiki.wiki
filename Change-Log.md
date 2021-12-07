@@ -31,7 +31,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Fixed considerable inaccuracies with AirLean node
 * Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
 * Re-did the animation tools to tidy up the base classes and blueprints as well as added functionality needed for distance matching
-  * Root motion extraction moved to code for performance
+  * Root motion extraction moved to code for performance and cleanliness
 * Removed SRIG_MoveIt (use Humanoid Rig now)
 
 ### Minor
