@@ -42,6 +42,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Fixed bug with ViewComponent when exiting floor slide (thanks to RoyAwesome)
 * Tidied up MoveItEditorTools module
 * Tidied up headers and removed unused includes
+* Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Updated Niagara Spawning to use pooling where appropriate
 * Stopping Blendspaces changed to 1D
