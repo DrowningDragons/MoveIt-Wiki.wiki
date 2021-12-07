@@ -30,6 +30,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
 * Fixed considerable inaccuracies with AirLean node
 * Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
+* Re-did the animation tools to tidy up the base classes and blueprints as well as added functionality needed for distance matching
 * Removed SRIG_MoveIt (use Humanoid Rig now)
 
 ### Minor
