@@ -15,8 +15,9 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * Foot IK not working well
   * AimOffset not supported
   * LookTarget not supported
-* Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations
-  * Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)
+_* Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations_
+  _* Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)_
+  * Probably removed in favour of distance matching
 
 ### Possible (if I can solve it the way I want)
 * Distance matching (multi-threaded)
