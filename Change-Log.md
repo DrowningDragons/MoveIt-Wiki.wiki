@@ -25,6 +25,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * `MoveIt! Stop` (anim graph node)
 
 ### Moderate
+* Significant work on move forward / back loops, starts, stops
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
   * Tidied up node and added debugging options
