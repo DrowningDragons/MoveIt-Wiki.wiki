@@ -29,9 +29,6 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
   * Tidied up node and added debugging options
-* Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
-* Fixed considerable inaccuracies with AirLean node
-* Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
 * Re-did the animation tools to tidy up the base classes and blueprints as well as added functionality needed for distance matching
   * Root motion extraction moved to code for performance and cleanliness
 * Removed SRIG_MoveIt (use Humanoid Rig now)
@@ -41,14 +38,21 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Added better titles for strafe / gait nodes to reflect what they're built on
 * Cleaned up all animation nodes to reduce casting and re-used code
 * StartInputSpeed property for anim graph (0-1 controller input range used for start animation)
-* Fixed bug with ViewComponent when exiting floor slide (thanks to RoyAwesome)
 * Tidied up MoveItEditorTools module
 * Tidied up headers and removed unused includes
-* Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
-* Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Updated Niagara Spawning to use pooling where appropriate
 * Stopping Blendspaces changed to 1D
 * Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
+
+### Bug Fixes
+#### Major
+* Fixed considerable inaccuracies with AirLean node
+* Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
+* GetMaxBrakingDeceleration no longer mistakes max speed for sprinting
+* Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
+#### Minor
+* Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
+* Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
 
 ## 2.328
 * BlueprintNativeEvents for runtime disabling:
