@@ -47,6 +47,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
 * GetMaxBrakingDeceleration no longer mistakes max speed for sprinting
 * Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
+* Fix for look target node, should look at objects better now and ideally without jitter
 #### Minor
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
