@@ -10,19 +10,16 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Major
 * Quadrupeds
+* Distance matching (multi-threaded)
+  * `Distance Matching [Start]` (anim graph node)
+  * `Distance Matching [Stop]` (anim graph node)
 * NinjaCharacter Limited Support [EXPERIMENTAL] [[MORE INFO]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-Z-Up)
   * Does not work with cycled movement
   * Foot IK not working well
   * AimOffset not supported
   * LookTarget not supported
-* Tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations_
-  _* Note: This is a linear calculation and does not factor changes throughout the animation (that would require root motion)_
+* Possible tool to accurately determine `CharacterMovementComponent` `MaxAcceleration` for root motion starting animations_
   * **Probably removed in favour of distance matching**
-
-### Possible (if I can solve it the way I want)
-* Distance matching (multi-threaded)
-  * `MoveIt! Start` (anim graph node)
-  * `MoveIt! Stop` (anim graph node)
 
 ### Moderate
 * Significant work on move forward / backward loops, starts, stops
