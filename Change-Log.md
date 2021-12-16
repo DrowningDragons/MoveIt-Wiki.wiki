@@ -13,7 +13,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Distance matching (multi-threaded)
   * `Distance Matching [Start]` (anim graph node)
   * `Distance Matching [Stop]` (anim graph node)
-* NinjaCharacter Limited Support [EXPERIMENTAL] [[MORE INFO]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-Z-Up)
+* [EXPERIMENTAL] NinjaCharacter with very Limited Support [[MORE INFO]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-Z-Up)
   * Does not work with cycled movement
   * Foot IK not working well
   * AimOffset not supported
