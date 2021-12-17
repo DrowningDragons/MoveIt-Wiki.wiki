@@ -13,7 +13,6 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * `Distance Matching [Start]` (anim graph node)
   * `Distance Matching [Stop]` (anim graph node)
 * Quadrupeds
-* Experimental NinjaCharacter with VERY Limited Support [[More Info]](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Enable-Non-Z-Up)
 
 ### Noteworthy
 * Significant work on move forward / backward loops, starts, stops
