@@ -20,6 +20,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
   * Tidied up node and added debugging options
+* ForceWalkOff/OnLedge has been moved to a self contained function, had extra settings added and better defaults to prevent auto-stair climbing glitch
 * Re-did the animation tools to tidy up the base classes and blueprints as well as added functionality needed for distance matching
   * Root motion extraction moved to code for performance and cleanliness
 * Removed SRIG_MoveIt (use Humanoid Rig now)
