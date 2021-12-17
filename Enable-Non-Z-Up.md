@@ -1,5 +1,5 @@
 # This doesn't exist yet
-## Feature coming in 2.4.0.0
+## 2.5.0.0 has partial support completed but it is not ready
 ## Draft documentation (my notes)
 
 # Warning
