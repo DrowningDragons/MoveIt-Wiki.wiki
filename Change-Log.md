@@ -48,6 +48,9 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
 
+### Other
+* Partial and very incomplete NinjaCharacter support has begun to be added
+
 ## 2.328
 * BlueprintNativeEvents for runtime disabling:
   * CanHitWall
