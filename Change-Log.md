@@ -16,6 +16,9 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Animations Reworked
   * All standing locomotion loops, starts, and stops have been fixed up significantly
   * Stop Backwards animations added
+* Look Target Improved
+  * Added "Goal" option (along with existing "Actor" and "Location") which mimics aim offset behaviour for humanoids
+  * Fixed bug where socket rotation was a frame behind causing occasional jitter
 
 ### Noteworthy
 * Option to use move backwards multiplier for acceleration (now enabled by default)
