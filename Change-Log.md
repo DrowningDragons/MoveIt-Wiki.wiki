@@ -19,6 +19,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 * Look Target Improved
   * Added "Goal" option (along with existing "Actor" and "Location") which mimics aim offset behaviour for humanoids
   * Fixed bug where socket rotation was a frame behind causing occasional jitter
+  * Code base cleaned up significantly
 
 ### Noteworthy
 * Option to use move backwards multiplier for acceleration (now enabled by default)
