@@ -41,6 +41,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 ### Bug Fixes
 #### Major
 * Fixed considerable inaccuracies with AirLean node
+* Fixed bug where TakeShotPhysicsImpact was interfering with ragdoll
 * Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
 * GetMaxBrakingDeceleration no longer mistakes max speed for sprinting
 * Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
