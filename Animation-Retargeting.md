@@ -41,6 +41,9 @@ You have two main options for achieving this:
 1. Set any options for renaming the animation files if you wish - because I'm retargeting to Paragon's Wraith I will rename `MoveIt` with `Wraith` (you don't need to do this)
 1. Click the `Retarget` button
 
+# Needs Custom Control Rig
+All characters will look incorrect in the animation blueprint, this is resolved in the [Foot IK Setup](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Foot-IK-Setup) tutorial.
+
 # Validate Animations
 Open up a few animations and ensure they look right, if not your pose may be incorrect. You can ask on [Discord](https://discord.gg/rk3VRYv) for more help in this situation. If you know what the problem is, then delete all the retargeted assets, fix the problem, and retarget again.
 
