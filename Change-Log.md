@@ -3,7 +3,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 * MIGHT be able to modify friction based on angular velocity (should result in skidding)
 * MIGHT have ability to look in direction of movement (especially for AI)
 
-## 2.5.0.0 (Work in Progress - Major Update)
+## 3.0.0.0 (Work in Progress - Major Update)
 _Versioning format changed to be more flexible and readable_
 
 _Anim graph and animations have had multiple changes to improve aesthetic and needs to be re-retargeted to get them (too many to list)_
@@ -22,6 +22,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * Code base cleaned up significantly
 
 ### Noteworthy
+* Slope averaging over distance for incline adjustments (also for floor sliding)
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Leg IK behaviour revamped and fixed
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
