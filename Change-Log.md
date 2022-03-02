@@ -23,6 +23,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Noteworthy
 * Slope averaging over distance for incline adjustments (also for floor sliding)
+* Small turns added to TIP
 * Leg IK behaviour revamped and fixed
 * Sync groups added
 * Option to use move backwards multiplier for acceleration (now enabled by default)
