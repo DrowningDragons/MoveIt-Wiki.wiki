@@ -23,8 +23,9 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
 
 ### Noteworthy
 * Slope averaging over distance for incline adjustments (also for floor sliding)
-* Option to use move backwards multiplier for acceleration (now enabled by default)
 * Leg IK behaviour revamped and fixed
+* Sync groups added
+* Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
   * Tidied up node and added debugging options
 * ForceWalkOff/OnLedge has been moved to a self contained function, had extra settings added and better defaults to prevent auto-stair climbing glitch (not perfect, but a lot better)
