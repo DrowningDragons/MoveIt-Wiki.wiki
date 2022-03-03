@@ -65,7 +65,7 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * CanScuffWall
   * CanHitCharacter
 
-## 3.327 (Pending Epic Approval)
+## 3.327
 * Fixed UE4 bug causing missing references in blendspaces
 
 ## 2.326 
