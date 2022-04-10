@@ -6,7 +6,7 @@ _These are just notes, nothing here has been done yet or is set in stone_
 ## 3.0.0.0 (Work in Progress - Major Update)
 _Versioning format changed to be more flexible and readable_
 
-_Anim graph and animations have had multiple changes to improve aesthetic and needs to be re-retargeted to get them (too many to list)_
+_Due to the vast amount of changes pre-existing animation blueprints are NOT supported_
 
 ### Major
 * Distance matching (multi-threaded)
