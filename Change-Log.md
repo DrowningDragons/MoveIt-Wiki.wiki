@@ -1,8 +1,3 @@
-## (Future Updates)
-_These are just notes, nothing here has been done yet or is set in stone_
-* MIGHT be able to modify friction based on angular velocity (should result in skidding)
-* MIGHT have ability to look in direction of movement (especially for AI)
-
 ## 3.0.0.0 (Work in Progress - Major Update)
 _Versioning format changed to be more flexible and readable_
 
