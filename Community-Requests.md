@@ -2,7 +2,6 @@
 * Overview of C++ & Guide for extending MoveIt in C++ (tritonsailor)
 * FootIK tutorial (including how to change states + esp. when moving or stopping)
 * Testing with Animals (leadex)
-* Balancing animation on ledge (tritonsailor)
 * Integration with ShooterGame (tritonsailor)
 * Tutorial for bringing ALS animations to MoveIt (Ephraim)
 
