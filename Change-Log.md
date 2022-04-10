@@ -18,6 +18,8 @@ _Due to the vast amount of changes pre-existing animation blueprints are NOT sup
 * Foot Locking System
 * Foot Tapping System
 * Weapon Pointing System
+* Foot Sliding Removal
+    * Between Distance Matching and Foot Locking and modification of all loops, foot sliding has been nearly eliminated entirely
 
 ### Noteworthy
 * Slope averaging over distance for incline adjustments (also for floor sliding)
