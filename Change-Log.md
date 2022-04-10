@@ -20,12 +20,16 @@ _Anim graph and animations have had multiple changes to improve aesthetic and ne
   * Added "Goal" option (along with existing "Actor" and "Location") which mimics aim offset behaviour for humanoids
   * Fixed bug where socket rotation was a frame behind causing occasional jitter
   * Code base cleaned up significantly
+* Foot Locking System
+* Foot Tapping System
+* Weapon Pointing System
 
 ### Noteworthy
 * Slope averaging over distance for incline adjustments (also for floor sliding)
 * Small turns added to TIP
 * Leg IK behaviour revamped and fixed
 * Sync groups added
+* Pivot during orient to movement can use sideways animations now
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
   * Tidied up node and added debugging options
