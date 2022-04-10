@@ -7,7 +7,6 @@
 * Balancing animation on ledge (tritonsailor)
 * Integration with ShooterGame (tritonsailor)
 * Tutorial for bringing ALS animations to MoveIt (Ephraim)
-* Testing and potential compatibility with NinjaCharacter Plugin (AntoineOMEGA)
 
 # Completed Community Requests
 * Ability to have character specific results from physical materials (Redemption)
