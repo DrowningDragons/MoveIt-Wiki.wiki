@@ -26,6 +26,7 @@ _Due to the vast amount of changes pre-existing animation blueprints are NOT sup
 * Small turns added to TIP
 * Leg IK behaviour revamped and fixed
 * Sync groups added
+* Ledge Recovery functionality added (for stopping or pivoting near edge)
 * Pivot during orient to movement can use sideways animations now
 * Option to use move backwards multiplier for acceleration (now enabled by default)
 * Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
