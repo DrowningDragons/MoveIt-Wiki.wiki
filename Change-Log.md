@@ -22,6 +22,7 @@ _Due to the vast amount of changes pre-existing animation blueprints are NOT sup
     * Between Distance Matching and Foot Locking and modification of all loops, foot sliding has been nearly eliminated entirely
 
 ### Noteworthy
+* Significant improvements to strafe behaviour and properties
 * Slope averaging over distance for incline adjustments (also for floor sliding)
 * Small turns added to TIP
 * Leg IK behaviour revamped and fixed
