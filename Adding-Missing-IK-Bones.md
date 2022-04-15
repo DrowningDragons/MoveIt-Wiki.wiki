@@ -1,5 +1,3 @@
-## WARNING: UE5 broke this tool and should not be used until further notice
-
 The best way to learn this tool is to [watch the video!](https://youtu.be/RgDa2feT-QE) - However a critical step that only recently came to light is 
 missing, so read below too.
 
