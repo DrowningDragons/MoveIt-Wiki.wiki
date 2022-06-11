@@ -62,6 +62,9 @@ _Due to the vast amount of changes pre-existing animation blueprints are NOT sup
 * Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
 * Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
 
+## 2.342
+* Fixing possible null check issue
+
 ## 2.341
 * Fixed issue with one of the aim offsets jittering
 
