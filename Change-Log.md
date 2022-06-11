@@ -1,67 +1,3 @@
-## 3.0.0.0 (Work in Progress - Major Update)
-_Versioning format changed to be more flexible and readable_
-
-_Due to the vast amount of changes pre-existing animation blueprints are NOT supported_
-
-### Major
-* Distance matching (multi-threaded)
-  * `Distance Matching [Start]` (anim graph node)
-  * `Distance Matching [Stop]` (anim graph node)
-* Quadrupeds
-* Animations Reworked
-  * All standing locomotion loops, starts, and stops have been fixed up significantly
-  * Stop Backwards animations added
-* Look Target Improved
-  * Added "Goal" option (along with existing "Actor" and "Location") which mimics aim offset behaviour for humanoids
-  * Fixed bug where socket rotation was a frame behind causing occasional jitter
-  * Code base cleaned up significantly
-* Foot Locking System
-* Foot Tapping System
-* Weapon Pointing System
-* Foot Sliding Removal
-    * Between Distance Matching and Foot Locking and modification of all loops, foot sliding has been nearly eliminated entirely
-
-### Noteworthy
-* Significant improvements to strafe behaviour and properties
-* Slope averaging over distance for incline adjustments (also for floor sliding)
-* Small turns added to TIP
-* Leg IK behaviour revamped and fixed
-* Sync groups added
-* Ledge Recovery functionality added (for stopping or pivoting near edge)
-* Pivot during orient to movement can use sideways animations now
-* Option to use move backwards multiplier for acceleration (now enabled by default)
-* Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
-  * Tidied up node and added debugging options
-* ForceWalkOff/OnLedge has been moved to a self contained function, had extra settings added and better defaults to prevent auto-stair climbing glitch (not perfect, but a lot better)
-* Re-did the animation tools to tidy up the base classes and blueprints as well as added functionality needed for distance matching
-  * Root motion extraction moved to code for performance and cleanliness
-* Removed SRIG_MoveIt (use Humanoid Rig now)
-
-### Minor
-* Improved animation blending for start/stop
-* Added better titles for strafe / gait nodes to reflect what they're built on
-* Cleaned up all animation nodes to reduce casting and re-used code
-* StartInputSpeed property for anim graph (0-1 controller input range used for start animation)
-* Tidied up MoveItEditorTools module
-* Tidied up headers and removed unused includes
-* Updated Niagara Spawning to use pooling where appropriate
-* Stopping Blendspaces changed to 1D
-* Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
-
-### Bug Fixes
-#### Major
-* Fixed considerable inaccuracies with AirLean node
-* Fixed bug where mesh wasn't reinitializing turn in place on becoming relevant again
-* Fixed bug where TakeShotPhysicsImpact was interfering with ragdoll
-* RootYawOffset was not re-initializing upon becoming relevant again
-* Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
-* GetMaxBrakingDeceleration no longer mistakes max speed for sprinting
-* Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
-* Fix for look target node, should look at objects better now and ideally without jitter
-#### Minor
-* Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
-* Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
-
 ## 2.342
 * Fixing possible null check issue
 
@@ -409,3 +345,68 @@ _Update guide for pre-existing blueprints: https://youtu.be/X9Oc1KJKDIo_
 ## 1.01
 
 * Fixed issue with GetMaxBrakingDeceleration sprint detection
+
+
+## 3.0.0.0 (Backlogged indefinitely)
+_Versioning format changed to be more flexible and readable_
+
+_Due to the vast amount of changes pre-existing animation blueprints are NOT supported_
+
+### Major
+* Distance matching (multi-threaded)
+  * `Distance Matching [Start]` (anim graph node)
+  * `Distance Matching [Stop]` (anim graph node)
+* Quadrupeds
+* Animations Reworked
+  * All standing locomotion loops, starts, and stops have been fixed up significantly
+  * Stop Backwards animations added
+* Look Target Improved
+  * Added "Goal" option (along with existing "Actor" and "Location") which mimics aim offset behaviour for humanoids
+  * Fixed bug where socket rotation was a frame behind causing occasional jitter
+  * Code base cleaned up significantly
+* Foot Locking System
+* Foot Tapping System
+* Weapon Pointing System
+* Foot Sliding Removal
+    * Between Distance Matching and Foot Locking and modification of all loops, foot sliding has been nearly eliminated entirely
+
+### Noteworthy
+* Significant improvements to strafe behaviour and properties
+* Slope averaging over distance for incline adjustments (also for floor sliding)
+* Small turns added to TIP
+* Leg IK behaviour revamped and fixed
+* Sync groups added
+* Ledge Recovery functionality added (for stopping or pivoting near edge)
+* Pivot during orient to movement can use sideways animations now
+* Option to use move backwards multiplier for acceleration (now enabled by default)
+* Gait node behaviour improved significantly (now factors non-1.0 axis input, and yes also in multiplayer)
+  * Tidied up node and added debugging options
+* ForceWalkOff/OnLedge has been moved to a self contained function, had extra settings added and better defaults to prevent auto-stair climbing glitch (not perfect, but a lot better)
+* Re-did the animation tools to tidy up the base classes and blueprints as well as added functionality needed for distance matching
+  * Root motion extraction moved to code for performance and cleanliness
+* Removed SRIG_MoveIt (use Humanoid Rig now)
+
+### Minor
+* Improved animation blending for start/stop
+* Added better titles for strafe / gait nodes to reflect what they're built on
+* Cleaned up all animation nodes to reduce casting and re-used code
+* StartInputSpeed property for anim graph (0-1 controller input range used for start animation)
+* Tidied up MoveItEditorTools module
+* Tidied up headers and removed unused includes
+* Updated Niagara Spawning to use pooling where appropriate
+* Stopping Blendspaces changed to 1D
+* Removed all `FORCEINLINE` - bad practice (allow compiler to do this itself, it's smarter than us)
+
+### Bug Fixes
+#### Major
+* Fixed considerable inaccuracies with AirLean node
+* Fixed bug where mesh wasn't reinitializing turn in place on becoming relevant again
+* Fixed bug where TakeShotPhysicsImpact was interfering with ragdoll
+* RootYawOffset was not re-initializing upon becoming relevant again
+* Reprocessed every animation to fix a UE4 edge-case resulting in broken export of animations
+* GetMaxBrakingDeceleration no longer mistakes max speed for sprinting
+* Added aggressive saving and redirector fixing when organizing retargeted animations to prevent blendspaces removing references edge case
+* Fix for look target node, should look at objects better now and ideally without jitter
+#### Minor
+* Fix for applying capsule half height twice when alternating crouch and floor sliding (thanks to RoyAwesome)
+* Stopped floor sliding and sprinting from removing incline for speed comparisons when on ground (should improve behaviour in edge cases)
