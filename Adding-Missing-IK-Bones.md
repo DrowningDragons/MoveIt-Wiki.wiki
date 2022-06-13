@@ -1,3 +1,7 @@
+# Warning
+This tool has a high chance to crash because it goes against engine design. Make sure to fix up re-directors throughout your project, close and restart the editor first, then run it. If it still crashes then you will need to use a 3D application and do it manually (not covered).
+
+# Tutorial
 The best way to learn this tool is to [watch the video!](https://youtu.be/RgDa2feT-QE) - However a critical step that only recently came to light is 
 missing, so read below too.
 
