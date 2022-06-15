@@ -1,3 +1,6 @@
+# Warning: Obsolete in UE5
+See video here for UE5 retarget guide: https://youtu.be/xbFOF8TY_D4
+
 # Retargeting
 
 1. Make a new folder before proceeding, a lot of new assets will be made
