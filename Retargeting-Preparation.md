@@ -10,7 +10,7 @@ _If your character's legs are strangely wide apart you likely missed this step_
 
 ![RetargetingOptions](https://github.com/DrowningDragons/MoveIt-Wiki/blob/master/ShowRetargetOptionsV2.png)
 
-# Obsolete in UE5:
+# == Obsolete in UE5 ==
 Retarget Manager does not exist in UE5
 
 # Retarget Manager
