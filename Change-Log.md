@@ -1,3 +1,6 @@
+## 2.343
+* Added IKRig and IKRetargeter assets
+
 ## 2.342
 * Fixing possible null check issue
 
