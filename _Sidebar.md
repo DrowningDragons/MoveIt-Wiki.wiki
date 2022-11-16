@@ -24,7 +24,6 @@ _Prerequisite knowledge for using MoveIt_
  * [Retargeting Preparation](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Retargeting-Preparation)  [[ V ]](https://youtu.be/03mHlqEteJM)
  * [Animation Retargeting](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Animation-Retargeting)  [[ V ]](https://youtu.be/DXEWMsMsn2c)
    * Optional: [MetaHuman](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/MetaHuman)
-   * Optional: Non-UE4 Character
    * Optional: [Custom Retarget Pose](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Custom-Retarget-Pose)  [[ V ]](https://youtu.be/pKVaEvASDa4)
  * [Transfer Physics Asset](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Transfer-Physics-Asset)  [[ V ]](https://youtu.be/OO9v4tH52ZE)
  * [Connecting Character Up](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Connecting-Character-Up)  [[ V ]](https://youtu.be/aEJBWJ1hZT8)
@@ -39,35 +38,17 @@ _Settings, Look & Feel_
 [[ Video Playlist ]](https://www.youtube.com/playlist?list=PLGViK3O2D2joz3_VYLk2Gm8_ZDZ6FB3YG)
 
  * [Turn In Place Overview](https://youtu.be/cX1LOfQPAYU)
-   * Animation Creation & Setup
  * [Pivoting](https://youtu.be/NROWuHBfAb0)
  * [Cycled Movement](https://youtu.be/37VgfDFOnSs)
  * [Coyote Time & Bunny Time](https://youtu.be/8YSF4kVBeKk)
  * [Walk / Jog / Run State](https://youtu.be/LRBgRVqgQT8)
  * [Turning Circle](https://youtu.be/xzeI-7ZcBUc)
- * Strafing
- * Matching Animation to Movement (Start / Stop)
- * Foot IK
- * Animation Instance Settings
- * Animation State Machine Overview
 ## Features
 _Expanding your MoveIt knowledge_
- * Custom Physics Assets
- * Switching to ALS Animations
- * Performance (LOD & FX)
- * Root Motion Montage & Turn In Place
- * Floor Sliding
- * Crouch Running
- * Orient To Floor
- * LookAt Node
- * Duck Node
- * ViewComponent for Non-MoveIt Characters
  * [Sequencer](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Sequencer)
 ## Game Types
 _Common game types with MoveIt_
- * ShooterGame
  * [Twin Stick](https://github.com/DrowningDragons/MoveIt-Wiki/wiki/Twin-Stick)
- * Point & Click
  * [Mario Odyssey & Zelda BOTW](https://youtu.be/pcu4ikU3wu8)
 ## Community User Tutorials
 _Tutorials contributed by community members_
