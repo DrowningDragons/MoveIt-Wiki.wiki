@@ -1,5 +1,5 @@
 ## 2.344
-* 5.1 support
+* UE5.1 support
 
 ## 2.343
 * Added IKRig and IKRetargeter assets
