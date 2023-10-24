@@ -1,3 +1,16 @@
+## 2.4
+* 5.2 and 5.3 support
+* Update codebase to be engine agnostic (remove bEnforceIWYU, preprocessor macros - albeit not yet needed)
+* Remove redundant includes and ensure const-correctness
+* Delete unused .cpp
+* Delete unused log cats
+* Ensure all vars initialized by ctor
+* Convert GC-able pointers to `TWeakObjectPtr` or add `UPROPERTY` macro
+* Delete MI_PCH.h and remove references
+* Clean up virtual functions (esp `final` and `override` specifiers)
+* Code consistency
+* Remove looping from run animations
+
 ## 2.344
 * UE5.1 support
 
