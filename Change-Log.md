@@ -9,6 +9,7 @@
 * Delete MI_PCH.h and remove references
 * Clean up virtual functions (esp `final` and `override` specifiers)
 * Code consistency
+* Now uses EnhancedInput
 * Remove looping from run animations
 
 ## 2.344
