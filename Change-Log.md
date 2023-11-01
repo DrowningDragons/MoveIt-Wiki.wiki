@@ -1,3 +1,6 @@
+## 2.41
+* Add `/Script/MoveIt` to `BitmaskEnum`
+
 ## 2.4
 * 5.2 and 5.3 support
 * Update codebase to be engine agnostic (remove bEnforceIWYU, preprocessor macros - albeit not yet needed)
